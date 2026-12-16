@@ -23,9 +23,17 @@ for (const f of readdirSync(formsDir)) {
 }
 const ids = new Set([...src.matchAll(/id: ['"]([a-z0-9_]+)['"]/g)].map(m => m[1]))
 
+// Editions written for other countries. The site is for US businesses (D-1), so these are left
+// out of the picker rather than offered as answer sheets.
+const NON_US = new Set([
+  'beazley_long_sub20m',     // UK: revenues below GBP 20M
+  'beazley_bbr_below35m',    // Canadian BBR edition (CAN_DMS footer, Canadian dollars)
+  'aig_cyberedge_ransomware', // AIG Australia CyberEdge proposal form
+])
+
 const out = []
 for (const f of research.forms) {
-  if (mapped.has(f.id)) continue
+  if (mapped.has(f.id) || NON_US.has(f.id)) continue
   const sheet = []
   const unmatched = []
   const seen = new Set()
