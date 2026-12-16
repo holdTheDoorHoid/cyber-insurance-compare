@@ -210,7 +210,12 @@ function renderForms(): void {
 
 function applyHash(first: boolean): void {
   const raw = location.hash.replace(/^#/, '')
-  if (!raw || raw.startsWith('step-')) return
+  if (!raw) return
+  if (/^(step|sec)-/.test(raw)) {
+    // Page content is built after load, so the browser's own jump to the anchor may have missed it.
+    if (first) setTimeout(() => document.getElementById(raw)?.scrollIntoView({ block: 'start', behavior: 'auto' }), 50)
+    return
+  }
   const id = resolveFormId(raw)
   if (!id) return
   if (!state.selected.includes(id)) {
