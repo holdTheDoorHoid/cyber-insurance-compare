@@ -1,0 +1,749 @@
+{
+ "file": "hartford-cyberchoice-ransomware-supplemental.pdf",
+ "sha256": "288a9e05a830bc121126cff802f030ba03f8dcc370881a1d2f071fd9c484287e",
+ "size": 130483,
+ "encrypted": false,
+ "pageCount": 2,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 32,
+ "fields": [
+  {
+   "name": "Combo Box 1",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No email filtering is deployed",
+    "2. Spam content filtering",
+    "3. Malicious code scanning",
+    "4. Both 2 & 3"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      581.2,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 2",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Quarantined",
+    "2. Tested in a sandbox environment",
+    "3. End-user is alerted ",
+    "4. Several of the above",
+    "5. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      563.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 3",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No authentication protocol is deployed",
+    "2. SPF",
+    "3. DKIM",
+    "4. DMARC",
+    "5. SPF & DKIM"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      544.8,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 4",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No web-filtering is deployed",
+    "2. Network-based web filtering",
+    "3. Host-based web filtering",
+    "4. DNS-based web filtering"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      527.2,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 5",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No remote access enabled",
+    "2. RDP",
+    "3. VPN",
+    "4. VDI",
+    "5. VNC",
+    "6. Remote Administration Software"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      509.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 6",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. User ID and password",
+    "2. User ID and strong password",
+    "3. SMS based MFA",
+    "4. Device or app based MFA",
+    "5. No remote access enabled"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      491.2,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 7",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. RDP is completely disabled ",
+    "2. RDP is not exposed over the internet",
+    "3. RDP requires MFA",
+    "4. RDP is behind a firewall",
+    "5. RDP Gateway is deployed",
+    "6. Network Level Authentication is enabled",
+    "7. IP whitelisting",
+    "8. None of the above",
+    "9. See comments box"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      473.8,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 8",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Office 365 is not used",
+    "2. Office 365 ATP is enabled",
+    "3. Office 365 MFA is enabled",
+    "4. Both ATP and MFA enabled",
+    "5. Neither ATP and MFA enabled"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      455.7,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 9",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Monthly",
+    "2. Quarterly",
+    "3. Annually",
+    "4. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      437.6,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 10",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. All users and systems can access the entire network",
+    "2. Read-write-modify privileges blocked for unknown applications",
+    "3. Principle of least privilege ",
+    "4. Logical or physical network segregation",
+    "5. 2 and 3",
+    "6. 2, 3 and 4"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      419.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 11",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. User ID and password",
+    "2. User ID and strong password",
+    "3. SMS based MFA",
+    "4. Device or app based MFA",
+    "5. Privileged Access Management application",
+    "6. All users have privileged access"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      401.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 12",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Bitdefender Gravityzone Ultra",
+    "2. Carbon Black EDR",
+    "3. Check Point Sandblast Agent",
+    "4. Cisco AMP for endpoints",
+    "5. CrowdStrike Falcon",
+    "6. Cybereason Defense Platform",
+    "7. CylanceProtect",
+    "8. Cynet360",
+    "9. F-Secure Rapid Decection & Response",
+    "10. Kaspersky KATA",
+    "11. Malwarebytes Endpoint & Response",
+    "12. McAfee MVision",
+    "13. Microsoft Defender ATP",
+    "14. Palo Alto Cortex XDR",
+    "15. Panda Adaptive Defense 360",
+    "16. Red Canary EDR",
+    "17. SentinelOne",
+    "18. Sophos Intercept X Advanced with EDR",
+    "19. Symantec EDR",
+    "20. Trend Micro MDR",
+    "21. Another EDR solution is deployed",
+    "22. No EDR solution is deployed"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      383.4,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 13",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No unsupported or retired system or application",
+    "2. Unsupported operating system",
+    "3. Segregated unsupported operating system",
+    "4. Unsupported security application",
+    "5. Unsupported web application"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      357,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 14",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. All unnecessary ports are shut",
+    "2. Continuous scans for open port vulnerabilities",
+    "3. Quarterly scans for open port vulnerabilities",
+    "4. Annual scans for open port vulnerabilities",
+    "5. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      337.6,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 15",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. MSPs are not used",
+    "2. Security assessment of MSPs",
+    "3. MFA is required for MSP access",
+    "4. Application whitelisting",
+    "5. Several of the above",
+    "6. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      311.3,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 16",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No patching",
+    "2. Ad hoc patching",
+    "3. Patch management procedure is in place",
+    "4. Critical patches installed within 15 days of release",
+    "5. Fully automated patching"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      293,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 17",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No monitoring or logging",
+    "2. Managed security service provider",
+    "3. Inhouse SOC",
+    "4. Inhouse SOC using SIEM",
+    "5. Inhouse SOC using SIEM and UBA"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      274.6,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 18",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "Immediately",
+    "2 hours",
+    "4 hours",
+    "8 hours",
+    "12 hours",
+    "18 hours",
+    "24 hours ",
+    "36 hours",
+    "48 hours ",
+    "72 hours",
+    "More than 72 hours"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      218.4,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 21",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "Immediately",
+    "2 hours",
+    "4 hours",
+    "8 hours",
+    "12 hours",
+    "18 hours",
+    "24 hours ",
+    "36 hours",
+    "48 hours ",
+    "72 hours",
+    "More than 72 hours"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      162.9,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 22",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Encrypted backup",
+    "2. Immutable backup",
+    "3. Offline backup",
+    "4. Air-gapped backup",
+    "5. Cloud backup with MFA",
+    "6. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      142,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 23",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Hourly ",
+    "2. Daily",
+    "3. Twice weekly",
+    "4. Weekly",
+    "5. Twice monthly",
+    "6. Monthly",
+    "7. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      124,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 19",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "0% ",
+    "10% ",
+    "20%",
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      203,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 20",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      360.5,
+      187.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 24",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. Encrypted backup",
+    "2. Immutable backup",
+    "3. Offline backup",
+    "4. Air-gapped backup",
+    "5. Cloud backup with MFA",
+    "6. None of the above"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      361.5,
+      685.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 25",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No recovery procedure is in place",
+    "2. Weekly",
+    "3. Monthly",
+    "4. Quarterly",
+    "5. Annually",
+    "6. Never"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      361.5,
+      658.7,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combo Box 26",
+   "type": "dropdown",
+   "options": [
+    "Choose an item.",
+    "1. No disaster recovery plan is in place",
+    "2. Disaster recovery plan has been developed",
+    "3. Disaster recovery plan has been tested",
+    "4. Disaster recovery plan tested and continuously improving"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      361.5,
+      640.5,
+      193.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "r2-6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      100.8,
+      237.2,
+      220.3,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature Field 1",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      141.8,
+      201.9,
+      179.3,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "r2-7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      373,
+      237.2,
+      180,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "r2-8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      373,
+      201.1,
+      180,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "r2-9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      154.1,
+      166.5,
+      167,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "r2-4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      59.8,
+      452.5,
+      493.2,
+      118.1
+     ]
+    }
+   ]
+  }
+ ]
+}

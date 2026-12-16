@@ -1,0 +1,1243 @@
+{
+ "file": "cna-SmallBizAppDataBreach.pdf",
+ "sha256": "73e0414504901328b8dd9283a10d21d69ae732ac47777664c23ad91628ce36ad",
+ "size": 97335,
+ "encrypted": false,
+ "pageCount": 4,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 52,
+ "fields": [
+  {
+   "name": "Radio Button 26",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      104,
+      228.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      170,
+      228.7,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 1",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2",
+    "Choice3",
+    "Choice4"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      104,
+      213.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      170,
+      213.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      320.4,
+      213.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      104,
+      198.7,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      104.5,
+      510.8,
+      471.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 180",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      112.5,
+      486.8,
+      463.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 181",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      71.3,
+      462.9,
+      504.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 187",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      329,
+      439,
+      247,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 188",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      333.4,
+      415.1,
+      242.6,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 189",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      336.2,
+      391.2,
+      239.8,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 190",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      333.4,
+      367.2,
+      242.6,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 186",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      104.5,
+      343.3,
+      471.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 182",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      138.2,
+      439,
+      158.8,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 183",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      64.1,
+      415.1,
+      232.9,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 184",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      145.4,
+      391.2,
+      151.6,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 191",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      151.9,
+      304.6,
+      145.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 192",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      154.8,
+      289.4,
+      142.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 193",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      197.3,
+      274.3,
+      99.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 196",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      126.9,
+      183.4,
+      170.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 197",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      170.9,
+      168.1,
+      405.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 198",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      196.5,
+      123.5,
+      379.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 207",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      135,
+      108.6,
+      162,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 194",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      87.8,
+      259.2,
+      209.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 195",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      349.9,
+      259.2,
+      226.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 185",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      64.1,
+      367.2,
+      232.9,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 2",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2",
+    "Choice3",
+    "Choice4",
+    "Choice5"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      42.5,
+      692.3,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      42.5,
+      677.5,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      42.5,
+      662.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      42.5,
+      647.9,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      42.5,
+      633.1,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 3",
+   "type": "radio",
+   "onValues": [
+    "0"
+   ],
+   "options": [
+    "Choice1"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      40.1,
+      555.8,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 4",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      219.8,
+      555.8,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      399.5,
+      555.8,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 6",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      514.5,
+      500.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.3,
+      500.7,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 9",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      382.2,
+      415.7,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      420,
+      415.7,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 200",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.7,
+      485.6,
+      39.8,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 201",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      151.2,
+      470.2,
+      424.8,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 208",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      435,
+      555.5,
+      134.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 11",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      714,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      714,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 12",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      684,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      684,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 13",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      654,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      654,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 14",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      624,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      624,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 15",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      77.4,
+      579,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      115.2,
+      579,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 16",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2",
+    "Choice3"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      534,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      534,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      149.8,
+      534,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 17",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      72.7,
+      504,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      110.5,
+      504,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 18",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      474,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      474,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 19",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      444,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      444,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 20",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      399,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      399,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 21",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2",
+    "Choice3"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      354,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      354,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      149.8,
+      354,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 22",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      77.4,
+      324,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      115.2,
+      324,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 23",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2",
+    "Choice3"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      294,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      294,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      149.8,
+      294,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 24",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      75.1,
+      264,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      112.9,
+      264,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio Button 25",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Choice1",
+    "Choice2"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      142.5,
+      65.9,
+      5.9,
+      7.2
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      180.3,
+      65.9,
+      5.9,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 157",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      123.1,
+      456.5,
+      452.3,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 202",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      140.4,
+      436.8,
+      435,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 203",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      331.2,
+      417,
+      244.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 206",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      331.2,
+      392.5,
+      244.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 204",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      56.2,
+      417,
+      241.3,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text Field 205",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      145.4,
+      393,
+      152,
+      11.5
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1367 @@
+{
+ "file": "coalition-CYUSP-00NA-1022-01-cyber-application.pdf",
+ "sha256": "7ea59214eec314ae38ebeec3b2d709431f1aa23016b7787a78cf348569770c6e",
+ "size": 254166,
+ "encrypted": false,
+ "pageCount": 8,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 79,
+ "fields": [
+  {
+   "name": "1 Name Insured 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36,
+      517.7,
+      540,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2 Website 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36,
+      483.3,
+      540,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5 Address 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36,
+      449.4,
+      265,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6 City 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.3,
+      449.8,
+      101.3,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 State 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      421,
+      449.8,
+      70,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8 Zip 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      501,
+      449.4,
+      75,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9 Industry 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36,
+      415.4,
+      265,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10 Employees 2",
+   "type": "dropdown",
+   "options": [
+    "1-25",
+    "26-50",
+    "51-250",
+    "251-1,000",
+    "+1,000",
+    "  "
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.3,
+      415.4,
+      73,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Revenue 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      400,
+      415.4,
+      62,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12 Gross Profit 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      480.2,
+      415.4,
+      95.8,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adult content 1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      235,
+      387.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adult content 2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      273.5,
+      387.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crypto 1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      235,
+      375.5,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "crypto2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      273.5,
+      375.5,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "gambling1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      235.2,
+      362.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "gambling 2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      273.7,
+      362.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "payment1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      509.7,
+      387.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "payment2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      548.2,
+      387.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "msp1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      509.7,
+      373,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "msp2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      548.2,
+      373,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "msp4",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      509.7,
+      279.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "msp3",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      548.2,
+      279.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 1 explanation 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      411.5,
+      126,
+      164.5,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 1 explanation 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      411.5,
+      104.4,
+      164.5,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 1 explanation 4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      411.5,
+      82.9,
+      164.5,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1d",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      63.8,
+      32.3,
+      512.2,
+      31.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 2a",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      509.7,
+      669.4,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 2b",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      548.2,
+      669.4,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2c",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      47,
+      605,
+      529,
+      29.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 3a",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      509,
+      514.4,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 3b",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      547.5,
+      514.4,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 4(no)",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      509,
+      486.1,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 4yes",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      547.5,
+      486.1,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 4 explanation 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      63.7,
+      432.2,
+      511.6,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 4 explanation 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      63.7,
+      394.9,
+      511.6,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 5a",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.5,
+      372.5,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 5b",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      509,
+      372.5,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 5c",
+   "type": "checkbox",
+   "onValues": [
+    "N/A"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      545.8,
+      372.5,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6a1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      366,
+      310.2,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6a2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      401.7,
+      310.2,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6a3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      438.5,
+      310.2,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6b 1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      409,
+      279.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6b 2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      444.7,
+      279.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6b 3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      481.5,
+      279.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6c1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      366,
+      250.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6c2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      401.7,
+      250.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6c3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      438.5,
+      250.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6d 1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      221.2,
+      220.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6d 2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      256.8,
+      220.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 6d 3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      293.6,
+      220.6,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7a 1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      472.9,
+      160.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7a2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      508.6,
+      160.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7a3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      545.4,
+      160.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7b1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      472.9,
+      131.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7b2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      508.6,
+      131.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7b3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      545.4,
+      131.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7c1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      472.9,
+      104,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7c2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      508.6,
+      104,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 7c3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      545.4,
+      104,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 8a1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474,
+      669.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 8a2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      509.7,
+      669.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 8a3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      546.5,
+      669.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a1",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474,
+      635.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      509.7,
+      635.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a3",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      546.5,
+      635.8,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a7",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474,
+      600.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a8",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      509.7,
+      600.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 9a9",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      546.5,
+      600.9,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10a",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      73.4,
+      552,
+      502.7,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 11a",
+   "type": "checkbox",
+   "onValues": [
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474,
+      527.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 11b",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      509.7,
+      527.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Question 11c",
+   "type": "checkbox",
+   "onValues": [
+    "n/a"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      546.5,
+      527.7,
+      10.3,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      36.3,
+      167.7,
+      252.5,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date 5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      306.4,
+      167.7,
+      269.1,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fistname 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      36.3,
+      133.6,
+      539.4,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Phone number 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      36.3,
+      99.4,
+      539.8,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Job title 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      36.3,
+      65.3,
+      539.4,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "security c email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      36,
+      30.2,
+      252.8,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "security c phone",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      306.6,
+      30.2,
+      268.9,
+      19
+     ]
+    }
+   ]
+  }
+ ]
+}

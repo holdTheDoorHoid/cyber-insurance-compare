@@ -1,0 +1,1888 @@
+{
+ "file": "tmhcc-TEO-RNA-052020-techguard-renewal.pdf",
+ "sha256": "7b9682ede2844a1c38aa5c14e47d45dc113afb83062bd01561953ba8ecd1897a",
+ "size": 1652676,
+ "encrypted": false,
+ "pageCount": 12,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 71,
+ "fields": [
+  {
+   "name": "TechGuard Cyber Liability Insurance Renewal Application",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      31.4,
+      690.8,
+      549.1,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      159.1,
+      553.8,
+      427.1,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "address_1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      159.1,
+      535.8,
+      198.5,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "phone",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      444.4,
+      535.8,
+      141.4,
+      18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "city",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      159.1,
+      519.7,
+      90.1,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "state",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      249.3,
+      519.7,
+      42.5,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "zip",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      292.1,
+      519.1,
+      66.2,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fax",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      444.4,
+      537.9,
+      141.4,
+      -18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "website",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      159.1,
+      502.8,
+      198.5,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      444.4,
+      520.9,
+      141.4,
+      -18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "legal_structure",
+   "type": "checkbox",
+   "onValues": [
+    "individual",
+    "corporation",
+    "partnership",
+    "other"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      140.3,
+      491,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      212.2,
+      491,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      284.1,
+      491,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      356.1,
+      491,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "legal_structure_other",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      397.3,
+      489.2,
+      117.5,
+      18.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "merger_consolidation",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "6"
+   ],
+   "options": [
+    "yes",
+    "6"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      520.1,
+      424.2,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      551.3,
+      424.2,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "security_controls_changes",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      520.1,
+      387.9,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      551.3,
+      387.9,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "acquired_subsidiaries",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      520.1,
+      351.6,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      551.3,
+      351.6,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "revenues_current_fiscal_year",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      180.2,
+      200.3,
+      130.3,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "revenues_last_fiscal_year",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      367.3,
+      200,
+      130.3,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "collect_sensitive_information",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      518.6,
+      159.6,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      549.3,
+      159.6,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "paper_records_count",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      143.5,
+      129.2,
+      139.1,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "electronic_records_counts",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      375.2,
+      129.2,
+      124.5,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "current_fiscal_month",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      265.1,
+      235.1,
+      16.4,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "current_fiscal_year",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      286.4,
+      235.1,
+      16.4,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "last_fiscal_month",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      475.8,
+      234.9,
+      16.4,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "last_fiscal_year",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      498.8,
+      234.9,
+      16.4,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "changed_nature_of_preofessional",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      520.1,
+      296,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      551.3,
+      296,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "collect_biometric_information",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "2"
+   ],
+   "options": [
+    "yes",
+    "2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      721.3,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      721.3,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "federal_state_local_foreing_laws",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      686.8,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      686.8,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "software_firewall_network",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      646,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.7,
+      646,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "use_cloud_provider",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      627,
+      10,
+      10
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      627,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "name_cloud_provider",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      319.9,
+      611.9,
+      181.7,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "encrypt_sensitive_confidential",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.7,
+      558.7,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      558.7,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "segregation_servers",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.7,
+      537.7,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      537.7,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "role_based_assignments",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.7,
+      521.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      521.2,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "factor_authentication_network",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      484.5,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.1,
+      484.5,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "factor_authentication_email_accounts",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520.1,
+      460.5,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.1,
+      460.5,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "system_endpoints",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      519.5,
+      430.7,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.1,
+      430.7,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "name_ secure_provider",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      222.7,
+      405.3,
+      243.8,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "name_filtering _provider",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      366,
+      352.5,
+      134.2,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "email_filtering_solution",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      519.5,
+      372.7,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.1,
+      373.7,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "solution_for_critical_data",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      519.4,
+      333.4,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.7,
+      333.4,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "how_frequently",
+   "type": "checkbox",
+   "onValues": [
+    "daily",
+    "weekly",
+    "monthly"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      224.3,
+      304.3,
+      11.3,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      268.5,
+      304.3,
+      11.4,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      321.4,
+      304.3,
+      11.4,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "best_describe_backup_solution",
+   "type": "checkbox",
+   "onValues": [
+    "local backup",
+    "network drive",
+    "tape backup",
+    "off site storage",
+    "cloud backup",
+    "other"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      274.4,
+      11.3,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      261,
+      11.4,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      247.6,
+      11.4,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      233.8,
+      11.3,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      220.1,
+      11.4,
+      11.3
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      95.1,
+      206.7,
+      11.4,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "backup_other_name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      138.7,
+      206.1,
+      81.2,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "list_backup_provider",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      260.7,
+      190.5,
+      134.2,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "malware_ransomware_attack",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "2"
+   ],
+   "options": [
+    "yes",
+    "2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      520,
+      166,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      551.3,
+      166,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "social_engineering_training",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      519.5,
+      110.2,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.9,
+      110.2,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "phishing_simulation",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      519.5,
+      95.2,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.9,
+      95.2,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "send_receive_wire_transfer",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      739.6,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      739.6,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "documentation_form",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      717.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      717.2,
+      11.2,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "wire_transfers",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      699.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      699.2,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "authority_protocol",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      683.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      683.2,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "confirming_protocol",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      642.6,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      642.6,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "protocol_confirming_vendor",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.9,
+      600.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.3,
+      600.2,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "applicants_network",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      498.5,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      498.5,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "privacy_regulatory_proceedings",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      475.9,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      475.9,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "breach_notification",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      461.9,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      461.9,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "extortion_demand",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      448.3,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      448.3,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "network_outage",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      435.9,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      435.9,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "property_damage_business_interruption",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      517.7,
+      421.9,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      421.9,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "telecommunications_fraud_phishing",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      518.3,
+      408.2,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      549.1,
+      408.2,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "provider_interruption_longer_than_4hrs",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      520.3,
+      380,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      551.1,
+      380,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "provider_interruption_longer_than_4hrs_explain",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      520.3,
+      363.4,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      551.1,
+      363.4,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "claims_reported_to_tokio_marine",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no",
+    "na"
+   ],
+   "options": [
+    "yes",
+    "no",
+    "na"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      520.3,
+      303.3,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      551.1,
+      302.3,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      520.3,
+      289.3,
+      9.9,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "any_wrongful_act_error_or_omission",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      520.3,
+      324.1,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      551.1,
+      323.1,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "any_bodily_injury_property_damage",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.3,
+      188.9,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.1,
+      188.9,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "claims_reported_to_tokio_marine_hcc",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no",
+    "na"
+   ],
+   "options": [
+    "yes",
+    "no",
+    "na"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.3,
+      129.8,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.1,
+      130.8,
+      10,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      519.3,
+      116.8,
+      9.9,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "advertising_injury",
+   "type": "radio",
+   "onValues": [
+    "yes",
+    "no"
+   ],
+   "options": [
+    "yes",
+    "no"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      519.3,
+      156.6,
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.1,
+      155.6,
+      10,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "print_name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37.5,
+      451.5,
+      244.9,
+      20.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      312.4,
+      451.5,
+      244.9,
+      20.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "signature",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37.2,
+      416.9,
+      244.9,
+      20.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "signature_date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      312.4,
+      415.9,
+      244.9,
+      20.4
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1596 @@
+{
+ "file": "beazley-F00659-112017-bbr-short-form.pdf",
+ "sha256": "f068502870ba42f4fddc082b8d59feaa02735ce0cf8bec71ba825280e4cd656e",
+ "size": 72108,
+ "encrypted": false,
+ "pageCount": 5,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 76,
+ "fields": [
+  {
+   "name": "RadioButton",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      474.7,
+      351.4,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      521.5,
+      351.4,
+      9.6,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "months ending",
+   "type": "text",
+   "maxLength": 4,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      271.5,
+      259.9,
+      56.8,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Are significant changes in the nature or size of t",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      687.8,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      687.8,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Has the Applicant within the past twelve 12 months",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      618.7,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      618.7,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton0",
+   "type": "radio",
+   "onValues": [
+    "Yes0",
+    "No0"
+   ],
+   "options": [
+    "Yes0",
+    "No0"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      544.8,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      544.8,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton1",
+   "type": "radio",
+   "onValues": [
+    "Yes1",
+    "No1"
+   ],
+   "options": [
+    "Yes1",
+    "No1"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      497,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      497,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton2",
+   "type": "radio",
+   "onValues": [
+    "Yes2",
+    "No2"
+   ],
+   "options": [
+    "Yes2",
+    "No2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      474.7,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      474.7,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant terminate all computer access a",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      399.6,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      399.6,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton3",
+   "type": "radio",
+   "onValues": [
+    "Yes3",
+    "No3"
+   ],
+   "options": [
+    "Yes3",
+    "No3"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      367.2,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      367.2,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Is the Applicant compliant with applicable data se",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      286.3,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      286.3,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton4",
+   "type": "radio",
+   "onValues": [
+    "Yes4",
+    "No4"
+   ],
+   "options": [
+    "Yes4",
+    "No4"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.8,
+      253.9,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      538.3,
+      253.9,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton5",
+   "type": "radio",
+   "onValues": [
+    "Yes5",
+    "No5"
+   ],
+   "options": [
+    "Yes5",
+    "No5"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      498.5,
+      204.9,
+      9.4,
+      9.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540,
+      204.9,
+      9.3,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tape or other media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      41.5,
+      131.3,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Online backup service",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      162,
+      131.3,
+      9.3,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      290.6,
+      131.3,
+      9.4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton6",
+   "type": "radio",
+   "onValues": [
+    "Yes6",
+    "No6"
+   ],
+   "options": [
+    "Yes6",
+    "No6"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      492.3,
+      741.8,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      533.5,
+      741.8,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton7",
+   "type": "radio",
+   "onValues": [
+    "Yes7",
+    "No7"
+   ],
+   "options": [
+    "Yes7",
+    "No7"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      492.3,
+      708.3,
+      9.4,
+      9.3
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      533.5,
+      708.3,
+      9.4,
+      9.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton8",
+   "type": "radio",
+   "onValues": [
+    "Yes8",
+    "No8"
+   ],
+   "options": [
+    "Yes8",
+    "No8"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      492.3,
+      685.9,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      533.5,
+      685.9,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Television",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      40.3,
+      595.7,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      111.6,
+      595.7,
+      9.3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      164.1,
+      595.7,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants Websites",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      211.7,
+      595.7,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internet Advertising",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      330,
+      595.7,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Social Media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      441.4,
+      595.7,
+      9.3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marketing Materials",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      40.3,
+      573.1,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Audio or Video Streaming",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      141.9,
+      573.1,
+      9.3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other please describe",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      40.3,
+      550.8,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant have a formal review process in",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "options": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.2,
+      516.5,
+      9.3,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      492.7,
+      516.5,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      527.5,
+      516.5,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton9",
+   "type": "radio",
+   "onValues": [
+    "Yes9",
+    "No9",
+    "NA"
+   ],
+   "options": [
+    "Yes9",
+    "No9",
+    "NA"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.2,
+      486,
+      9.3,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      492.7,
+      486,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      527.5,
+      486,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton10",
+   "type": "radio",
+   "onValues": [
+    "Yes10",
+    "No10",
+    "NA0"
+   ],
+   "options": [
+    "Yes10",
+    "No10",
+    "NA0"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.2,
+      463.6,
+      9.3,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      492.7,
+      463.6,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      527.5,
+      463.6,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant or other proposed insured inclu",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.8,
+      396.3,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      538.3,
+      396.3,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Received any claims or complaints with respect to",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.8,
+      319.5,
+      9.4,
+      9.3
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      538.3,
+      319.5,
+      9.4,
+      9.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Been subject to any government action investigatio",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.8,
+      285.9,
+      9.4,
+      9.3
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      538.3,
+      285.9,
+      9.4,
+      9.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton11",
+   "type": "radio",
+   "onValues": [
+    "Yes11",
+    "No11"
+   ],
+   "options": [
+    "Yes11",
+    "No11"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.8,
+      252.3,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      538.3,
+      252.3,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton12",
+   "type": "radio",
+   "onValues": [
+    "Yes12",
+    "No12"
+   ],
+   "options": [
+    "Yes12",
+    "No12"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.8,
+      229.9,
+      9.4,
+      9.4
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      538.3,
+      229.9,
+      9.4,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signed",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      57.2,
+      333.1,
+      259.4,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      373.9,
+      333.4,
+      195.4,
+      13.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      73,
+      310.7,
+      244.8,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      373.9,
+      310.7,
+      195.4,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Signature",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      105.1,
+      209.8,
+      168,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Printed Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      119.1,
+      188,
+      154.1,
+      13.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Florida Agents License Number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      458.6,
+      186,
+      127.4,
+      19.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      190.4,
+      549.5,
+      382.2,
+      21.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      189.8,
+      524.2,
+      152.1,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      469.9,
+      525.5,
+      101.4,
+      21.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      190.4,
+      499.5,
+      150.8,
+      20.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      469.9,
+      498.1,
+      101.4,
+      22.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      189.8,
+      472.1,
+      150.8,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      469.9,
+      472.8,
+      102.7,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      190.4,
+      444.8,
+      382.2,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      189.8,
+      420.1,
+      150.1,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      471.3,
+      432.8,
+      100.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text11",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      470.6,
+      420.1,
+      102.1,
+      10.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text12",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      471.3,
+      408.1,
+      100.7,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text13",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      470.6,
+      396.1,
+      101.4,
+      10.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text14",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      190.4,
+      396.8,
+      150.8,
+      19.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text15",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      129.1,
+      370.7,
+      442.9,
+      21.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text16",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      222.5,
+      233.3,
+      111.4,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text17",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      222.5,
+      210.6,
+      111.4,
+      18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text18",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      223.1,
+      187.3,
+      110.1,
+      19.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text19",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      369.2,
+      234.7,
+      84,
+      18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text20",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      368.5,
+      211.3,
+      84.7,
+      18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text21",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      369.2,
+      186,
+      82.7,
+      20.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text22",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      483.9,
+      233.3,
+      88,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text23",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      485.3,
+      211.3,
+      86.7,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text24",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      484.6,
+      186,
+      86.7,
+      21.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text25",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      489.9,
+      740.3,
+      28,
+      15.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text26",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      489.9,
+      716.9,
+      28,
+      15.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text27",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      148.4,
+      661.6,
+      422.2,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text28",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      147.7,
+      588.2,
+      423.6,
+      18.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text29",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      183.1,
+      428.8,
+      299.5,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text30",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      489.9,
+      310.7,
+      28,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text31",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      121.1,
+      167.3,
+      362.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text32",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      295.8,
+      658.2,
+      188.8,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text33",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      176.4,
+      365.4,
+      307.5,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text34",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      29,
+      183.3,
+      542.3,
+      16
+     ]
+    }
+   ]
+  }
+ ]
+}

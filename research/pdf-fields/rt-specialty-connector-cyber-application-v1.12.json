@@ -1,0 +1,1408 @@
+{
+ "file": "rt-specialty-connector-cyber-application-v1.12.pdf",
+ "sha256": "37863c7492769dab9c41ed2bddcaab9572873c9bdc24d7ec943ee07ca4c8d53c",
+ "size": 835600,
+ "encrypted": false,
+ "pageCount": 6,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 64,
+ "fields": [
+  {
+   "name": "undefined_5",
+   "type": "radio",
+   "onValues": [
+    "Yes_8",
+    "No_8"
+   ],
+   "options": [
+    "Yes_8",
+    "No_8"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      497.4,
+      601.3,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      553,
+      601.3,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant's Primary Website address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      35.3,
+      578.8,
+      533.6,
+      23.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional website addresses",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      34.3,
+      541.5,
+      534.9,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant's street address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      35,
+      506.9,
+      535.5,
+      23.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "City",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.9,
+      469.3,
+      132.4,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      172.8,
+      469.3,
+      131.7,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zip code",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      307,
+      469.3,
+      131,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Phone number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      440.4,
+      469.3,
+      131.7,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the applicant have existing coverage?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      538.6,
+      427.5,
+      7.7,
+      7.7
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      485.4,
+      427.4,
+      7.7,
+      7.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Current carrier",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36.7,
+      374.7,
+      535.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Effective date_es_:date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      39,
+      326.9,
+      132.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date13_es_:date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      173.5,
+      326.9,
+      132.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aggregate limit",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      307.7,
+      326.9,
+      132.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TexPremium",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      441.2,
+      326.9,
+      133.6,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Name Insured_es_:fullname",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      35.3,
+      652.9,
+      534.9,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NAICS Code",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      35.8,
+      253.2,
+      537.1,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "optional Insured DBA_es_:fullname",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      35.3,
+      615.9,
+      534.9,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Estimated number of personal, health, or credit card records that the applicant stores or processes",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      435,
+      189.9,
+      111.6,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adult Content",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53,
+      150.5,
+      6.4,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Managed IT Service Provider MSP of MSSP",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.6,
+      150.5,
+      6.3,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cannabis",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53,
+      127.5,
+      6.4,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cryptocurrency or Blockchain",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53.1,
+      104.5,
+      6.4,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remote Network Administration Services Provider",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.6,
+      127.4,
+      6.3,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Payment Processing eg as a Payment Processor Merchant",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.5,
+      109.9,
+      6.3,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the Above",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.6,
+      80.4,
+      6.3,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Debt Collection Agency",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53.1,
+      80.4,
+      6.4,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gambling",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53,
+      57.6,
+      6.4,
+      6.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant have controls in place which require all fund and wire transfers to be authorized and verified by at least two employees prior to execution?",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "options": [
+    "Yes_2",
+    "No",
+    "Yes_2",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      548.2,
+      691,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      508.9,
+      690.9,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      552.2,
+      559,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      495.9,
+      558.9,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Previous fiscal year end revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      307,
+      223.8,
+      266.5,
+      22
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      307.6,
+      640.6,
+      266.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Employee count",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      307.9,
+      616.6,
+      265.9,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prior to executing an electronic payment, does the Applicant verify the validity of the funds transferrequest or payment change request, with the requestor, via a separate means of communication prior to transferring funds or making payment changes?",
+   "type": "radio",
+   "onValues": [
+    "0",
+    "1"
+   ],
+   "options": [
+    "Yes",
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      552.1,
+      514.9,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      495.9,
+      515,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      166.5,
+      426.5,
+      7.5,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Emails",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      271.2,
+      426,
+      7.5,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No Encryption",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      377.7,
+      426.3,
+      7.5,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Devices",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      55.4,
+      426.5,
+      7.5,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If the Applicant uses multimedia material provided by others, do they always obtain the necessaryrights, licenses, releases, and consents prior to publishing?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "options": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      508.2,
+      366.1,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      464.2,
+      367.5,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      552.3,
+      366.6,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Within the last 3 years has the applicant been subject to any complaints concerning the content ofits website, advertising materials, social media, or other publications?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548,
+      336.1,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      506.6,
+      336.3,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the applicant enforce procedures to remove content that may infringe or violate anyintellectual property or privacy right?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548.1,
+      307.7,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      506.7,
+      307.7,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If the Applicant accepts payment cards, is the Applicant PCI compliant or using an outsourced payment processor that is PCI compliant?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "options": [
+    "Yes",
+    "No",
+    "NA"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      506.1,
+      247.5,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      463.8,
+      247.7,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      550.8,
+      247.5,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant collect, store, host, process, control, use or share any biometric information ordata?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      553.9,
+      199,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      508.7,
+      198.9,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Have they reviewed all relevant state and federal laws with a qualified attorney, to ensurecompliance?",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      507.9,
+      169.2,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      553.2,
+      169.1,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the company scan email for potentially malicious attachments and/or links?",
+   "type": "radio",
+   "onValues": [
+    "Yes_17",
+    "No_17"
+   ],
+   "options": [
+    "Yes_17",
+    "No_17"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548.3,
+      111.3,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      506.7,
+      110.9,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In the last 3 years, has the Applicant or any other organization proposed for this insurance sustainedany unscheduled network outage or interruption lasting longer than 6 hours?",
+   "type": "radio",
+   "onValues": [
+    "Yes_18",
+    "No_18"
+   ],
+   "options": [
+    "Yes_18",
+    "No_18"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      549.4,
+      59.1,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      509.7,
+      59.2,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Name30_es_:signer:fullname",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.1,
+      504.3,
+      265.2,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title31_es_:signer:title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      306.8,
+      504.2,
+      265.2,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Name IT Security Content Print_es_:signer:fullname",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.4,
+      461.6,
+      265.2,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT Security Contact Email_es_:signer:title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      307.1,
+      461.5,
+      265.2,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date35_es_:signer:date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      306.2,
+      311.4,
+      267.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agent License Number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.1,
+      264.5,
+      265.2,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date33_es_:signer:date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      306.2,
+      386.7,
+      266.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date33_es_:signer",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      307.3,
+      424.3,
+      266.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature_es_:signer:signature",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37.2,
+      387.1,
+      266,
+      21.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agent Signature_es_:signature",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.2,
+      312,
+      265,
+      22.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If yes, total amount",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      309.6,
+      499.7,
+      268.8,
+      28.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If yes, remedial actions",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      309.2,
+      452.4,
+      268.4,
+      43.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Claim 01",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      309.9,
+      427.4,
+      268.4,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Claim 02",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      309.9,
+      405.7,
+      268.4,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Claim 03",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      310.5,
+      382.6,
+      268.4,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Is the Applicant and any other persons or organizations proposed for this insurance, including allsubsidiaries, aware of any fact, circumstance, situation, event, regulatory action, or Wrongful Actwhich reasonably could give rise to a Cyber Event, Loss, or a Claim being made against them thatwould fall within the scope of the Policy for which the Applicant is applying?",
+   "type": "radio",
+   "onValues": [
+    "Yes_20",
+    "No_20"
+   ],
+   "options": [
+    "Yes_20",
+    "No_20"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      555.8,
+      349.1,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514,
+      349.1,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If yes, provide details",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      308.9,
+      263,
+      268.4,
+      61.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant utilize Multi-Factor Authentication for Remote Access?",
+   "type": "radio",
+   "onValues": [
+    "Yes_14",
+    "No_14",
+    "NA_4",
+    "Unknown_4"
+   ],
+   "options": [
+    "Yes_14",
+    "No_14",
+    "NA_4",
+    "Unknown_4"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      432.2,
+      643.6,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      390.7,
+      643.5,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      475.9,
+      643.6,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.4,
+      643.3,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If the applicant's users can access email via cloud-based email, mailbox applications or non-corporate devices, do they enforce Multi-Factor Authentication?",
+   "type": "radio",
+   "onValues": [
+    "Yes_15",
+    "No_15",
+    "NA_5",
+    "Unknown_5"
+   ],
+   "options": [
+    "Yes_15",
+    "No_15",
+    "NA_5",
+    "Unknown_5"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      432.5,
+      621.2,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      390.8,
+      621.8,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      476.2,
+      621.5,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      550.7,
+      621.2,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant use MFA to protect all local and remote access to privileged user accounts?",
+   "type": "radio",
+   "onValues": [
+    "Yes_16",
+    "No_16",
+    "Unknown_16"
+   ],
+   "options": [
+    "Yes_16",
+    "No_16",
+    "Unknown_16"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      475,
+      598.5,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      433.1,
+      598,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      549.5,
+      598.2,
+      7.8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In the past three years, has the applicant and any other persons or organizat ions proposed for this insurance, including all subsidiaries, experienced a cyber event, loss, or claim that would fall within the scope of the policy for which they are applying? _es_:signature",
+   "type": "radio",
+   "onValues": [
+    "Yes_20A",
+    "No_20A"
+   ],
+   "options": [
+    "Yes_20A",
+    "No_20A"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      513.2,
+      549,
+      7.8,
+      7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      555,
+      548.9,
+      7.8,
+      7
+     ]
+    }
+   ]
+  }
+ ]
+}
