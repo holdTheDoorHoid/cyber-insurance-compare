@@ -6,7 +6,7 @@ import type { Answers, FormMap, Question } from '../src/apply/types'
 export const ROOT = join(__dirname, '..', '..')
 export const FIELDS_DIR = join(ROOT, 'research', 'pdf-fields')
 /** Carrier PDFs for local testing only (git-ignored, never committed). Override with CIC_FORMS_DIR. */
-export const FORMS_DIR = process.env.CIC_FORMS_DIR ?? '/home/hoid/Desktop/cyber-insurance-compare/forms-private'
+export const FORMS_DIR = process.env.CIC_FORMS_DIR ?? join(ROOT, 'forms-private')
 
 export interface FieldInfo { name: string; type: string; onValues?: (string | null)[]; options?: string[]; maxLength?: number }
 export interface Listing { file: string; sha256: string; fields: FieldInfo[]; encrypted?: boolean }
