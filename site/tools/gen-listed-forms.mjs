@@ -18,10 +18,10 @@ const mapped = new Set()
 for (const f of readdirSync(formsDir)) {
   const text = readFileSync(join(formsDir, f), 'utf8')
   src += text
-  const m = /export const \w+: FormMap = \{\s*id: '([a-z0-9_]+)'/.exec(text)
+  const m = /export const \w+: FormMap = \{\s*id: ['"]([a-z0-9_]+)['"]/.exec(text)
   if (m) mapped.add(m[1])
 }
-const ids = new Set([...src.matchAll(/id: '([a-z0-9_]+)'/g)].map(m => m[1]))
+const ids = new Set([...src.matchAll(/id: ['"]([a-z0-9_]+)['"]/g)].map(m => m[1]))
 
 const out = []
 for (const f of research.forms) {
