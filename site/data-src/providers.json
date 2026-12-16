@@ -1,0 +1,925 @@
+{
+  "_comment": "Hand-curated from ../research/carriers.json (2026-12-16). Edit this file, then run `npm run data` to regenerate public/data/carriers.json. See src/compare/SCHEMA.md. Each fact's src lists the source ids that the research notes tied it to; when research did not attribute a fact to one page, src lists every source for that provider. confidence defaults to the provider's record_confidence. Never add a price, premium or rate to a provider (D-7), and never add recommendation wording (D-6).",
+  "last_reviewed": "2026-12-16",
+  "providers": [
+    {
+      "id": "coalition",
+      "name": "Coalition",
+      "full_name": "Coalition, Inc. / Coalition Insurance Company",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Coalition"],
+      "sources": {
+        "product": { "url": "https://www.coalitioninc.com/campaign/active-cyber-policy", "label": "Coalition: Active Cyber Policy page" },
+        "coverages": { "url": "https://www.coalitioninc.com/coverages", "label": "Coalition: Coverages page" },
+        "rating": { "url": "https://www.businesswire.com/news/home/20240328578348/en", "label": "Business Wire, March 2024 (AM Best rating announcement)" },
+        "licenses": { "url": "https://www.coalitioninc.com/legal/licenses", "label": "Coalition: Licenses page" },
+        "help": { "url": "https://help.coalitioninc.com/hc/en-us/articles/34441250957211-Quoting-Cyber-Insurance-Security-Products-US", "label": "Coalition Help Center: quoting with security products" }
+      },
+      "facts": {
+        "types": { "value": ["mga", "carrier"], "detail": "A licensed producer and surplus-lines broker (Coalition Insurance Solutions) and an admitted insurer (Coalition Insurance Company). Also places business with other insurers.", "src": ["product", "licenses"] },
+        "paper": { "value": "Coalition Insurance Company (admitted). Surplus-lines insurers are not named on the product page.", "src": ["product", "licenses"] },
+        "am_best": { "value": "A-", "detail": "Coalition Insurance Company, A- (Excellent). Most recent affirmation found: March 2024. Ratings change; check AM Best for the current rating.", "src": ["rating"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Online quoting platform and appointed brokers. The product page does not describe a way for a business to buy without a broker.", "src": ["product"] },
+        "revenue_max_usd": { "value": 5000000000, "detail": "Up to $5B revenue (product page). Research also found a reseller page describing a smaller small-business tier; it conflicts with the product page and is not shown.", "src": ["product"] },
+        "limit_max_usd": { "value": 15000000, "detail": "Up to $15M in the US.", "src": ["product"] },
+        "products": { "value": ["Active Cyber Policy", "Active Cyber for Enterprises", "Technology E&O / miscellaneous professional (eligible businesses only)"], "src": ["product"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "src": ["coverages", "product"] },
+          "business_interruption": { "value": "yes", "detail": "Direct business interruption.", "src": ["coverages", "product"] },
+          "ransomware": { "value": "yes", "detail": "Ransomware / cyber extortion.", "src": ["coverages", "product"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Funds transfer fraud and social engineering; invoice manipulation also listed.", "src": ["coverages", "product"] },
+          "regulatory": { "value": "yes", "detail": "Regulatory fines where insurable.", "src": ["coverages", "product"] },
+          "pci": { "value": "yes", "detail": "PCI fines and assessments.", "src": ["coverages", "product"] },
+          "media": { "value": "yes", "src": ["coverages", "product"] },
+          "contingent_bi": { "value": "yes", "src": ["coverages", "product"] },
+          "bricking": { "value": "yes", "detail": "Listed as computer replacement (bricking).", "src": ["coverages", "product"] }
+        },
+        "other_coverages": { "value": ["Invoice manipulation", "Reputational harm", "Deepfake / affirmative AI coverage", "Unlimited reinstatements (endorsement)"], "src": ["coverages", "product"] },
+        "exclusions": { "value": "The page lists no sublimits. It states that exclusions apply and that the policy as issued governs.", "src": ["coverages", "product"] },
+        "services": { "value": "Coalition Control (attack-surface scanning and monitoring); zero retention when using Coalition Incident Response; managed detection and response (MDR) sold separately; 24/7 claims.", "src": ["product", "help"] },
+        "retentions": { "value": "\"Vanishing retention\": the retention decreases toward $0 with claim-free years if critical vulnerabilities flagged in Coalition Control are fixed. Lower funds-transfer-fraud retention if reported within 72 hours.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "travelers",
+      "name": "Travelers (incl. Corvus)",
+      "full_name": "The Travelers Companies; Corvus by Travelers",
+      "record_confidence": "high",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Travelers", "Corvus (Travelers)"],
+      "sources": {
+        "travelers": { "url": "https://www.travelers.com/business-insurance/cyber-insurance", "label": "Travelers: Cyber insurance page" },
+        "corvus": { "url": "https://corvusinsurance.com/smart-cyber", "label": "Corvus: Smart Cyber page" },
+        "ib_guide": { "url": "https://www.insurancebusinessmag.com/us/guides/top-cyber-insurance-companies-us-brokers-should-know-557207.aspx", "label": "Insurance Business: cyber insurers brokers should know" },
+        "corvus_pr": { "url": "https://www.corvusinsurance.com/pressroom/corvus-insurance-doubles-underwriting-offering-expands-small-business-cyber-offering", "label": "Corvus press release: small-business offering" },
+        "ib_share": { "url": "https://www.insurancebusinessmag.com/us/guides/the-10-best-cyber-insurance-companies-based-on-us-market-share-561449.aspx", "label": "Insurance Business: US cyber market share guide" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Insurance company. Corvus is a Travelers-owned brand whose products are written on Travelers paper.", "src": ["travelers", "corvus"] },
+        "paper": { "value": "Travelers Excess and Surplus Lines Company (Corvus products); Travelers admitted companies (CyberRisk).", "src": ["corvus", "travelers"] },
+        "am_best": { "value": "A++", "detail": "A++ (Superior), Financial Size Class XV, as shown on the Corvus page.", "src": ["corvus"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Travelers: through an agent. Corvus: only through appointed brokers with a surplus-lines licence; it cannot be bought directly.", "src": ["travelers", "corvus"] },
+        "revenue_max_usd": { "value": "no_cap", "detail": "Travelers CyberRisk: all sizes, including small businesses and nonprofits. Corvus Smart Cyber: up to $5B revenue (its appetite guide lists no cap, so the two Corvus sources do not match).", "src": ["travelers", "corvus"], "confidence": "medium" },
+        "limit_max_usd": { "value": 10000000, "detail": "Corvus: up to $10M. CyberRisk maximum not published.", "src": ["corvus"] },
+        "products": { "value": ["CyberRisk (standalone or in a management liability package)", "CyberRisk Tech", "CyberRisk Public Entities", "Corvus Smart Cyber (primary and excess)"], "src": ["travelers", "corvus"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "detail": "Listed as forensics, litigation and crisis management.", "src": ["travelers"] },
+          "business_interruption": { "value": "yes", "src": ["travelers"] },
+          "ransomware": { "value": "yes", "detail": "Listed as extortion.", "src": ["travelers"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Social engineering and invoice manipulation (Corvus).", "src": ["corvus"] },
+          "regulatory": { "value": "yes", "detail": "Regulatory defense and fines.", "src": ["travelers"] },
+          "pci": { "value": "yes", "detail": "PCI DSS (Corvus).", "src": ["corvus"] },
+          "contingent_bi": { "value": "yes", "src": ["travelers"] },
+          "bricking": { "value": "yes", "detail": "Corvus.", "src": ["corvus"] }
+        },
+        "other_coverages": { "value": ["Betterment"], "src": ["travelers", "corvus"] },
+        "exclusions": { "value": "Corvus does not write some industries, for example casinos, cryptocurrency, firearms and municipalities.", "src": ["corvus"] },
+        "services": { "value": "Pre- and post-breach tools and a cyber risk \"pressure test\" (Travelers); Corvus Dynamic Loss Prevention scanning.", "src": ["travelers", "corvus"] },
+        "corporate": { "value": "Travelers acquired Corvus in November 2023. Corvus products are now written on Travelers paper.", "src": ["ib_share", "ib_guide"] }
+      }
+    },
+    {
+      "id": "beazley",
+      "name": "Beazley",
+      "full_name": "Beazley Group (owned by Zurich since 2026-10-01)",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Beazley"],
+      "sources": {
+        "product": { "url": "https://www.beazley.com/en-us/products/small-business-solutions-usa/cyber-breach-solutions-small-businesses", "label": "Beazley: cyber for small businesses (US)" },
+        "ij": { "url": "https://www.insurancejournal.com/magazines/mag-features/2026/10/19/889110.htm", "label": "Insurance Journal, Oct 2026 (Zurich-Beazley deal)" },
+        "ib": { "url": "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/zurich-takes-ownership-of-beazley-as-8-1bn-deal-closes-591921.aspx", "label": "Insurance Business: Zurich takes ownership of Beazley" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Lloyd's syndicates plus US admitted and surplus-lines companies.", "src": ["product"] },
+        "paper": { "value": "Beazley Group / Lloyd's underwriters. The issuing company is not named on the product page.", "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Brokers quote and bind through the myBeazley portal. No direct-to-business path is described.", "src": ["product"] },
+        "revenue_max_usd": { "value": 35000000, "detail": "Full Spectrum Cyber: businesses with revenue under $35M.", "src": ["product"] },
+        "limit_max_usd": { "value": 5000000, "detail": "Up to $5M (small-business product).", "src": ["product"] },
+        "products": { "value": ["Full Spectrum Cyber (built on Beazley Breach Response)", "Beazley Breach Response (BBR)"], "src": ["product"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "detail": "Breach response team: forensics, breach counsel, notification, call center, credit monitoring and PR. A December 2024 document describes a separate breach-response limit.", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["First- and third-party loss and \"eCrime\" (per the BBR product)"], "src": ["product"] },
+        "services": { "value": "Discounted anti-phishing tools and training, email security, risk analysis; Beazley Cyber Services.", "src": ["product"] },
+        "corporate": { "value": "Zurich completed its GBP 8.1B acquisition of Beazley effective 2026-10-01. Beazley was delisted on 2026-10-02.", "src": ["ij", "ib"], "confidence": "high" }
+      }
+    },
+    {
+      "id": "chubb",
+      "name": "Chubb",
+      "full_name": "Chubb",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Chubb (ACE American)"],
+      "sources": {
+        "erm": { "url": "https://www.chubb.com/us-en/business-insurance/cyber-enterprise-risk-management-cyber-erm.html", "label": "Chubb: Cyber ERM page" },
+        "studio": { "url": "https://studio.chubb.com/connect/products/na/cybersmallbusiness", "label": "Chubb Studio: small business cyber" },
+        "guide": { "url": "https://www.chubb.com/us-en/businesses/resources/small-business-insurance-complete-coverage-guide.html", "label": "Chubb: small business coverage guide" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Insurance company (admitted and surplus lines).", "src": ["erm"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Through agents and brokers. Agents can quote and issue online through Chubb's Marketplace / Cyber Central platform for businesses under $100M revenue.", "src": ["erm", "studio"] },
+        "revenue_max_usd": { "value": "no_cap", "detail": "Cyber ERM: any size. Agent Marketplace platform: businesses under $100M revenue. An appetite document dated December 2023 tells agents to check Marketplace for current eligibility.", "src": ["erm", "studio"] },
+        "limit_max_usd": { "value": null, "detail": "Maximum not published. Chubb's small-business guide cites typical small-business limits of $1M to $3M.", "src": ["guide"] },
+        "products": { "value": ["Cyber Enterprise Risk Management (Cyber ERM)", "Chubb small business cyber (through Marketplace)"], "src": ["erm", "studio"] },
+        "services": { "value": "Loss control services (details not verified).", "src": ["erm"], "confidence": "low" }
+      }
+    },
+    {
+      "id": "at-bay",
+      "name": "At-Bay",
+      "full_name": "At-Bay Insurance Services LLC / At-Bay Specialty Insurance Co.",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["At-Bay"],
+      "sources": {
+        "product": { "url": "https://at-bay.com/insurance/cyber", "label": "At-Bay: Cyber insurance page" },
+        "admitted": { "url": "https://www.businesswire.com/news/home/20230117005458/en/At-Bay-Launches-New-Admitted-Cyber-Insurance-Product-for-Small-Businesses", "label": "Business Wire, Jan 2023 (admitted small-business product)" },
+        "bw2024": { "url": "https://www.businesswire.com/news/home/20240603134395/en", "label": "Business Wire, June 2024 (At-Bay release)" },
+        "blog": { "url": "https://www.at-bay.com/?p=5461", "label": "At-Bay: article on its site" }
+      },
+      "facts": {
+        "types": { "value": ["mga", "carrier"], "detail": "MGA and surplus-lines broker, with At-Bay Specialty Insurance Co. The admitted small-business product is written on Clear Blue paper.", "src": ["product", "admitted"] },
+        "paper": { "value": "Admitted small-business product: Clear Blue. Surplus-lines policies: insurers not named on the page.", "src": ["product", "admitted"] },
+        "am_best": { "value": "A-", "detail": "Clear Blue companies, per At-Bay materials.", "src": ["product", "admitted"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Surplus-lines policies only through licensed brokers (At-Bay Broker Platform). The admitted small-business product is sold through partners and an API.", "src": ["product", "admitted"] },
+        "revenue_max_usd": { "value": 5000000000, "detail": "Primary and excess: up to $5B revenue. Instant quotes on the broker platform: up to $100M revenue. Admitted small-business product (launched January 2023): up to $25M revenue ($5M if the business has no web domain), 47 states at launch. Figures come from 2022-2024 releases and the current product page.", "src": ["product", "bw2024", "admitted"] },
+        "limit_max_usd": { "value": 10000000, "detail": "Primary/excess up to $10M; instant-quote platform up to $3M; admitted small-business product up to $1M.", "src": ["product", "bw2024", "admitted"] },
+        "products": { "value": ["At-Bay Cyber (Core, Advanced and Complete packages)", "Admitted small-business cyber", "Technology E&O"], "src": ["product", "admitted"] },
+        "coverages": {
+          "business_interruption": { "value": "yes", "src": ["product"] },
+          "contingent_bi": { "value": "yes", "src": ["product"] },
+          "ransomware": { "value": "yes", "detail": "Cyber extortion, including cryptocurrency.", "src": ["product"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Social engineering and invoice manipulation. Financial-fraud sublimit up to $500k (Core) or $1M (Complete).", "src": ["product"] },
+          "regulatory": { "value": "yes", "detail": "Listed as privacy regulatory (GDPR/CCPA).", "src": ["product"] },
+          "bricking": { "value": "yes", "detail": "Cryptojacking and bricking at full limits.", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["System failure", "Reputational harm", "Cryptojacking"], "src": ["product"] },
+        "retentions": { "value": "Not published. Advanced package: reduced ransomware retention. Complete package: $0 fraud retention.", "src": ["product"] },
+        "services": { "value": "Stance security platform included with every policy; vCISO, training and Fraud Defense; managed detection and response (MDR) sold separately.", "src": ["product", "blog"] }
+      }
+    },
+    {
+      "id": "cowbell",
+      "name": "Cowbell",
+      "full_name": "Cowbell Cyber",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://cowbell.insure/prime-100-pro/", "label": "Cowbell: Prime 100 Pro page" },
+        "comparison": { "url": "https://cowbell.insure/wp-content/uploads/pdfs/CB-CyberProductComparisonPrime100vsPrime250vsPrimePro.pdf", "label": "Cowbell: product comparison sheet (PDF)" },
+        "it": { "url": "https://www.insurancetimes.co.uk/news/cowbell-expands-cyber-insurance-distribution-through-new-partnership/1445611.article", "label": "Insurance Times: Cowbell distribution partnership" },
+        "blog": { "url": "https://cowbell.insure/?p=18581", "label": "Cowbell: article on its site" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "detail": "Managing general agent / underwriter running admitted and surplus-lines programs.", "src": ["product", "comparison"] },
+        "paper": { "value": "Palomar Specialty Insurance Company (Prime 100 / Pro, admitted); Chaucer (Prime One); other insurers for Prime Plus excess.", "src": ["product", "comparison"] },
+        "am_best": { "value": "A", "detail": "Palomar: A (Excellent) per the product page. A Cowbell comparison sheet says A- VIII; the two sources disagree.", "src": ["product", "comparison"], "confidence": "low" },
+        "how_to_buy": { "value": "agent_broker", "detail": "Through agents and brokers (broker portal), and through API partners such as Zywave.", "src": ["product", "it"] },
+        "revenue_max_usd": { "value": 100000000, "detail": "Prime 100 / Pro: up to $100M revenue. Businesses under $50M revenue answer only 6 underwriting questions. 48 states.", "src": ["product"] },
+        "limit_max_usd": { "value": 10000000, "detail": "Prime 100 Pro up to $3M; Prime Plus (excess) up to $5M; Prime One up to $10M.", "src": ["product", "comparison"] },
+        "products": { "value": ["Prime 100", "Prime 100 Pro", "Prime 250", "Prime Plus (excess)", "Prime One"], "src": ["product", "comparison"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "detail": "Listed as breach fund.", "src": ["product", "comparison"] },
+          "ransomware": { "value": "yes", "detail": "Listed as extortion.", "src": ["product", "comparison"] },
+          "business_interruption": { "value": "yes", "detail": "Business interruption and extra expense.", "src": ["product", "comparison"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Cyber crime. Social engineering cover requires a documented verification procedure.", "src": ["product", "comparison"] },
+          "contingent_bi": { "value": "optional", "detail": "Available by endorsement.", "src": ["product", "comparison"] },
+          "bricking": { "value": "optional", "detail": "Available by endorsement.", "src": ["product", "comparison"] }
+        },
+        "other_coverages": { "value": ["Data restoration", "Endorsements: system failure, cryptojacking, waiver of subrogation, breach counsel"], "src": ["product", "comparison"] },
+        "exclusions": { "value": "Social engineering cover requires the business to have a documented verification procedure.", "src": ["product", "comparison"] },
+        "services": { "value": "Cowbell Factors risk ratings, Cowbell Insights, free security awareness training in the first year (Wizer), 24/7 claims, Cowbell Resiliency Services.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "hiscox",
+      "name": "Hiscox",
+      "full_name": "Hiscox USA (Hiscox Insurance Company Inc.)",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Hiscox's own website blocked automated reading during research; several facts come from secondary sources.",
+      "sources": {
+        "partner": { "url": "https://www.hiscox.com/partner-agent/cyber", "label": "Hiscox: cyber for partner agents" },
+        "nerdwallet": { "url": "https://www.nerdwallet.com/business/insurance/learn/hiscox-business-insurance", "label": "NerdWallet: Hiscox business insurance (secondary)" },
+        "geico": { "url": "https://geico.com/cyber-liability-insurance", "label": "GEICO: cyber liability insurance page" },
+        "benzinga": { "url": "https://www.benzinga.com/money/hiscox-insurance-review", "label": "Benzinga: Hiscox review (secondary)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["nerdwallet"] },
+        "paper": { "value": "Hiscox Insurance Company Inc. (Chicago).", "src": ["nerdwallet"] },
+        "am_best": { "value": "A", "detail": "A (Excellent), from secondary sources; not confirmed on Hiscox's or AM Best's site.", "src": ["nerdwallet", "benzinga"], "confidence": "low" },
+        "how_to_buy": { "value": "both", "detail": "Online direct, through independent agents, and through a GEICO Insurance Agency referral line.", "src": ["partner", "geico", "nerdwallet"] },
+        "revenue_max_usd": { "value": null, "detail": "Small businesses. Not available in all states or for all business types. No revenue figure published.", "src": ["nerdwallet"] },
+        "products": { "value": ["Cyber Security Insurance"], "src": ["nerdwallet"] }
+      }
+    },
+    {
+      "id": "hartford",
+      "name": "The Hartford",
+      "full_name": "The Hartford",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["The Hartford"],
+      "sources": {
+        "product": { "url": "https://www.thehartford.com/business-insurance/cyber-insurance", "label": "The Hartford: cyber insurance page" },
+        "news": { "url": "https://newsroom.thehartford.com/newsroom-home/news-releases/news-release-details/2025/The-Hartford-Bolsters-Cyber-Insurance-for-Small-Businesses/default.aspx", "label": "The Hartford newsroom, 2025" },
+        "ib": { "url": "https://www.insurancebusinessmag.com/us/news/cyber/the-hartford-expands-cyber-coverage-for-small-businesses-550562.aspx", "label": "Insurance Business: The Hartford expands cyber coverage" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "both", "detail": "Online quote on thehartford.com plus appointed agents and brokers. Availability varies by state; sources disagree on which states are excluded.", "src": ["product", "ib"] },
+        "revenue_max_usd": { "value": null, "detail": "Small businesses; sold with the Spectrum business owner's policy. CyberChoice First Response was added to the ICON agent platform in September 2025. No revenue figure published.", "src": ["news", "ib"] },
+        "products": { "value": ["CyberChoice First Response", "Spectrum cyber coverage"], "src": ["product", "news"] }
+      }
+    },
+    {
+      "id": "embroker",
+      "name": "Embroker",
+      "full_name": "Embroker Insurance Services",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Several facts come from a May 2024 sell sheet and may have changed.",
+      "sources": {
+        "product": { "url": "https://www.embroker.com/cyber-insurance/", "label": "Embroker: cyber insurance page" },
+        "access": { "url": "https://access.embroker.com/for-brokers/tech-eo-cyber/", "label": "Embroker Access: Tech E&O / Cyber for brokers" },
+        "sheet": { "url": "https://access.embroker.com/wp-content/uploads/2024/06/Access_Tech-EO_Cyber_Sell-Sheet_May-2024.pdf", "label": "Embroker Access sell sheet, May 2024 (PDF)" }
+      },
+      "facts": {
+        "types": { "value": ["broker", "mga"], "detail": "Digital broker / MGA. \"Embroker Access\" gives other brokers access to its programs.", "src": ["product", "access"] },
+        "paper": { "value": "Everspan Indemnity Insurance Company (Access Tech E&O / Cyber, May 2024 sell sheet).", "src": ["sheet"] },
+        "am_best": { "value": "A-", "detail": "Everspan, A- (Excellent), per the May 2024 sell sheet.", "src": ["sheet"] },
+        "how_to_buy": { "value": "both", "detail": "Online application at Embroker; other brokers use the Access portal. The excess program needs a surplus-lines licence.", "src": ["product", "access"] },
+        "revenue_max_usd": { "value": null, "detail": "Startups, technology and financial services businesses. No revenue figure published.", "src": ["product"] },
+        "limit_max_usd": { "value": 5000000, "detail": "Up to $5M (2024 sell sheet).", "src": ["sheet"] },
+        "products": { "value": ["Cyber (direct)", "Tech E&O / Cyber (Access, through brokers)", "Excess Tech E&O / Cyber"], "src": ["product", "access"] },
+        "retentions": { "value": "From $5,000 (Access primary, 2024).", "src": ["sheet"] },
+        "exclusions": { "value": "The excess program does not write blockchain/crypto, network security companies, adult content, online gaming or biotech.", "src": ["access", "sheet"] }
+      }
+    },
+    {
+      "id": "vouch",
+      "name": "Vouch",
+      "full_name": "Vouch Specialty Insurance Services LLC",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.vouch.us/coverages/cyber", "label": "Vouch: cyber coverage page" },
+        "vanta": { "url": "https://help.vanta.com/en/articles/11345521-vanta-vouch-cyber-insurance", "label": "Vanta help center: Vanta + Vouch" },
+        "carta": { "url": "https://carta.com/blog/carta-vouch-partnership/", "label": "Carta: Vouch partnership" }
+      },
+      "facts": {
+        "types": { "value": ["broker"], "detail": "Digital broker, not an insurer. Places policies with several insurers, which are not named.", "src": ["product"] },
+        "how_to_buy": { "value": "both", "detail": "Online application, with advisors available.", "src": ["product"] },
+        "revenue_max_usd": { "value": null, "detail": "Venture-backed startups and technology companies. No revenue figure published.", "src": ["product", "carta"] },
+        "limit_max_usd": { "value": null, "detail": "Vouch's page discusses limits from $1M to $5M and above, and $10M or more for enterprise contracts. No maximum stated.", "src": ["product"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "src": ["product"] },
+          "business_interruption": { "value": "yes", "src": ["product"] },
+          "ransomware": { "value": "yes", "detail": "Listed as extortion.", "src": ["product"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Listed as social engineering.", "src": ["product"] },
+          "regulatory": { "value": "yes", "detail": "Listed as regulatory.", "src": ["product"] },
+          "media": { "value": "yes", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["Forensics", "Data restoration", "Privacy / network liability"], "src": ["product"] },
+        "security_requirements": { "value": "Underwriting considers MFA, endpoint detection and response (EDR), offline backups, an incident response plan, patching cadence and vendor risk.", "src": ["product", "vanta"] }
+      }
+    },
+    {
+      "id": "next",
+      "name": "NEXT Insurance",
+      "full_name": "ERGO NEXT Insurance",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.nextinsurance.com/cyber-liability-insurance", "label": "NEXT: cyber liability insurance page" },
+        "inn": { "url": "https://insurancenewsnet.com/oarticle/next-insurance-unveils-next-pro-providing-broader-coverage-and-smarter-pricing-for-professional-services-businesses-and-agents", "label": "InsuranceNewsNet: NEXT Pro launch" }
+      },
+      "facts": {
+        "types": { "value": ["broker", "carrier"], "detail": "Digital agency with affiliated insurers.", "src": ["product", "inn"] },
+        "paper": { "value": null, "detail": "The issuing insurer is not named on the cyber page.", "src": ["product"] },
+        "how_to_buy": { "value": "online", "detail": "Online quote (about 10 minutes); advisors by phone. Not available in all states.", "src": ["product"] },
+        "revenue_max_usd": { "value": null, "detail": "Micro and small businesses. Cyber is sold only as an add-on to general liability or professional liability, not on its own. No revenue figure published.", "src": ["product"] },
+        "limit_max_usd": { "value": 250000, "detail": "Up to $250,000.", "src": ["product"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "src": ["product"] },
+          "ransomware": { "value": "yes", "detail": "Requires the insurer's consent and notice to law enforcement.", "src": ["product"] },
+          "business_interruption": { "value": "yes", "src": ["product"] },
+          "regulatory": { "value": "yes", "detail": "Legal defense and some regulatory penalties.", "src": ["product"] },
+          "pci": { "value": "no", "detail": "PCI DSS non-compliance is listed as an exclusion.", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["Reputation support"], "src": ["product"] },
+        "exclusions": { "value": "Intentional acts, known incidents, war and state-sponsored attacks, PCI DSS non-compliance.", "src": ["product"] },
+        "corporate": { "value": "Part of ERGO / Munich Re (operating as ERGO NEXT Insurance).", "src": ["product", "inn"] }
+      }
+    },
+    {
+      "id": "biberk",
+      "name": "biBERK",
+      "full_name": "Berkshire Hathaway Direct Insurance Agency",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.biberk.com/small-business-insurance/cyber-insurance", "label": "biBERK: cyber insurance page" }
+      },
+      "facts": {
+        "types": { "value": ["broker"], "detail": "Direct agency (Berkshire Hathaway Direct Insurance Agency). The underwriting insurer is not named.", "src": ["product"] },
+        "how_to_buy": { "value": "online", "detail": "Online or by phone; no broker.", "src": ["product"] },
+        "revenue_max_usd": { "value": null, "detail": "Small businesses. Sold as an add-on to general liability, professional liability or a business owner's policy. No revenue figure published.", "src": ["product"] },
+        "limit_max_usd": { "value": 1000000, "detail": "Base cover: $50k response expenses plus $50k defense. Add-on up to $1M.", "src": ["product"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "detail": "Incident response: forensics, legal, notification, PR.", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["Third-party defense / liability", "Credit card fraud, hacks and breaches"], "src": ["product"] },
+        "exclusions": { "value": "Services for affected individuals are included only with a business owner's policy.", "src": ["product"] },
+        "corporate": { "value": "Part of Berkshire Hathaway.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "thimble",
+      "name": "Thimble",
+      "full_name": "Verifly Insurance Services, d/b/a Thimble",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.thimble.com/small-business-insurance/cyber-insurance", "label": "Thimble: cyber insurance page" },
+        "review": { "url": "https://www.moneycrashers.com/thimble-review/", "label": "Money Crashers: Thimble review (secondary)" },
+        "arch": { "url": "https://insurance.archgroup.com/north-america/united-states/offering/cyber/", "label": "Arch: cyber page" }
+      },
+      "facts": {
+        "types": { "value": ["mga", "broker"], "detail": "MGA / digital agency. The underwriting insurer is not named.", "src": ["product"] },
+        "how_to_buy": { "value": "online", "detail": "Online or in the app; annual policy.", "src": ["product"] },
+        "revenue_max_usd": { "value": null, "detail": "Micro and small businesses, gig workers and contractors; select states. No revenue figure published.", "src": ["product"] },
+        "limit_max_usd": { "value": null, "detail": "Not stated on the current page. An older page (secondary source) said $50k or $100k.", "src": ["product", "review"], "confidence": "low" },
+        "coverages": {
+          "breach_response": { "value": "yes", "src": ["product"] },
+          "ransomware": { "value": "yes", "detail": "Listed as extortion payments.", "src": ["product"] },
+          "regulatory": { "value": "yes", "detail": "Listed as regulatory fines.", "src": ["product"] },
+          "media": { "value": "yes", "detail": "Listed as multimedia liability.", "src": ["product"] }
+        },
+        "other_coverages": { "value": ["Data recovery", "Reputation repair", "Cybercrime theft", "Privacy liability"], "src": ["product"] },
+        "corporate": { "value": "Owned by Arch since 2023.", "src": ["arch", "product"] }
+      }
+    },
+    {
+      "id": "founder-shield",
+      "name": "Founder Shield",
+      "full_name": "Founder Shield (Innovation Practice of The Baldwin Group)",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Insurers, limits and terms were not found.",
+      "sources": {
+        "cyber": { "url": "https://foundershield.com/insurance/cyber/", "label": "Founder Shield: cyber page" },
+        "startups": { "url": "https://foundershield.com/insurance/startups", "label": "Founder Shield: startups page" }
+      },
+      "facts": {
+        "types": { "value": ["broker"], "detail": "Retail broker.", "src": ["cyber", "startups"] },
+        "how_to_buy": { "value": "both", "detail": "Online application plus advisors.", "src": ["cyber"] },
+        "revenue_max_usd": { "value": null, "detail": "Startups and technology companies. No revenue figure published.", "src": ["startups"] },
+        "corporate": { "value": "Part of The Baldwin Group (Innovation Practice).", "src": ["cyber", "startups"] }
+      }
+    },
+    {
+      "id": "resilience",
+      "name": "Resilience",
+      "full_name": "Resilience Cyber Insurance Solutions",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "insurer": { "url": "https://theinsurer.com/?p=25237", "label": "The Insurer: Resilience article" },
+        "ij": { "url": "https://www.insurancejournal.com/news/international/2022/01/20/650068.htm", "label": "Insurance Journal, Jan 2022 (Lloyd's coverholder)" },
+        "ii": { "url": "https://www.intelligentinsurer.com/insurance/resilience-expands-into-europe-with-hdi-backing-and-new-approach-to-cyber-32828", "label": "Intelligent Insurer: Resilience expands into Europe" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "detail": "MGA / program manager; Lloyd's coverholder since January 2022.", "src": ["insurer", "ij"] },
+        "paper": { "value": "Intact Insurance Specialty Solutions; Homeland Insurance Co. of New York / Delaware.", "src": ["insurer", "ij"] },
+        "am_best": { "value": "A+", "detail": "Intact paper, per press coverage.", "src": ["insurer"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["insurer", "ii"] },
+        "revenue_max_usd": { "value": null, "detail": "Positioned for mid-market businesses; no minimum or maximum revenue found.", "src": ["ii", "insurer"] }
+      }
+    },
+    {
+      "id": "measured",
+      "name": "Measured Insurance",
+      "full_name": "Measured Analytics & Insurance",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "No 2026 information found; the newest source is from 2023.",
+      "sources": {
+        "ib": { "url": "https://insurancebusinessmag.com/us/news/cyber/measured-analytics-and-insurance-introduces-new-cyber-insurance-product-405430.aspx", "label": "Insurance Business: Measured introduces cyber product" },
+        "inn": { "url": "https://insurancenewsnet.com/oarticle/measured-insurance-partners-with-canopius-and-long-time-backer-scor-to-expand-critical-cyber-insurance-solutions-for-small-and-midsize-businesses-in-the-u-s", "label": "InsuranceNewsNet: Measured partners with Canopius and SCOR" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "src": ["ib", "inn"] },
+        "paper": { "value": "Canopius and SCOR capacity (per press).", "src": ["inn"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Through brokers and partners.", "src": ["ib", "inn"] },
+        "revenue_max_usd": { "value": null, "detail": "Small and mid-sized businesses. No revenue figure published.", "src": ["inn"] },
+        "products": { "value": ["CyberGuard (2023)"], "src": ["ib"] }
+      }
+    },
+    {
+      "id": "hsb",
+      "name": "HSB",
+      "full_name": "HSB (Hartford Steam Boiler), part of Munich Re",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "suite": { "url": "https://www.munichre.com/hsb/en/products/cyber-insurance/commercial-cyber-insurance/hsb-cyber-suite.html", "label": "HSB: Cyber Suite page" },
+        "pr": { "url": "https://www.munichre.com/hsb/en/press-and-publications/press-releases/2025/2025-07-16-expanded-cyber-coverage.html", "label": "HSB press release, July 2025" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Specialty insurer that sells through partner insurers, agents and MGAs.", "src": ["suite"] },
+        "how_to_buy": { "value": "partner", "detail": "Built into small-business policies sold by partner insurers.", "src": ["suite"] },
+        "limit_max_usd": { "value": 1000000, "detail": "HSB Cyber Suite: $50k to $1M.", "src": ["suite"] },
+        "products": { "value": ["HSB Cyber Suite (incl. Micro Cyber)", "HSB Total Cyber"], "src": ["suite", "pr"] },
+        "coverages": {
+          "breach_response": { "value": "yes", "detail": "Listed as data breach.", "src": ["suite"] },
+          "ftf_social_engineering": { "value": "yes", "detail": "Listed as executive computer fraud, invoice manipulation and business impersonation fraud.", "src": ["suite", "pr"] }
+        },
+        "other_coverages": { "value": ["Computer attack", "Identity theft", "Business identity theft liability", "Cryptojacking"], "src": ["suite", "pr"] },
+        "corporate": { "value": "Part of Munich Re.", "src": ["suite"] }
+      }
+    },
+    {
+      "id": "cna",
+      "name": "CNA",
+      "full_name": "CNA",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Limits and retentions not found.",
+      "forms_carrier": ["CNA"],
+      "sources": {
+        "cyber": { "url": "https://www.cna.com/products/cyber", "label": "CNA: cyber page" },
+        "connect": { "url": "https://www.cna.com/products/cna-connect", "label": "CNA: CNA Connect page" },
+        "epack": { "url": "https://www.cna.com/sites/default/files/assets/epack-3-cyber-media-technology-professional-liability-ss.pdf", "label": "CNA: Epack 3 sell sheet (PDF)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Insurance company (admitted).", "src": ["cyber"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["cyber"] },
+        "revenue_max_usd": { "value": null, "detail": "Small and mid-sized businesses. Epack 3 material mentions a ransomware supplement for businesses under $100M revenue; the CNA Connect package serves businesses up to $30M revenue. No overall cyber revenue limit found.", "src": ["epack", "connect"] },
+        "products": { "value": ["Epack 3 (modular cyber / media / technology / professional)", "CyberRisk", "NetProtect"], "src": ["cyber", "epack"] }
+      }
+    },
+    {
+      "id": "zurich",
+      "name": "Zurich North America",
+      "full_name": "Zurich North America (parent of Beazley since 2026-10-01)",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "No small-business cyber details found.",
+      "sources": {
+        "money": { "url": "https://money.com/best-cyber-insurance/?amp=true", "label": "Money.com cyber insurance article (secondary)" },
+        "ij": { "url": "https://www.insurancejournal.com/magazines/mag-features/2026/10/19/889110.htm", "label": "Insurance Journal, Oct 2026 (Zurich-Beazley deal)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["money"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["money"] },
+        "revenue_max_usd": { "value": null, "detail": "Focus on midsize and large businesses. No revenue figure published.", "src": ["money"] },
+        "limit_max_usd": { "value": 25000000, "detail": "Up to $25M (secondary source).", "src": ["money"] },
+        "corporate": { "value": "Completed its acquisition of Beazley effective 2026-10-01.", "src": ["ij"], "confidence": "high" }
+      }
+    },
+    {
+      "id": "axa-xl",
+      "name": "AXA XL",
+      "full_name": "AXA XL",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "ib_guide": { "url": "https://www.insurancebusinessmag.com/us/guides/top-cyber-insurance-companies-us-brokers-should-know-557207.aspx", "label": "Insurance Business: cyber insurers brokers should know" },
+        "ib_sme": { "url": "https://www.insurancebusinessmag.com/us/news/cyber/cyber-market-maturity-opens-door-to-sme-expansion-axa-xl-578929.aspx", "label": "Insurance Business: AXA XL on SME cyber" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["ib_guide"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["ib_guide"] },
+        "revenue_max_usd": { "value": null, "detail": "Cyber for small technology and professional-services firms. No revenue figure found.", "src": ["ib_sme"] }
+      }
+    },
+    {
+      "id": "tmhcc",
+      "name": "Tokio Marine HCC",
+      "full_name": "Tokio Marine HCC, Cyber & Professional Lines Group",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Tokio Marine HCC"],
+      "sources": {
+        "appetite": { "url": "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cyber_broadappetitesheet_1225.pdf", "label": "TMHCC: cyber appetite sheet, Dec 2025 (PDF)" },
+        "ib_share": { "url": "https://www.insurancebusinessmag.com/us/guides/the-10-best-cyber-insurance-companies-based-on-us-market-share-561449.aspx", "label": "Insurance Business: US cyber market share guide" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Insurance company / specialty underwriter.", "src": ["appetite", "ib_share"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Through brokers, by portal, API or email submission.", "src": ["appetite"] },
+        "revenue_max_usd": { "value": 100000000, "detail": "December 2025 appetite sheet: revenue just under $100M and fewer than 1 million records; a separate small tier of about $10M revenue with $500k to $2M limits. Read from a search summary, not the full sheet.", "src": ["appetite"], "confidence": "low" },
+        "limit_max_usd": { "value": 3000000, "detail": "Appetite sheet: $250k to $3M. Read from a search summary, not the full sheet.", "src": ["appetite"], "confidence": "low" }
+      }
+    },
+    {
+      "id": "markel",
+      "name": "Markel",
+      "full_name": "Markel",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "US small-business cyber positioning is unclear.",
+      "sources": {
+        "product": { "url": "https://markel.com/us/commercial/professional-and-management-liability/cyber", "label": "Markel: cyber page" },
+        "ij": { "url": "https://www.insurancejournal.com/news/national/2026/02/20/858818.htm", "label": "Insurance Journal, Feb 2026 (Markel and Upfort)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["Cyber 360"], "src": ["product"] },
+        "services": { "value": "Upfort Shield for eligible US policyholders (from February 2026); NetDiligence eRiskHub.", "src": ["ij", "product"] }
+      }
+    },
+    {
+      "id": "sompo",
+      "name": "Sompo International",
+      "full_name": "Sompo International",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Few details found.",
+      "sources": {
+        "ib_share": { "url": "https://www.insurancebusinessmag.com/us/guides/the-10-best-cyber-insurance-companies-based-on-us-market-share-561449.aspx", "label": "Insurance Business: US cyber market share guide" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["ib_share"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["ib_share"] },
+        "products": { "value": ["Sompo Premier"], "src": ["ib_share"] }
+      }
+    },
+    {
+      "id": "liberty-ironshore",
+      "name": "Liberty Mutual / Ironshore",
+      "full_name": "Liberty Mutual / Ironshore",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://business.libertymutual.com/?p=26979", "label": "Liberty Mutual Business: article on its site" },
+        "k2": { "url": "https://insurancenewsnet.com/oarticle/k2-cyber-adds-another-major-partner-to-deliver-intelligent-cyber-insurance-to-small-and-medium-businesses", "label": "InsuranceNewsNet: K2 Cyber adds partner (June 2025)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product", "k2"] },
+        "products": { "value": ["Data Insure (Ironshore)"], "src": ["product"] },
+        "corporate": { "value": "Partner of the MGA K2 Cyber (announced June 2025).", "src": ["k2"] }
+      }
+    },
+    {
+      "id": "arch",
+      "name": "Arch Insurance",
+      "full_name": "Arch Insurance",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "forms_carrier": ["Arch"],
+      "sources": {
+        "product": { "url": "https://insurance.archgroup.com/north-america/united-states/offering/cyber/", "label": "Arch: cyber page" },
+        "amwins": { "url": "https://www.amwins.com/solutions/brokerage/professional-lines/digital-markets", "label": "Amwins: digital markets (InstantQuote)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "detail": "Through brokers. NetSafe is also available through Amwins InstantQuote (a wholesale broker platform).", "src": ["product", "amwins"] },
+        "revenue_max_usd": { "value": "no_cap", "detail": "NetSafe: $100M revenue or less. CyPro: over $100M.", "src": ["product"] },
+        "products": { "value": ["Arch NetSafe ($100M revenue or less)", "Arch CyPro (over $100M revenue)"], "src": ["product"] },
+        "corporate": { "value": "Owns Thimble.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "berkley",
+      "name": "Berkley Cyber Risk Solutions",
+      "full_name": "Berkley Cyber Risk Solutions (W. R. Berkley)",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.berkley.com/business-insurance/cyber", "label": "Berkley: cyber page" },
+        "bw": { "url": "https://www.businesswire.com/news/home/20240501602973/en", "label": "Business Wire, May 2024 (Berkley crisis counseling cover)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "detail": "Part of the W. R. Berkley insurance group.", "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["Berkley Cyber Risk Protect"], "src": ["product"] },
+        "other_coverages": { "value": ["Crisis counseling (added May 2024)"], "src": ["bw"] }
+      }
+    },
+    {
+      "id": "coterie",
+      "name": "Coterie Insurance",
+      "full_name": "Coterie Insurance",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Found by search; details not verified.",
+      "sources": {
+        "pr": { "url": "https://coterieinsurance.com/newsroom/press-releases/coterie-now-offers-cyber/", "label": "Coterie press release: Coterie now offers cyber" },
+        "rn": { "url": "https://www.reinsurancene.ws/coterie-teams-up-with-berkley-re-to-provide-cyber-insurance-for-evolving-business-risks/", "label": "Reinsurance News: Coterie and Berkley Re" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "detail": "Small-business MGA.", "src": ["pr", "rn"] },
+        "paper": { "value": "Berkley Re capacity (per press).", "src": ["rn"] },
+        "how_to_buy": { "value": "both", "detail": "Agents, API partners and online (not verified).", "src": ["pr"] }
+      }
+    },
+    {
+      "id": "hanover",
+      "name": "The Hanover",
+      "full_name": "The Hanover Insurance Group",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "listing": { "url": "https://www.sourceforge.net/software/product/The-Hanover", "label": "SourceForge listing (third-party)" },
+        "doc": { "url": "https://webcache.brandmaker.com/1270_1532350107071.original.html", "label": "Hanover product document (older, cached copy)" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["doc"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["doc"] },
+        "limit_max_usd": { "value": null, "detail": "Sources conflict: an older document says up to $1M; a third-party listing says up to $10M.", "src": ["doc", "listing"] },
+        "products": { "value": ["Cyber Advantage (attached to a business owner's or package policy)"], "src": ["doc"] }
+      }
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "full_name": "Nationwide",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "Limits not found. Small-business cyber appears to be backed by HSB (not confirmed).",
+      "sources": {
+        "product": { "url": "https://nationwide.com/business/insurance/management-liability-specialty/products/cyber-and-professional-liability", "label": "Nationwide: cyber and professional liability page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] }
+      }
+    },
+    {
+      "id": "phly",
+      "name": "Philadelphia Insurance Companies",
+      "full_name": "Philadelphia Insurance Companies (PHLY), a Tokio Marine company",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.phly.com/products/CyberSecurity.aspx", "label": "PHLY: cyber security liability page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "revenue_max_usd": { "value": 250000000, "detail": "Revenue up to $250M.", "src": ["product"] },
+        "limit_max_usd": { "value": 20000000, "detail": "Up to $20M for select risks.", "src": ["product"] },
+        "corporate": { "value": "Part of Tokio Marine.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "cincinnati",
+      "name": "Cincinnati Insurance",
+      "full_name": "The Cincinnati Insurance Companies",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.cinfin.com/business-insurance/products/cyber-risk", "label": "Cincinnati Insurance: cyber risk page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "revenue_max_usd": { "value": null, "detail": "Add-on to a commercial or management liability policy. No revenue figure published.", "src": ["product"] },
+        "products": { "value": ["Cincinnati Data Defender", "Cyber Defense"], "src": ["product"] }
+      }
+    },
+    {
+      "id": "westfield",
+      "name": "Westfield Insurance",
+      "full_name": "Westfield Insurance",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.westfieldinsurance.com/insurance/business-insurance/coverages/cyber-suite", "label": "Westfield: Cyber Suite page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["Cyber Suite"], "src": ["product"] },
+        "services": { "value": "eRiskHub.", "src": ["product"] }
+      }
+    },
+    {
+      "id": "erie",
+      "name": "Erie Insurance",
+      "full_name": "Erie Insurance",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.erieinsurance.com/business-insurance/cybersuite", "label": "Erie: Cyber Suite page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["Cyber Suite (requires an ErieSecure Business policy)"], "src": ["product"] }
+      }
+    },
+    {
+      "id": "qbe",
+      "name": "QBE North America",
+      "full_name": "QBE North America",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://qbe.com/us/cyber", "label": "QBE: cyber page" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["QCyberProtect"], "src": ["product"] }
+      }
+    },
+    {
+      "id": "crum-forster",
+      "name": "Crum & Forster",
+      "full_name": "Crum & Forster (Fairfax group)",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "product": { "url": "https://www.cfins.com/?p=15680", "label": "Crum & Forster: article on its site" },
+        "ib_share": { "url": "https://www.insurancebusinessmag.com/us/guides/the-10-best-cyber-insurance-companies-based-on-us-market-share-561449.aspx", "label": "Insurance Business: US cyber market share guide" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product"] },
+        "products": { "value": ["Simple Cyber", "Business Interruption Express"], "src": ["product"] },
+        "corporate": { "value": "Part of Fairfax (with Allied World and Brit).", "src": ["ib_share"] }
+      }
+    },
+    {
+      "id": "mulberri",
+      "name": "Mulberri",
+      "full_name": "Mulberri",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "ff": { "url": "https://www.fintechfutures.com/press-releases/mulberri-launches-cyber-insurance-mga-for-small-and-medium-sized-businesses", "label": "FinTech Futures: Mulberri launches cyber MGA" },
+        "insurer": { "url": "https://theinsurer.com/?p=33068", "label": "The Insurer: Mulberri article" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "src": ["ff"] },
+        "paper": { "value": "Park National (Kestrel), per The Insurer.", "src": ["insurer"] },
+        "how_to_buy": { "value": "partner", "detail": "Through partner and embedded channels.", "src": ["ff"] },
+        "limit_max_usd": { "value": 500000, "detail": "$250k and $500k options.", "src": ["ff", "insurer"] }
+      }
+    },
+    {
+      "id": "k2-cyber",
+      "name": "K2 Cyber",
+      "full_name": "K2 Insurance Services",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "k2": { "url": "https://insurancenewsnet.com/oarticle/k2-cyber-adds-another-major-partner-to-deliver-intelligent-cyber-insurance-to-small-and-medium-businesses", "label": "InsuranceNewsNet: K2 Cyber adds partner (June 2025)" }
+      },
+      "facts": {
+        "types": { "value": ["mga"], "src": ["k2"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["k2"] },
+        "revenue_max_usd": { "value": null, "detail": "Small and medium-sized businesses. No revenue figure published.", "src": ["k2"] },
+        "corporate": { "value": "Partners include Liberty Mutual / Ironshore (announced June 2025).", "src": ["k2"] }
+      }
+    },
+    {
+      "id": "insureon",
+      "name": "Insureon",
+      "full_name": "Insureon",
+      "record_confidence": "medium",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "sources": {
+        "faq": { "url": "https://www.insureon.com/small-business-insurance/cyber-liability/faq", "label": "Insureon: cyber liability FAQ" },
+        "trends": { "url": "https://www.insureon.com/about-us/insureon-cyber-insurance-trends-2026", "label": "Insureon: cyber insurance trends 2026" }
+      },
+      "facts": {
+        "types": { "value": ["broker"], "detail": "Digital broker / marketplace working with 40+ insurers.", "src": ["faq", "trends"] },
+        "how_to_buy": { "value": "both", "detail": "Online, and through licensed agents.", "src": ["faq"] }
+      }
+    },
+    {
+      "id": "aig",
+      "name": "AIG",
+      "full_name": "AIG",
+      "record_confidence": "low",
+      "as_of": "2026-12-16",
+      "referral_url": null,
+      "note": "US small-business online quoting was not confirmed.",
+      "sources": {
+        "product": { "url": "https://aig.com/business/insurance/cyber", "label": "AIG: cyber page" },
+        "lc": { "url": "https://AIG.com/content/dam/aig/america-canada/us/documents/business/cyber/02_aig-cyber-loss-control-services-for-small-businesses-ua.pdf", "label": "AIG: loss control services for small businesses (PDF)" },
+        "ib_guide": { "url": "https://www.insurancebusinessmag.com/us/guides/top-cyber-insurance-companies-us-brokers-should-know-557207.aspx", "label": "Insurance Business: cyber insurers brokers should know" }
+      },
+      "facts": {
+        "types": { "value": ["carrier"], "src": ["product"] },
+        "how_to_buy": { "value": "agent_broker", "src": ["product", "ib_guide"] },
+        "revenue_max_usd": { "value": null, "detail": "Broker guides mostly mention it for larger and regulated businesses. AIG publishes a loss-control services tier for small organisations. No revenue figure published.", "src": ["ib_guide", "lc"] },
+        "products": { "value": ["CyberEdge"], "src": ["product"] },
+        "services": { "value": "Loss-control services for small businesses.", "src": ["lc"] }
+      }
+    }
+  ],
+  "market_reports": [
+    {
+      "id": "vouch-median",
+      "publisher": "Vouch (a digital insurance broker listed on this site)",
+      "title": "Median annual premium for standalone cyber insurance among Vouch customers",
+      "period": "As published on Vouch's cyber page (read 2026-12-16)",
+      "as_of": "2026-12-16",
+      "figures": [
+        { "label": "All Vouch customers", "value": "$2,755 per year (median)" },
+        { "label": "Revenue under $1M", "value": "$2,080" },
+        { "label": "Revenue $1M to $2M", "value": "$4,080" },
+        { "label": "Revenue $2M to $5M", "value": "$5,300" },
+        { "label": "Revenue $5M to $10M", "value": "$7,080" },
+        { "label": "Revenue $10M and up", "value": "$9,200" }
+      ],
+      "caveat": "Vouch mainly serves venture-backed startups and technology companies, so these figures describe that group, not all small businesses.",
+      "sources": [{ "url": "https://www.vouch.us/coverages/cyber", "label": "Vouch: cyber coverage page" }]
+    },
+    {
+      "id": "insureon-average",
+      "publisher": "Insureon (an online insurance broker listed on this site)",
+      "title": "Average cyber premium paid by Insureon small-business customers",
+      "period": "As published on Insureon's cyber FAQ (read 2026-12-16)",
+      "as_of": "2026-12-16",
+      "figures": [
+        { "label": "Average", "value": "About $129 per month (about $1,552 per year)" },
+        { "label": "Typical annual range", "value": "$400 to $8,000 or more" },
+        { "label": "Average deductible", "value": "$2,500" }
+      ],
+      "caveat": "Other Insureon pages give slightly different monthly averages ($134 to $145).",
+      "sources": [{ "url": "https://www.insureon.com/small-business-insurance/cyber-liability/faq", "label": "Insureon: cyber liability FAQ" }]
+    },
+    {
+      "id": "naic-market",
+      "publisher": "NAIC (National Association of Insurance Commissioners), as reported by the trade press",
+      "title": "Size of the US cyber insurance market",
+      "period": "NAIC 2026 report covering 2025 data",
+      "as_of": "2026-12-16",
+      "figures": [
+        { "label": "US domestic cyber direct written premium, 2025", "value": "About $7.46B (2024: $7.08B)" },
+        { "label": "Policies in force", "value": "About 5.8 million (up about 33%)" },
+        { "label": "Loss ratio", "value": "53.0 (2024: 48.7)" }
+      ],
+      "caveat": "These are whole-market totals, not what any one business pays. The NAIC report itself was not read in full; figures are from news coverage of it.",
+      "sources": [
+        { "url": "https://www.insurancejournal.com/magazines/mag-features/2026/11/09/891551.htm", "label": "Insurance Journal, Nov 2026" },
+        { "url": "https://www.claimsjournal.com/news/national/2026/10/28/340931.htm", "label": "Claims Journal, Oct 2026" },
+        { "url": "https://content.naic.org/sites/default/files/2026-report-cybersecurity-insurance-market.pdf", "label": "NAIC 2026 cybersecurity insurance market report (PDF)" }
+      ]
+    },
+    {
+      "id": "marsh-rates",
+      "publisher": "Marsh Global Insurance Market Index, as reported by the trade press",
+      "title": "Direction of cyber insurance rates",
+      "period": "Q3 2026",
+      "as_of": "2026-12-16",
+      "figures": [
+        { "label": "US cyber rates", "value": "Flat, after 13 straight quarters of decreases" },
+        { "label": "Global cyber rates", "value": "Down 4%" }
+      ],
+      "caveat": "A rate index describes the average change across the business Marsh places. It does not predict any one business's price.",
+      "sources": [
+        { "url": "https://www.insurancejournal.com/news/national/2026/10/21/889818.htm", "label": "Insurance Journal, Oct 2026" },
+        { "url": "https://www.insurancebusinessmag.com/us/news/cyber/us-cyber-rates-plateau-after-13-quarters-of-decline-but-europe-faces-faster-deterioration-600309.aspx", "label": "Insurance Business, Oct 2026" }
+      ]
+    }
+  ]
+}
