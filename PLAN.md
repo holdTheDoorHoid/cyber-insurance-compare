@@ -31,3 +31,17 @@ Based on research/carriers.md, research/forms.md, research/legal.md and DECISION
 ## Open questions for the owner
 - Project/site name (working name: cyber-insurance-compare).
 - Whether to run the Phase 2 questionnaire under a licensed partner later, which would allow more guidance.
+
+## Status 2026-12-16 (end of first build night)
+
+- LIVE: https://holdthedoorhoid.github.io/cyber-insurance-compare/ (deploys on push to main; workflow runs both test suites first).
+- Phase 1 done: 39 providers, sourced facts, filters, details, side-by-side, cost-reports section, About & disclosures.
+- Phase 2 done: answer-once page with 18 mapped forms (15 fill the PDF, 3 answer-sheet only) + 33 more forms as answer sheets; local save/export/import/clear; broker packet; CSP blocks all network calls.
+- Phase 3 in progress: 9 Gmail drafts waiting for the owner to send; web-form/phone insurers listed in research/outreach.md with text in research/outreach-message.md.
+
+### Next
+- Owner: send the drafts; submit the web forms / call the phone-only insurers.
+- Map the 33 newer forms to fill PDFs (they're answer-sheet only now).
+- Review mapping judgement calls (Corvus Q22, Arch prior-loss, Hartford "Insured" line, Coalition 7a/7b); merge the duplicate arch/beazley "user content" question.
+- Lazy-load pdf-lib (apply page script is 828 kB).
+- Fill per-coverage "Not published" chips as insurers reply; attorney review before any paid link (D-2).
