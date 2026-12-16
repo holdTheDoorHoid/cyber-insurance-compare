@@ -34,6 +34,16 @@ import { travelers_14304 } from './forms/travelers_14304'
 import { travelers_14104 } from './forms/travelers_14104'
 import { travelers_14204 } from './forms/travelers_14204'
 import { travelers_14305 } from './forms/travelers_14305'
+import { cfc_combined_usa } from './forms/cfc_combined_usa'
+import { beazley_f00765_ransomware } from './forms/beazley_f00765_ransomware'
+import { axis_rsw_1012729 } from './forms/axis_rsw_1012729'
+import { phly_nb_countrywide } from './forms/phly_nb_countrywide'
+import { phly_nb_fl } from './forms/phly_nb_fl'
+import { phly_nb_mt } from './forms/phly_nb_mt'
+import { phly_ren_countrywide } from './forms/phly_ren_countrywide'
+import { phly_ren_ny } from './forms/phly_ren_ny'
+import { markel_cyber360 } from './forms/markel_cyber360'
+import { markel_cyber360_supp } from './forms/markel_cyber360_supp'
 
 /** In the order the page lists them. */
 export const FORMS: FormMap[] = [
@@ -45,6 +55,9 @@ export const FORMS: FormMap[] = [
   axis_sb_1012985,
   travelers_14202, travelers_14301, travelers_14302, travelers_14303, travelers_14304, travelers_14104, travelers_14204,
   travelers_14305,
+  cfc_combined_usa, beazley_f00765_ransomware, axis_rsw_1012729,
+  phly_nb_countrywide, phly_nb_fl, phly_nb_mt, phly_ren_countrywide, phly_ren_ny,
+  markel_cyber360, markel_cyber360_supp,
 ]
 
 export const formById = (id: string): FormMap | undefined => FORMS.find(f => f.id === id)
