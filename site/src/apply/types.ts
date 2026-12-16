@@ -114,7 +114,7 @@ export interface FormMap {
   title: string
   formNumber: string
   edition: string
-  kind: 'new_business' | 'renewal' | 'supplemental_mfa' | 'supplemental_ransomware'
+  kind: 'new_business' | 'renewal' | 'supplemental_mfa' | 'supplemental_ransomware' | 'supplemental_other'
   /** Where the visitor downloads the official PDF. Rendered as a plain <a href>; never fetched. */
   sourceUrl: string
   recognize: Recognition
