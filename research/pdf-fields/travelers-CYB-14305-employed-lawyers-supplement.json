@@ -1,0 +1,2001 @@
+{
+ "file": "travelers-CYB-14305-employed-lawyers-supplement.pdf",
+ "sha256": "15077d2665c5911af8c0088e6fe26a6abd27737b59bc1b0ce3a447c16b769c6f",
+ "size": 1059197,
+ "encrypted": false,
+ "pageCount": 4,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 93,
+ "fields": [
+  {
+   "name": "InsuredName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      521,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddress",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      496.6,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCity",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      471.1,
+      284,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredState",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      366,
+      471.1,
+      61.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCode",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      443.1,
+      471.1,
+      107.3,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1CB-ApplicantPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.3,
+      414.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514.2,
+      414.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1-PaymentsMade",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      144.7,
+      287.1,
+      434,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-ElecSignature",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37.1,
+      460.8,
+      9.8,
+      9.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      43.3,
+      377.2,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-NameTitle",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      237.1,
+      367.2,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      452.9,
+      367.2,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      43.3,
+      340.2,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-LicenseNo",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      237.1,
+      340.2,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      32.7,
+      314.2,
+      199.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyContact",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      237.1,
+      314.2,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.9,
+      314.2,
+      122,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.9,
+      340.2,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1a-Employeeslicensed",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.1,
+      420.2,
+      97.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1b-LegalAssistants",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.1,
+      406.6,
+      97.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2-TotalNumber",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.1,
+      388.2,
+      97.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3CB-ForeignCountries",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      370.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      513.7,
+      370.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3-ForeignCountriesYesText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      57.9,
+      342.1,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3-ForeignCountriesYesText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      332.4,
+      355.3,
+      242.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4aCB-Contract",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      311.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      311.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4bCB-Copyright",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      299.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      299.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4cCB-Collection",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      285.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      285.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4dCB-Transaction",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      272.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      272.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4eCB-Enviroment",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      260.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      260.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4fCB-ERISA",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      247.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      247.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4gCB-Information",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      234.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      234.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4hCB-Law",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      221.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      221.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4iCB-Litigation",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      208.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      208.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4jCB-Securities",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      194.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      194.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5CB-Probono",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.2,
+      164.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      164.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5-Typeandhours",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.8,
+      150.1,
+      98.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CB-Moonlighting",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      120.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514,
+      120.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6-MoonlightingText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      58.8,
+      80.3,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6-MoonlightingText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      58.8,
+      66.5,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7CB-Legal",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.3,
+      726.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      726.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7-LegalText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      373.3,
+      711.2,
+      201,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7-LegalText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.3,
+      697.9,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8CB-Legalprofessionals",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      656.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      656.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-LegalprofessionalsText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      373.8,
+      641.4,
+      201,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-LegalprofessionalsText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.9,
+      628.2,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9CB-Providelegal",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      598.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      598.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9-ProvidelegalText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.9,
+      557.7,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10CB-Registrationstatements",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      540.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      540.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10aCB-BoardofDirectors",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      509.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      509.5,
+      8.1,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10bCB-OutsideCorp",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      496.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      496.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10cCB-Tax",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      472.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      472.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10dCB-Entity",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      458.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.1,
+      458.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11-Text1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      74.1,
+      430.1,
+      502.5,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11-Text2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      74.1,
+      416.7,
+      502.5,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12aCB-Newhires",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      350.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      350.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12bCB-Legaleducation",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      337.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      337.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12cCB-Documents",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      324.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      324.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12dCB-Documents",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      287.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      287.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-Legalopinions",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      239,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      239,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-Commission",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      226.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      226.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14CBSEC",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      207.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      207.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14SEC-Text1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      252.2,
+      193.9,
+      324,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14SEC-Text2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.1,
+      179.3,
+      519.1,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15CB-LegalProfessional",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.4,
+      126.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      126.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15-CircumstanceText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      367.9,
+      112.3,
+      208.8,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15-CircumstanceText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.7,
+      97.6,
+      519.1,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16CB-Complaint",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.7,
+      726.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514,
+      726.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16-ComplaintText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      58,
+      697.7,
+      502.5,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16-ComplaintText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      58,
+      684.9,
+      502.5,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "17CB-Employedlegal",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.4,
+      655.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      513.7,
+      655.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12-EmployedlawyerText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      356.4,
+      640.6,
+      220.2,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12-EmployedlawyerText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57.7,
+      625.7,
+      516.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18CB-Lawyerviolation",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.6,
+      585.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514,
+      585.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18-LawyerviolationText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      354.4,
+      569.9,
+      220.2,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18-LawyerviolationText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57.7,
+      555.9,
+      516.9,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18-LawyerviolationText3",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57.7,
+      542.1,
+      516.9,
+      11.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "19CB-Indemnification",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.3,
+      502.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514.2,
+      502.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "19CB-IndemnificationYes",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.3,
+      477.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514.2,
+      477.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-2000000Limit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      199.2,
+      446.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-1000000Limit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      59,
+      446.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-3000000Limit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      343.4,
+      446.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-4000000Limit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      59.2,
+      432.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-OtherLimit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      343.2,
+      432.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20-OtherText",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      386.3,
+      430.7,
+      189.2,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21-Expiringcarrier",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      144.7,
+      386.6,
+      434,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21-Expiringlimit",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      143.9,
+      373.2,
+      95,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21-Expirationdate",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      143.8,
+      359.2,
+      95.5,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21-Deductible",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      131.3,
+      345.5,
+      79.4,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21-Retroactivedate",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      153,
+      332.3,
+      71.8,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "22CB-DOCoverage",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      478.3,
+      314.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      514.2,
+      314.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "22-Expiringlimit",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      144.5,
+      273.4,
+      95,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "22-Expirationdate",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      142.9,
+      259.8,
+      95.5,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-5000000Limit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      199.5,
+      432.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditionalInfo",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37,
+      32.2,
+      537.7,
+      257
+     ]
+    }
+   ]
+  }
+ ]
+}

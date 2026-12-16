@@ -1,0 +1,641 @@
+{
+ "file": "travelers-CYB-14301-supplement.pdf",
+ "sha256": "bc0fc702d91baade0b912a9aa2a2e2b50626d647d23b55774ab9b791066e4ad1",
+ "size": 571778,
+ "encrypted": false,
+ "pageCount": 3,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 29,
+ "fields": [
+  {
+   "name": "AuthorizedRep-ElecSignature",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      37.6,
+      682.6,
+      9.1,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      48.7,
+      610.9,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-NameTitle",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      242.6,
+      597.9,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      458.4,
+      597.9,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      48.7,
+      572.9,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-LicenseNo",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      242.6,
+      573.9,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      457.4,
+      573.9,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      38.2,
+      547.9,
+      199.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyContact",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      242.6,
+      547.9,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      457.4,
+      547.9,
+      122,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      520.9,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCity",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      471,
+      284,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredState",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      366,
+      471,
+      61.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCode",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      443.1,
+      471,
+      107.3,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddress",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      496.6,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1CB-ApplicantPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478,
+      434.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      434.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1-PaymentsMade",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476,
+      419.6,
+      98.9,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2CB-ApplicantProvide",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478,
+      378.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      378.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3CB-FundsTransfer",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.3,
+      360.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      360.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4CB-Procedures",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478,
+      310.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      310.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5CB-ApplicantConfirm",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478,
+      255.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      255.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CB-ApplicantAcceptPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478.1,
+      206.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      206.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6-ApplicantAcceptPayments",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      57.9,
+      165.8,
+      518.3,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7CB-ApplicantConfirm",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      478,
+      125.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.1,
+      125.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8CB-ApplicantVerify",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      477.8,
+      689,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      689,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-ApplicantVerify1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      193.6,
+      672.7,
+      382.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-ApplicantVerify2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      58.2,
+      660.4,
+      518.3,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9CB-Losses",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.3,
+      600.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.3,
+      600.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditionalInfo",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      36.6,
+      46.9,
+      537.7,
+      474.3
+     ]
+    }
+   ]
+  }
+ ]
+}

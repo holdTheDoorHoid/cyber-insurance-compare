@@ -1,0 +1,969 @@
+{
+ "file": "travelers-CYB-14204-community-association-renewal.pdf",
+ "sha256": "bc394fd2f55ddb87f2c0da552a9c6e2ffa50f20dede28cdaf19c197d7a5220d4",
+ "size": 1013922,
+ "encrypted": false,
+ "pageCount": 3,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 45,
+ "fields": [
+  {
+   "name": "InsuredName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.6,
+      510.5,
+      537.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ApplicantWebsite",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.6,
+      407.3,
+      537.7,
+      12.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredState",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      325.6,
+      460.2,
+      61.5,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCode",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      408.8,
+      460.2,
+      107.3,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredStateDifferent",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      325.6,
+      434.5,
+      61.5,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCodeDifferent",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      408.8,
+      434.5,
+      107.3,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCity",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.6,
+      460.2,
+      282.9,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCityDifferent",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      221.5,
+      434.5,
+      101.9,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddress",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.6,
+      485.7,
+      366.3,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddressDifferent",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37.6,
+      434.5,
+      181.6,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AnnualRevenue",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      162.7,
+      370.9,
+      165.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExpiringLimitA",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      66,
+      269,
+      152.9,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExpiringLimitB",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      226.4,
+      269,
+      152.9,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-ElecSignature",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      37.2,
+      688.3,
+      9.1,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      48.3,
+      617.6,
+      186.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-NameTitle",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      244.1,
+      608.6,
+      207.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      455.9,
+      608.6,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      48.3,
+      582.6,
+      186.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-LicenseNo",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      242.1,
+      582.6,
+      207.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      455.9,
+      582.6,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      37.7,
+      558.7,
+      199.9,
+      12.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyContact",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      242.1,
+      558.7,
+      207.7,
+      12.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NumberofUnits",
+   "type": "text",
+   "maxLength": 25,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      381.9,
+      351,
+      59.3,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3CBChangestoLimit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      516.7,
+      316.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      552.7,
+      316.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4CBHigherLimits",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      516.4,
+      199.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      552.4,
+      199.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5CBPasswords",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      516.4,
+      135.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      552.4,
+      135.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBApplicantCollect",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      516.4,
+      104.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      552.4,
+      104.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7CB-FirewallTechnology",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      516.2,
+      739.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.2,
+      739.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8CB-AntiVirus",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      516.2,
+      721.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.2,
+      721.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9CB-Upgrade",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      516.2,
+      690.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.2,
+      690.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10CBPropertyManager",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      516.2,
+      672.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.2,
+      672.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PropertyManager",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      265.4,
+      657.8,
+      311.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10CB-AdditionalInsured",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      516.2,
+      634.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      552.2,
+      634.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesCreditCard",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      61,
+      79.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesMedical",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      231.9,
+      79.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesBank",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      405,
+      79.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesEmployee",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      231.9,
+      66.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesCustomer",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      405,
+      66.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesProperty",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      61,
+      53.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesOther",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      231.9,
+      53.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesOtherDetails",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      270.8,
+      52.5,
+      304.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBYesSSNumber",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      61,
+      66.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      455.9,
+      558.7,
+      122,
+      12.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ApplicantPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      407.7,
+      484.9,
+      122,
+      12.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditionalInfo",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      34.8,
+      41.8,
+      537.7,
+      489.9
+     ]
+    }
+   ]
+  }
+ ]
+}

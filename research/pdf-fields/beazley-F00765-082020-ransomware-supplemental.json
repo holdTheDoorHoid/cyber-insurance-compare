@@ -1,0 +1,10 @@
+{
+ "file": "beazley-F00765-082020-ransomware-supplemental.pdf",
+ "sha256": "b2fcdec829685c12ba446d85b5c59129443c02a4b53a2043efb60ca19ca52f5e",
+ "size": 116709,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

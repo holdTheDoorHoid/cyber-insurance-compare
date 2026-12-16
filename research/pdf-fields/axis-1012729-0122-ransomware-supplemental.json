@@ -1,0 +1,3622 @@
+{
+ "file": "axis-1012729-0122-ransomware-supplemental.pdf",
+ "sha256": "86169db4c02d40e90585a524ae2647ff265a203eb1d2f689850ec4ed2a20beb4",
+ "size": 807410,
+ "encrypted": true,
+ "pageCount": 12,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 149,
+ "fields": [
+  {
+   "name": "Textfield-0",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      144,
+      78.9,
+      428.9,
+      65.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant employ any intrusion detection",
+   "type": "radio",
+   "onValues": [
+    "Does the Applicant employ any intrusion detection_Yes_On",
+    "Does the Applicant employ any intrusion detection_No_On"
+   ],
+   "options": [
+    "Does the Applicant employ any intrusion detection_Yes_On",
+    "Does the Applicant employ any intrusion detection_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.3,
+      649.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      499,
+      649.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton",
+   "type": "radio",
+   "onValues": [
+    "_Yes_On",
+    "_No_On"
+   ],
+   "options": [
+    "_Yes_On",
+    "_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.3,
+      618.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      498.5,
+      618.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      144,
+      509.3,
+      428.9,
+      65
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-0",
+   "type": "radio",
+   "onValues": [
+    "_Yes-0_On",
+    "_No-0_On"
+   ],
+   "options": [
+    "_Yes-0_On",
+    "_No-0_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.3,
+      497,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      498.5,
+      497,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Microsoft 365 Advanced Threat Protection ATPDefend",
+   "type": "radio",
+   "onValues": [
+    "Microsoft 365 Advanced Threat Protection ATPDefend_Yes_On",
+    "Microsoft 365 Advanced Threat Protection ATPDefend_No_On"
+   ],
+   "options": [
+    "Microsoft 365 Advanced Threat Protection ATPDefend_Yes_On",
+    "Microsoft 365 Advanced Threat Protection ATPDefend_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      250.1,
+      456.3,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      275.3,
+      456.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multi Factor Authentication for all Microsoft 365",
+   "type": "radio",
+   "onValues": [
+    "Multi Factor Authentication for all Microsoft 365_Yes_On",
+    "Multi Factor Authentication for all Microsoft 365_No_On"
+   ],
+   "options": [
+    "Multi Factor Authentication for all Microsoft 365_Yes_On",
+    "Multi Factor Authentication for all Microsoft 365_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      506.6,
+      456.3,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      531.6,
+      456.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remote access",
+   "type": "radio",
+   "onValues": [
+    "Remote access_Yes_On",
+    "Remote access_No_On"
+   ],
+   "options": [
+    "Remote access_Yes_On",
+    "Remote access_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      40.6,
+      400.8,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      66.5,
+      400.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Critical Information",
+   "type": "radio",
+   "onValues": [
+    "Critical Information_Yes_On",
+    "Critical Information_No_On"
+   ],
+   "options": [
+    "Critical Information_Yes_On",
+    "Critical Information_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      116.7,
+      400.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      141.9,
+      400.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Personal devices",
+   "type": "radio",
+   "onValues": [
+    "Personal devices_Yes_On",
+    "Personal devices_No_On"
+   ],
+   "options": [
+    "Personal devices_Yes_On",
+    "Personal devices_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      210.9,
+      400.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      236.4,
+      400.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Third PartyNendor Access",
+   "type": "radio",
+   "onValues": [
+    "Third PartyNendor Access_Yes_On",
+    "Third PartyNendor Access_No_On"
+   ],
+   "options": [
+    "Third PartyNendor Access_Yes_On",
+    "Third PartyNendor Access_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      301.2,
+      400.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      326.4,
+      400.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Noncritical information and applications",
+   "type": "radio",
+   "onValues": [
+    "Noncritical information and applications_Yes_On",
+    "Noncritical information and applications_No_On"
+   ],
+   "options": [
+    "Noncritical information and applications_Yes_On",
+    "Noncritical information and applications_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      422.6,
+      400.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      447.9,
+      400.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-1",
+   "type": "radio",
+   "onValues": [
+    "_Yes-1_On",
+    "_No-1_On"
+   ],
+   "options": [
+    "_Yes-1_On",
+    "_No-1_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.3,
+      382.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      498.5,
+      382.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-2",
+   "type": "radio",
+   "onValues": [
+    "_Yes-2_On",
+    "_No-2_On"
+   ],
+   "options": [
+    "_Yes-2_On",
+    "_No-2_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      473.3,
+      363.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      498.5,
+      363.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      36.3,
+      272.6,
+      536.7,
+      65.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SMS",
+   "type": "radio",
+   "onValues": [
+    "SMS_Yes_On",
+    "SMS_No_On"
+   ],
+   "options": [
+    "SMS_Yes_On",
+    "SMS_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      386.4,
+      260.4,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      411.6,
+      260.4,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NonCorporate Device if Yes above",
+   "type": "radio",
+   "onValues": [
+    "NonCorporate Device if Yes above_Yes_On",
+    "NonCorporate Device if Yes above_No_On"
+   ],
+   "options": [
+    "NonCorporate Device if Yes above_Yes_On",
+    "NonCorporate Device if Yes above_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      500.4,
+      241.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      525.3,
+      241.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Biometric Authentication",
+   "type": "radio",
+   "onValues": [
+    "Biometric Authentication_Yes_On",
+    "Biometric Authentication_No_On"
+   ],
+   "options": [
+    "Biometric Authentication_Yes_On",
+    "Biometric Authentication_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      40.1,
+      213.9,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      65.3,
+      213.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Authenticator Application",
+   "type": "radio",
+   "onValues": [
+    "Authenticator Application_Yes_On",
+    "Authenticator Application_No_On"
+   ],
+   "options": [
+    "Authenticator Application_Yes_On",
+    "Authenticator Application_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      146.4,
+      213.9,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      171.6,
+      213.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Secondary Email",
+   "type": "radio",
+   "onValues": [
+    "Secondary Email_Yes_On",
+    "Secondary Email_No_On"
+   ],
+   "options": [
+    "Secondary Email_Yes_On",
+    "Secondary Email_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      252,
+      213.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      277.7,
+      213.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endpoint Certificate",
+   "type": "radio",
+   "onValues": [
+    "Endpoint Certificate_Yes_On",
+    "Endpoint Certificate_No_On"
+   ],
+   "options": [
+    "Endpoint Certificate_Yes_On",
+    "Endpoint Certificate_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      332.9,
+      213.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      358.5,
+      213.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Physical Security Keys",
+   "type": "radio",
+   "onValues": [
+    "Physical Security Keys_Yes_On",
+    "Physical Security Keys_No_On"
+   ],
+   "options": [
+    "Physical Security Keys_Yes_On",
+    "Physical Security Keys_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      445.2,
+      213.9,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      470.9,
+      213.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      142.3,
+      129.5,
+      430.6,
+      62.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Please identify the number of domain and service a",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      513.7,
+      97.9,
+      59.4,
+      30.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Local Directory",
+   "type": "radio",
+   "onValues": [
+    "Local Directory_Yes_On",
+    "Local Directory_No_On"
+   ],
+   "options": [
+    "Local Directory_Yes_On",
+    "Local Directory_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      294.3,
+      86.4,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      319.5,
+      86.4,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Active Directory",
+   "type": "radio",
+   "onValues": [
+    "Active Directory_Yes_On",
+    "Active Directory_No_On"
+   ],
+   "options": [
+    "Active Directory_Yes_On",
+    "Active Directory_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      455.8,
+      86.4,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      481,
+      86.4,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      144,
+      599,
+      428.9,
+      62.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SPF",
+   "type": "radio",
+   "onValues": [
+    "SPF_Yes_On",
+    "SPF_No_On"
+   ],
+   "options": [
+    "SPF_Yes_On",
+    "SPF_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      326.9,
+      587.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      353,
+      587.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DKIM",
+   "type": "radio",
+   "onValues": [
+    "DKIM_Yes_On",
+    "DKIM_No_On"
+   ],
+   "options": [
+    "DKIM_Yes_On",
+    "DKIM_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      417.9,
+      586.8,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      443.8,
+      586.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DMARC",
+   "type": "radio",
+   "onValues": [
+    "DMARC_Yes_On",
+    "DMARC_No_On"
+   ],
+   "options": [
+    "DMARC_Yes_On",
+    "DMARC_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      518.7,
+      586.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      543.8,
+      586.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-3",
+   "type": "radio",
+   "onValues": [
+    "_Yes-3_On",
+    "_No-3_On"
+   ],
+   "options": [
+    "_Yes-3_On",
+    "_No-3_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      487.7,
+      548.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      513.3,
+      548.4,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Is Remote Desktop Protocol RDP enabled-0",
+   "type": "radio",
+   "onValues": [
+    "Is Remote Desktop Protocol RDP enabled_Yes_On",
+    "Is Remote Desktop Protocol RDP enabled_No_On"
+   ],
+   "options": [
+    "Is Remote Desktop Protocol RDP enabled_Yes_On",
+    "Is Remote Desktop Protocol RDP enabled_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      228.3,
+      529.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      253.9,
+      529.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Externally",
+   "type": "radio",
+   "onValues": [
+    "Externally_Yes_On",
+    "Externally_No_On"
+   ],
+   "options": [
+    "Externally_Yes_On",
+    "Externally_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      375.9,
+      529.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      401.8,
+      529.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VPN access with Multi Factor",
+   "type": "radio",
+   "onValues": [
+    "VPN access with Multi Factor_Yes_On",
+    "VPN access with Multi Factor_No_On"
+   ],
+   "options": [
+    "VPN access with Multi Factor_Yes_On",
+    "VPN access with Multi Factor_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      110.7,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      136.3,
+      480.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multi Factor Authentication for access",
+   "type": "radio",
+   "onValues": [
+    "Multi Factor Authentication for access_Yes_On",
+    "Multi Factor Authentication for access_No_On"
+   ],
+   "options": [
+    "Multi Factor Authentication for access_Yes_On",
+    "Multi Factor Authentication for access_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      194.9,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      220.6,
+      480.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Accessed through PAM",
+   "type": "radio",
+   "onValues": [
+    "Accessed through PAM_Yes_On",
+    "Accessed through PAM_No_On"
+   ],
+   "options": [
+    "Accessed through PAM_Yes_On",
+    "Accessed through PAM_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      338.4,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      364.3,
+      480.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Network level authentication",
+   "type": "radio",
+   "onValues": [
+    "Network level authentication_Yes_On",
+    "Network level authentication_No_On"
+   ],
+   "options": [
+    "Network level authentication_Yes_On",
+    "Network level authentication_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474.3,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      500.1,
+      480.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      191.1,
+      393.6,
+      382.6,
+      78
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      190.3,
+      323.5,
+      382.6,
+      70.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "24 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      337.2,
+      311.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2472 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      395.8,
+      311.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "37 days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      463.2,
+      311.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 Days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      521.5,
+      311.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 Days-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      337.2,
+      280.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "714 Days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      395.8,
+      280.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1430 Days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      463.2,
+      280.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30 Days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      521.5,
+      280.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant have a Security Operations Cent-0",
+   "type": "radio",
+   "onValues": [
+    "Does the Applicant have a Security Operations Cent_Yes_On",
+    "Does the Applicant have a Security Operations Cent_No_On"
+   ],
+   "options": [
+    "Does the Applicant have a Security Operations Cent_Yes_On",
+    "Does the Applicant have a Security Operations Cent_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      337.2,
+      252,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      362.4,
+      252,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Is it monitored 247",
+   "type": "radio",
+   "onValues": [
+    "Is it monitored 247_Yes_On",
+    "Is it monitored 247_No_On"
+   ],
+   "options": [
+    "Is it monitored 247_Yes_On",
+    "Is it monitored 247_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      148.1,
+      214.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      173.3,
+      214.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internally",
+   "type": "radio",
+   "onValues": [
+    "Internally_Yes_On",
+    "Internally_No_On"
+   ],
+   "options": [
+    "Internally_Yes_On",
+    "Internally_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      265.5,
+      202.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      290.6,
+      202.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Third Party",
+   "type": "radio",
+   "onValues": [
+    "Third Party_Yes_On",
+    "Third Party_No_On"
+   ],
+   "options": [
+    "Third Party_Yes_On",
+    "Third Party_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      378.5,
+      202.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      403.5,
+      202.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hybrid",
+   "type": "radio",
+   "onValues": [
+    "Hybrid_Yes_On",
+    "Hybrid_No_On"
+   ],
+   "options": [
+    "Hybrid_Yes_On",
+    "Hybrid_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      487,
+      202.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      511.9,
+      202.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      190.3,
+      117.6,
+      382.6,
+      76.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      190.3,
+      562.1,
+      382.6,
+      99.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-4",
+   "type": "radio",
+   "onValues": [
+    "_Yes-4_On",
+    "_No-4_On"
+   ],
+   "options": [
+    "_Yes-4_On",
+    "_No-4_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      403.7,
+      549.8,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      428.9,
+      549.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Geography",
+   "type": "radio",
+   "onValues": [
+    "Geography_Yes_On",
+    "Geography_No_On"
+   ],
+   "options": [
+    "Geography_Yes_On",
+    "Geography_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      236.4,
+      523,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      261.4,
+      523,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "System Criticality",
+   "type": "radio",
+   "onValues": [
+    "System Criticality_Yes_On",
+    "System Criticality_No_On"
+   ],
+   "options": [
+    "System Criticality_Yes_On",
+    "System Criticality_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      467.3,
+      523,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      492.5,
+      523,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Subsidiaries",
+   "type": "radio",
+   "onValues": [
+    "Subsidiaries_Yes_On",
+    "Subsidiaries_No_On"
+   ],
+   "options": [
+    "Subsidiaries_Yes_On",
+    "Subsidiaries_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      240.3,
+      501.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      265.2,
+      501.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brick and Mortar Locations",
+   "type": "radio",
+   "onValues": [
+    "Brick and Mortar Locations_Yes_On",
+    "Brick and Mortar Locations_No_On"
+   ],
+   "options": [
+    "Brick and Mortar Locations_Yes_On",
+    "Brick and Mortar Locations_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      501.1,
+      501.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      526.1,
+      501.6,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Business Function",
+   "type": "radio",
+   "onValues": [
+    "Business Function_Yes_On",
+    "Business Function_No_On"
+   ],
+   "options": [
+    "Business Function_Yes_On",
+    "Business Function_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      262.1,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      287,
+      480.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data Classification",
+   "type": "radio",
+   "onValues": [
+    "Data Classification_Yes_On",
+    "Data Classification_No_On"
+   ],
+   "options": [
+    "Data Classification_Yes_On",
+    "Data Classification_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      472.1,
+      480.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      497.3,
+      480.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      190.3,
+      393.6,
+      382.6,
+      70.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Social engineering",
+   "type": "radio",
+   "onValues": [
+    "Social engineering_Yes_On",
+    "Social engineering_No_On"
+   ],
+   "options": [
+    "Social engineering_Yes_On",
+    "Social engineering_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      110.4,
+      325,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      135.6,
+      325,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant conduct mandatory information s",
+   "type": "radio",
+   "onValues": [
+    "Does the Applicant conduct mandatory information s_Yes_On",
+    "Does the Applicant conduct mandatory information s_No_On"
+   ],
+   "options": [
+    "Does the Applicant conduct mandatory information s_Yes_On",
+    "Does the Applicant conduct mandatory information s_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      276.5,
+      325,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      301.5,
+      325,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant conduct mandatory information s-0",
+   "type": "radio",
+   "onValues": [
+    "Does the Applicant conduct mandatory information s_Yes-0_On",
+    "Does the Applicant conduct mandatory information s_No-0_On"
+   ],
+   "options": [
+    "Does the Applicant conduct mandatory information s_Yes-0_On",
+    "Does the Applicant conduct mandatory information s_No-0_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      466.3,
+      325,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      491.5,
+      325,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Securitythreat awareness",
+   "type": "radio",
+   "onValues": [
+    "Securitythreat awareness_Yes_On",
+    "Securitythreat awareness_No_On"
+   ],
+   "options": [
+    "Securitythreat awareness_Yes_On",
+    "Securitythreat awareness_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      134.9,
+      307,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      160.1,
+      307,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Privacydata handling compliance",
+   "type": "radio",
+   "onValues": [
+    "Privacydata handling compliance_Yes_On",
+    "Privacydata handling compliance_No_On"
+   ],
+   "options": [
+    "Privacydata handling compliance_Yes_On",
+    "Privacydata handling compliance_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      324,
+      307,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      349.2,
+      307,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      481.9,
+      301.2,
+      91,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-5",
+   "type": "radio",
+   "onValues": [
+    "_Yes-5_On",
+    "_No-5_On"
+   ],
+   "options": [
+    "_Yes-5_On",
+    "_No-5_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      487.2,
+      289,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      512.4,
+      289,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      341.8,
+      270,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      395,
+      270,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Semi annually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.2,
+      270,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Annually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      522,
+      270,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "How frequently is the Applicant conducting Phishin",
+   "type": "radio",
+   "onValues": [
+    "How frequently is the Applicant conducting Phishin_Yes_On",
+    "How frequently is the Applicant conducting Phishin_No_On"
+   ],
+   "options": [
+    "How frequently is the Applicant conducting Phishin_Yes_On",
+    "How frequently is the Applicant conducting Phishin_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      218.6,
+      251.1,
+      6,
+      5.7
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      243.9,
+      251.1,
+      6,
+      5.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "How frequently is the Applicant conducting Phishin-0",
+   "type": "radio",
+   "onValues": [
+    "How frequently is the Applicant conducting Phishin_Yes-0_On",
+    "How frequently is the Applicant conducting Phishin_No-0_On"
+   ],
+   "options": [
+    "How frequently is the Applicant conducting Phishin_Yes-0_On",
+    "How frequently is the Applicant conducting Phishin_No-0_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      309.9,
+      251.1,
+      6,
+      5.7
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      335,
+      251.1,
+      6,
+      5.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sent in a staggered fashion",
+   "type": "radio",
+   "onValues": [
+    "Sent in a staggered fashion_Yes_On",
+    "Sent in a staggered fashion_No_On"
+   ],
+   "options": [
+    "Sent in a staggered fashion_Yes_On",
+    "Sent in a staggered fashion_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      475.9,
+      251.1,
+      6,
+      5.7
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      500.9,
+      251.1,
+      6,
+      5.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      275.5,
+      232.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "510",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      341.8,
+      232.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1015",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      395,
+      232.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1520",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.2,
+      232.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      522,
+      232.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "510-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      341.8,
+      213.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1015-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      395,
+      213.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1520-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.2,
+      213.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      522,
+      213.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No-0",
+   "type": "checkbox",
+   "onValues": [
+    "On",
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      476.4,
+      194.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      451.3,
+      192.6,
+      6,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-6",
+   "type": "radio",
+   "onValues": [
+    "_Yes-6_On",
+    "_No-6_On"
+   ],
+   "options": [
+    "_Yes-6_On",
+    "_No-6_On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      451.2,
+      175.2,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      476.4,
+      175.2,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-11",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      149.5,
+      82,
+      423.4,
+      74.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-7",
+   "type": "radio",
+   "onValues": [
+    "_Yes-7_On",
+    "_No-7_On"
+   ],
+   "options": [
+    "_Yes-7_On",
+    "_No-7_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.2,
+      649.5,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      500.4,
+      649.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Continuously",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      379.7,
+      630.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daily",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.2,
+      630.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weekly",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      42,
+      611.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      144.3,
+      611.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      275.8,
+      611.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Semi annually-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      379.7,
+      611.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Annually-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.2,
+      611.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tapes",
+   "type": "radio",
+   "onValues": [
+    "Tapes_Yes_On",
+    "Tapes_No_On"
+   ],
+   "options": [
+    "Tapes_Yes_On",
+    "Tapes_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      300.3,
+      593.3,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      325.5,
+      593.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Disks",
+   "type": "radio",
+   "onValues": [
+    "Disks_Yes_On",
+    "Disks_No_On"
+   ],
+   "options": [
+    "Disks_Yes_On",
+    "Disks_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      401.5,
+      593.3,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      426.7,
+      593.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cloud",
+   "type": "radio",
+   "onValues": [
+    "Cloud_Yes_On",
+    "Cloud_No_On"
+   ],
+   "options": [
+    "Cloud_Yes_On",
+    "Cloud_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      498.3,
+      593.3,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      523.9,
+      593.5,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MSSP",
+   "type": "radio",
+   "onValues": [
+    "MSSP_Yes_On",
+    "MSSP_No_On"
+   ],
+   "options": [
+    "MSSP_Yes_On",
+    "MSSP_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      409.2,
+      563,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      434.1,
+      563,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "On premises",
+   "type": "radio",
+   "onValues": [
+    "On premises_Yes_On",
+    "On premises_No_On"
+   ],
+   "options": [
+    "On premises_Yes_On",
+    "On premises_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      522.7,
+      563,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      547.9,
+      563,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Secondary data center",
+   "type": "radio",
+   "onValues": [
+    "Secondary data center_Yes_On",
+    "Secondary data center_No_On"
+   ],
+   "options": [
+    "Secondary data center_Yes_On",
+    "Secondary data center_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      462.5,
+      544.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      487.5,
+      544.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-12",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      138.3,
+      461.8,
+      434.7,
+      76.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Authentication Multi Factor",
+   "type": "radio",
+   "onValues": [
+    "Authentication Multi Factor_Yes_On",
+    "Authentication Multi Factor_No_On"
+   ],
+   "options": [
+    "Authentication Multi Factor_Yes_On",
+    "Authentication Multi Factor_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      42,
+      412.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      67.2,
+      412.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Encryption",
+   "type": "radio",
+   "onValues": [
+    "Encryption_Yes_On",
+    "Encryption_No_On"
+   ],
+   "options": [
+    "Encryption_Yes_On",
+    "Encryption_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      140.9,
+      421.2,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      166.1,
+      421.2,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Segmentation",
+   "type": "radio",
+   "onValues": [
+    "Segmentation_Yes_On",
+    "Segmentation_No_On"
+   ],
+   "options": [
+    "Segmentation_Yes_On",
+    "Segmentation_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      231.1,
+      421.2,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      256.3,
+      421.2,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "scanning Virusmalware",
+   "type": "radio",
+   "onValues": [
+    "scanning Virusmalware_Yes_On",
+    "scanning Virusmalware_No_On"
+   ],
+   "options": [
+    "scanning Virusmalware_Yes_On",
+    "scanning Virusmalware_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      300.3,
+      412.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      325.5,
+      412.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Immutable",
+   "type": "radio",
+   "onValues": [
+    "Immutable_Yes_On",
+    "Immutable_No_On"
+   ],
+   "options": [
+    "Immutable_Yes_On",
+    "Immutable_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      371.3,
+      421.2,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      396.5,
+      421.2,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Privileged Access Management",
+   "type": "radio",
+   "onValues": [
+    "Privileged Access Management_Yes_On",
+    "Privileged Access Management_No_On"
+   ],
+   "options": [
+    "Privileged Access Management_Yes_On",
+    "Privileged Access Management_No_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      440.4,
+      421.2,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      465.6,
+      421.2,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-13",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      134.9,
+      332.1,
+      438,
+      74.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-8",
+   "type": "radio",
+   "onValues": [
+    "_Yes-8_On",
+    "_No-8_On"
+   ],
+   "options": [
+    "_Yes-8_On",
+    "_No-8_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.7,
+      320.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      501.4,
+      319.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-9",
+   "type": "radio",
+   "onValues": [
+    "_Yes-9_On",
+    "_No-9_On"
+   ],
+   "options": [
+    "_Yes-9_On",
+    "_No-9_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.2,
+      300.7,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      500.4,
+      300.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daily-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      280.5,
+      281.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weekly-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      346.5,
+      281.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly-1",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      419.8,
+      281.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly-1",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.2,
+      281.8,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daily-1",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      280.5,
+      249.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weekly-1",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      346.5,
+      249.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly-2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      419.8,
+      249.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly-2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      475.7,
+      250.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly-3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      346.5,
+      216.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly-3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      420.3,
+      216.9,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Annually-1",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      473.8,
+      216.3,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      40.1,
+      141.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "812 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      142.3,
+      141.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1224 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      275.5,
+      141.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2448 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      377.8,
+      141.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "48 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      473.3,
+      141.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RadioButton-10",
+   "type": "radio",
+   "onValues": [
+    "_Yes-10_On",
+    "_No-10_On"
+   ],
+   "options": [
+    "_Yes-10_On",
+    "_No-10_On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      473.8,
+      123.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      499.5,
+      122.9,
+      6,
+      5.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 hour",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      40.1,
+      73.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      142.3,
+      73.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "812 hours-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      275.5,
+      73.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1224 hours-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      377.8,
+      73.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2448 hours-0",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      473.3,
+      73.7,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-14",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      140.4,
+      92.7,
+      432.5,
+      569.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      71.8,
+      173.1,
+      111.6,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      71.8,
+      150,
+      111.6,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      71.8,
+      126.9,
+      111.6,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WHOLESALE PRODUCER",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 8,
+     "rect": [
+      508.5,
+      618.5,
+      82.1,
+      19.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-15",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 8,
+     "rect": [
+      184.8,
+      549.8,
+      135.1,
+      68.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Textfield-16",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 8,
+     "rect": [
+      454.8,
+      549.8,
+      135.9,
+      68.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If yes what  of the Applicants servers is EDR depl",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      470.6,
+      572.7,
+      73.2,
+      19.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If yes what  of the Applicants endpoints is EDR de",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      469.8,
+      593.5,
+      72.5,
+      18.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CheckBox1-5",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      274.3,
+      211.8,
+      8.5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature1",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      338.8,
+      174.2,
+      136.4,
+      21.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature2",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 8,
+     "rect": [
+      153,
+      528.8,
+      126.4,
+      17.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "activemon",
+   "type": "checkbox",
+   "onValues": [
+    "On",
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      512.4,
+      567.6,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      487,
+      567.7,
+      5.6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "offline",
+   "type": "checkbox",
+   "onValues": [
+    "yes",
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      96.3,
+      544.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      121.4,
+      544.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "offsite",
+   "type": "checkbox",
+   "onValues": [
+    "yes",
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      265.9,
+      544.1,
+      6,
+      5.8
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      290.9,
+      544.1,
+      6,
+      5.8
+     ]
+    }
+   ]
+  }
+ ]
+}

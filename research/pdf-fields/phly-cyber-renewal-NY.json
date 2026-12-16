@@ -1,0 +1,10 @@
+{
+ "file": "phly-cyber-renewal-NY.pdf",
+ "sha256": "914ead083fc7189964feeefdcb18f5b58c612b1230f78a358d18d06f58f7413b",
+ "size": 1189828,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

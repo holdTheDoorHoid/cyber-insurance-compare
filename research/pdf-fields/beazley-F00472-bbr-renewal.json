@@ -1,0 +1,931 @@
+{
+ "file": "beazley-F00472-bbr-renewal.pdf",
+ "sha256": "d6c04a879d00fbce768c30e33159fa9486c0beaf716037107616bcdc68c98c6a",
+ "size": 152833,
+ "encrypted": false,
+ "pageCount": 5,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 55,
+ "fields": [
+  {
+   "name": "Full Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      95.6,
+      435,
+      469.8,
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mailing Address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      124,
+      419.5,
+      186.7,
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State of Incorporation",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      431.5,
+      419.5,
+      133.9,
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "City",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      65,
+      404,
+      245.6,
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State  Zip",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      377.5,
+      404,
+      187.9,
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": " of Employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      124.1,
+      391.3,
+      186.6,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date Established",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      404.8,
+      391.3,
+      160.7,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Website URLs",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      116.3,
+      378.7,
+      449.2,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Authorized Officer 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      144.4,
+      353.4,
+      166,
+      23.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      372.1,
+      366.1,
+      193.3,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      352.8,
+      353.4,
+      212.6,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breach Response Contact 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      127.1,
+      328.1,
+      183.2,
+      23.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      372.1,
+      340.8,
+      193.3,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      352.8,
+      328.1,
+      212.6,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Business Description",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      102.5,
+      280.3,
+      462.2,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most Recent Twelve 12 months ending  US Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      162.7,
+      230.2,
+      151.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Previous YearUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      315.7,
+      230.2,
+      124.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Next Year estimateUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      441.7,
+      230.2,
+      123.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most Recent Twelve 12 months ending  NonUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      162.7,
+      217.4,
+      151.7,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Previous YearNonUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      315.7,
+      217.4,
+      124.7,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Next Year estimateNonUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      441.7,
+      217.4,
+      123.7,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most Recent Twelve 12 months ending  Total",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      162.7,
+      204.8,
+      151.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Previous YearTotal",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      315.7,
+      204.8,
+      124.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Next Year estimateTotal",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      441.7,
+      204.8,
+      123.7,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      465.1,
+      708.2,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      519.1,
+      708.2,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_2",
+   "type": "radio",
+   "onValues": [
+    "Yes_2",
+    "No_2"
+   ],
+   "options": [
+    "Yes_2",
+    "No_2"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      465.1,
+      645.6,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      519.1,
+      645.6,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Please check here if no changes requested",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      458.8,
+      607.9,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MANAGEMENT OF PRIVACY EXPOSURES AND COMPUTER SYSTEMS CONTROLS",
+   "type": "radio",
+   "onValues": [
+    "Yes_3",
+    "No_3"
+   ],
+   "options": [
+    "Yes_3",
+    "No_3"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      465.1,
+      161.6,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      519.1,
+      161.6,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 Have there been any changes since the prior Application in the type of content",
+   "type": "radio",
+   "onValues": [
+    "Yes_4",
+    "No_4"
+   ],
+   "options": [
+    "Yes_4",
+    "No_4"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      465.1,
+      681.5,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      519.1,
+      681.5,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2 Have any of the Applicants responses regarding Website Content Controls",
+   "type": "radio",
+   "onValues": [
+    "Yes_5",
+    "No_5"
+   ],
+   "options": [
+    "Yes_5",
+    "No_5"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      465.1,
+      632,
+      10.6,
+      10.6
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      519.1,
+      632,
+      10.6,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signed",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      73.8,
+      247.8,
+      289.1,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      419.9,
+      247.8,
+      28,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      124.8,
+      224.9,
+      180.8,
+      22.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      456.4,
+      224.9,
+      28,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Printed Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      136.1,
+      155.9,
+      157.5,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Florida Agents License Number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      469.2,
+      155.9,
+      27.8,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Signature",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      121.6,
+      132.8,
+      172.3,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      152.2,
+      692.7,
+      300.4,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      152.2,
+      633,
+      309.5,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      378.2,
+      592.8,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      378.2,
+      547.7,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      377.6,
+      520.9,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      378.2,
+      491.7,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      379.4,
+      418.6,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      367.2,
+      449.1,
+      34.3,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      379.4,
+      362.6,
+      61.7,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text11",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      370.2,
+      312.7,
+      35.5,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text12",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      378.2,
+      260.9,
+      32.5,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text13",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      177.8,
+      134.9,
+      217.6,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text14",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      176.6,
+      642.1,
+      217.6,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text15",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      176,
+      605.6,
+      217.6,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box16",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      72.5,
+      673.9,
+      12.1,
+      10.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box17",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      71.9,
+      650.8,
+      12.1,
+      10.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text18",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      260.6,
+      241.4,
+      17.2,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text19",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      281.9,
+      242.6,
+      17.2,
+      14.1
+     ]
+    }
+   ]
+  }
+ ]
+}

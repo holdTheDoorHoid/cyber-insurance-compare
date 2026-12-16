@@ -1,0 +1,587 @@
+{
+ "file": "cfc-cyber-one-page-application-us-v10.pdf",
+ "sha256": "89bfee0faf65ad7136b25bd9d06629286918f459a805bc71cb47203bc8f21725",
+ "size": 226307,
+ "encrypted": false,
+ "pageCount": 1,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 33,
+ "fields": [
+  {
+   "name": "CompanyName",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      110.1,
+      686.1,
+      226.1,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Primary_industry_sector",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      436.9,
+      685.8,
+      115.4,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      241.8,
+      665.6,
+      310.4,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Business_activities",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      164.3,
+      646.7,
+      388.5,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Website_address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      110.5,
+      627.5,
+      443.7,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date_established",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      163.4,
+      608.9,
+      171.3,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      428.9,
+      608.6,
+      125.7,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      162.8,
+      589.4,
+      171.3,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Revenue_US_sales",
+   "type": "text",
+   "maxLength": 3,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      589.4,
+      112.3,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Profit",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      152.5,
+      568.6,
+      402.2,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Contact_name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      101.5,
+      498.3,
+      235,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Position",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      381.9,
+      498.5,
+      170.7,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email_address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      101.5,
+      478.3,
+      235,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone_number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      421.6,
+      478.4,
+      131,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MFA_required_for_all_remote_systems",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      447.5,
+      442.5,
+      10.2,
+      10.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      475.9,
+      442.5,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MFA_enabled_for_remote_access_to_all_company_accounts",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      488.6,
+      422,
+      10.2,
+      10.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      517.1,
+      422,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MFA_required_to_access_all_cloud_resources_holding_sensitive_or_confidential_info",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      184.2,
+      390.5,
+      10.2,
+      10.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      212.7,
+      390.5,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_1",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      43.7,
+      322,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_4",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      170.3,
+      321,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_6",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      297.8,
+      321,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_8",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      425.4,
+      321,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      43.5,
+      302.9,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_5",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      170.1,
+      301.9,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_7",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      297.6,
+      301.9,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_9",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      425.2,
+      301.9,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyber_incident_3",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      43.5,
+      283.1,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      137.1,
+      280.7,
+      416.2,
+      13.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Financial_impact",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      495,
+      264.2,
+      10.2,
+      10.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      524.5,
+      264.2,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Financial_impact_more_info",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      42.5,
+      201.8,
+      510.2,
+      40.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Contact_name_1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      99.3,
+      113.9,
+      189,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Position_1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      337.2,
+      113.8,
+      215.5,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature1",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      98.1,
+      90.6,
+      190.1,
+      19.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      390.7,
+      90.2,
+      162.2,
+      18.3
+     ]
+    }
+   ]
+  }
+ ]
+}

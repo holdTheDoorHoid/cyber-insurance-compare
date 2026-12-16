@@ -1,0 +1,10 @@
+{
+ "file": "phly-cyber-renewal-countrywide.pdf",
+ "sha256": "c9f6d0ef5afaa16d324df081f6ab9f51c7cd1fffd374425572de70b6e200649f",
+ "size": 1171225,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

@@ -1,0 +1,3886 @@
+{
+ "file": "beazley-F00657-bbr-full-application.pdf",
+ "sha256": "463d0982f4341acbb91e88400727831a535625c16de0a078e97d6731473c2561",
+ "size": 510562,
+ "encrypted": false,
+ "pageCount": 7,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 224,
+ "fields": [
+  {
+   "name": "Full Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.6,
+      514.6,
+      394.1,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mailing Address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.6,
+      492,
+      156.4,
+      21.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State of Incorporation",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.5,
+      492,
+      106.2,
+      21.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "City",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.6,
+      469.6,
+      156.4,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State  Zip",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.5,
+      469.6,
+      106.2,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": " of Employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.6,
+      447,
+      156.4,
+      21.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date Established",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.5,
+      447,
+      106.2,
+      21.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Website URLs",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.6,
+      424.6,
+      394.1,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Authorized Officer 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.8,
+      400.6,
+      156.1,
+      22.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.2,
+      412.6,
+      106.9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.2,
+      400.6,
+      106.9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breach Response Contact 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      194.8,
+      376.6,
+      156.1,
+      22.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.2,
+      388.6,
+      106.9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      482.2,
+      376.6,
+      106.9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Business Description",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      123.8,
+      352.7,
+      464.8,
+      22.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Previous Year",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      414.4,
+      230.2,
+      52.8,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      87.2,
+      205.4,
+      105.4,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      219.8,
+      205.4,
+      125.8,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      372.8,
+      205.4,
+      94.2,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      494.4,
+      205.4,
+      94.2,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NonUS Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      108.8,
+      178.4,
+      83.8,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      219.8,
+      178.4,
+      125.8,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      372.8,
+      178.4,
+      94.2,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      494.4,
+      178.4,
+      94.2,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Total",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      52.7,
+      151.4,
+      139.9,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      219.8,
+      151.4,
+      125.8,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      372.8,
+      151.4,
+      94.2,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USD_9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      494.4,
+      151.4,
+      94.2,
+      25.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If Yes please explain",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      130,
+      658.9,
+      458.6,
+      22.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If Yes please explain_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      130,
+      585,
+      458.6,
+      23.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Social Security Numbers",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.1,
+      481.3,
+      9.8,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      206.4,
+      481.3,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K500K",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      255.4,
+      481.3,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "500K1M",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      325.3,
+      481.3,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1M2M",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      385.8,
+      481.3,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2M5M",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      436.7,
+      481.3,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5M",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.7,
+      481.3,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Consumer Financial Information",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.1,
+      469.8,
+      9.8,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      206.4,
+      469.8,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K500K_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      255.4,
+      469.8,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "500K1M_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      325.3,
+      469.8,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1M2M_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      385.8,
+      469.8,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2M5M_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      436.7,
+      469.8,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5M_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.7,
+      469.8,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Payment Card Information",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.1,
+      458.4,
+      9.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      206.4,
+      458.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K500K_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      255.4,
+      458.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "500K1M_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      325.3,
+      458.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1M2M_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      385.8,
+      458.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2M5M_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      436.7,
+      458.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5M_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.7,
+      458.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Protected Health Information",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.1,
+      446.9,
+      9.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      206.4,
+      446.9,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K500K_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      255.4,
+      446.9,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "500K1M_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      325.3,
+      446.9,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1M2M_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      385.8,
+      446.9,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2M5M_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      436.7,
+      446.9,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5M_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.7,
+      446.9,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Biometric Information",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.1,
+      435.4,
+      9.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      206.4,
+      435.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "100K500K_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      255.4,
+      435.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "500K1M_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      325.3,
+      435.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1M2M_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      385.8,
+      435.4,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2M5M_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      436.7,
+      435.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5M_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.7,
+      435.4,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other please describe",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      151.3,
+      394.8,
+      435.1,
+      22.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      30.8,
+      401.3,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Has the Applicant designated a Chief Privacy Officer",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      411.6,
+      350,
+      176.2,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internal Vulnerability Scanning",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      442.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "External Vulnerability Scanning against internetfacing IP addresses",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      430.7,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Penetration Testing",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      419.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Continuously",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      368.4,
+      442.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Continuously_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      368.4,
+      430.7,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      368.4,
+      419.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.6,
+      442.2,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monthly_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.6,
+      430.7,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      512.4,
+      442.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quarterly_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      512.4,
+      430.7,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Semiannually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      434.9,
+      419.2,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Annually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      518.2,
+      419.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other please describe_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      151.3,
+      391.2,
+      435.1,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_16",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      397.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If Yes please describe",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      157.6,
+      337.2,
+      428.9,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Laptops",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      297.5,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Portable Media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      286,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Backup Tapes",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      274.4,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "at rest within computer databases",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      262.9,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Encrypted",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      241.4,
+      297.5,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Encrypted_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      241.4,
+      286,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Encrypted_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      241.4,
+      274.4,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Encrypted_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      241.4,
+      262.9,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Not Encrypted",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.9,
+      297.5,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Not Encrypted_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.9,
+      286,
+      10.1,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Not Encrypted_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.9,
+      274.4,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Not Encrypted_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.9,
+      262.9,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data Center Hosting",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      140.2,
+      211.2,
+      80.3,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_18",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.8,
+      217.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Managed Security",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      326.8,
+      211.2,
+      79.7,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_19",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      227.4,
+      217.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alert Log Monitoring",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      521.6,
+      211.2,
+      64.8,
+      21.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_20",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      413.4,
+      217.2,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Yes No",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      417.7,
+      62.6,
+      168.2,
+      36.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_23",
+   "type": "radio",
+   "onValues": [
+    "Yes_20",
+    "No_20"
+   ],
+   "options": [
+    "Yes_20",
+    "No_20"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      460.8,
+      710,
+      10.1,
+      10
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      503.5,
+      710,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Full backup",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      30.8,
+      654,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Incremental",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      107.4,
+      654,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Differential",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      182.3,
+      654,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mirror",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      255.5,
+      654,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      307.1,
+      654,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Secure offsite",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      276,
+      607.9,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Secondary Data Center",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      362.5,
+      607.9,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      495.2,
+      607.9,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Television",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      30.8,
+      509.5,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      104,
+      509.5,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      158.4,
+      509.5,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants Websites",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      207.2,
+      509.5,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internet Advertising",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      334.2,
+      509.5,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Social Media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      448.7,
+      509.5,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_24",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      531.2,
+      509.5,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Audio or Video Streaming",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      121,
+      498,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other please describe_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      30.8,
+      475.1,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Please identify your telecommunications carrier",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      242.2,
+      719.8,
+      344.3,
+      21.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_33",
+   "type": "radio",
+   "onValues": [
+    "Yes_31",
+    "No_31"
+   ],
+   "options": [
+    "Yes_31",
+    "No_31"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      455.3,
+      698.8,
+      10,
+      10.1
+     ]
+    },
+    {
+     "page": 5,
+     "rect": [
+      497.9,
+      698.8,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remote system administration and Internet Protocol IP access",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      30.8,
+      649,
+      10,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dialing via remote system access DISA",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      339.1,
+      649,
+      10.1,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If Yes to any of the above please provide details regarding such incidents or events",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      25.9,
+      274.2,
+      560.3,
+      28.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signed",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      73.9,
+      225.8,
+      289,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Date",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      420,
+      225.8,
+      27.8,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      88.9,
+      202.8,
+      163.2,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      420.5,
+      202.8,
+      28,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Signature",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      121.7,
+      99.7,
+      172.4,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agents Printed Name",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      136.1,
+      76.3,
+      28,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Florida Agents License Number",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      469.1,
+      76.3,
+      27.8,
+      22.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      278.3,
+      230.2,
+      15.1,
+      13.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      300.8,
+      230.2,
+      15.1,
+      13.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      424.2,
+      719.7,
+      163.8,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548.4,
+      157.2,
+      38.3,
+      12.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548.4,
+      145.5,
+      38.3,
+      12.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      548.4,
+      133.9,
+      38.3,
+      12.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      209.7,
+      689.8,
+      190.4,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      382.9,
+      574.5,
+      200.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      237.2,
+      625.6,
+      345.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      156.9,
+      470.9,
+      426.3,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text12",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      181.8,
+      548.7,
+      263,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text13",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      339.8,
+      717.6,
+      20.6,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text14",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      502.4,
+      718,
+      18.5,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text15",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      86.8,
+      222.8,
+      306.9,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text16",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      279.3,
+      126.9,
+      306.9,
+      16.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box1",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      459,
+      253.8,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box2",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      501.7,
+      265.6,
+      11.7,
+      -11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box3",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      459,
+      208.4,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box4",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      501.7,
+      208.4,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box5",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      460.6,
+      695.2,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box6",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      501.4,
+      695.2,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box7",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      460.6,
+      661.2,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box9",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      501.4,
+      661.2,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box10",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      460.6,
+      631.7,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box11",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      501.4,
+      631.7,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box12",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      460.6,
+      599,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box13",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      501.4,
+      599,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box14",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      460.6,
+      565.6,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box15",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      501.4,
+      575.7,
+      10.2,
+      -10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box16",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      144.9,
+      520.3,
+      10.2,
+      -10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box17",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      30.4,
+      510.1,
+      10.2,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box18",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      488.3,
+      334,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box19",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      533.8,
+      335.2,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box20",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504,
+      689.3,
+      11.3,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box21",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      547.3,
+      689.3,
+      11.3,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box22",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.3,
+      628.2,
+      11.3,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box23",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      547.3,
+      628.2,
+      11.3,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box24",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      457,
+      377.8,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box25",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      500.2,
+      377.8,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box26",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      457,
+      321.9,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box27",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      498.8,
+      321.9,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box28",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      459,
+      170.9,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box29",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      501.7,
+      182.6,
+      11.7,
+      -11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box30",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      461.1,
+      81.8,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box31",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.4,
+      81.8,
+      11.7,
+      11.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box32",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      474.1,
+      370.3,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box33",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      516.9,
+      370.3,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box34",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      390.8,
+      158.6,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box35",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      433.5,
+      158.3,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box36",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      390.8,
+      146.5,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box37",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      390.8,
+      135.3,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box38",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      433.5,
+      146.6,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box39",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      433.5,
+      135.5,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box40",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      467.8,
+      100.6,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box41",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      511,
+      100.6,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box42",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      443.1,
+      436.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box43",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      485.8,
+      436.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box44",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      443.1,
+      401.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box45",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      519.5,
+      436.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box46",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      485.8,
+      401.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box47",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      519.5,
+      401.1,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box48",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      443.1,
+      378.5,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box49",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      485.8,
+      378.5,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box50",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      519.5,
+      378.5,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box51",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      321.2,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box52",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      283.7,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box53",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      244.6,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box54",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      210.7,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box55",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      167.3,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box56",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      321.2,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box57",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      283.7,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box58",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      244.6,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box59",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      210.7,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box60",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      167.3,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box61",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      130.5,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box62",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      130.5,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box63",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      461.7,
+      94,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box64",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      504.6,
+      94,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box65",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      570,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box66",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      499,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box67",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      460.3,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box68",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      422,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box69",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      391.5,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box70",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      361.3,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box71",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      481.4,
+      327.8,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box72",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      570,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box73",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      499,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box74",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      460.3,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box75",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      422,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box76",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      391.5,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box77",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      361.3,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Check Box78",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      524.9,
+      327.8,
+      12.4,
+      12.4
+     ]
+    }
+   ]
+  }
+ ]
+}

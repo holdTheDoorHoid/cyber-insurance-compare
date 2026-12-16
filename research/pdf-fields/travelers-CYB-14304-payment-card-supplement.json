@@ -1,0 +1,1341 @@
+{
+ "file": "travelers-CYB-14304-payment-card-supplement.pdf",
+ "sha256": "f0bcf698faed878a1dd426fe09be85b884ad4dc2ee74a89f3f93e879199727af",
+ "size": 1035378,
+ "encrypted": false,
+ "pageCount": 3,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 58,
+ "fields": [
+  {
+   "name": "InsuredName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      521.2,
+      537.7,
+      12.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddress",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      497,
+      537.7,
+      12.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCity",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      37,
+      471.4,
+      284,
+      12.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredState",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      366,
+      471.4,
+      61.5,
+      12.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCode",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      443.1,
+      471.4,
+      107.3,
+      12.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-ElecSignature",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      36.8,
+      581.3,
+      9.1,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      42.9,
+      496.6,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-NameTitle",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      236.7,
+      487.6,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      452.6,
+      487.6,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      42.9,
+      460.6,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-LicenseNo",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      236.7,
+      461.6,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.6,
+      461.6,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      32.4,
+      435.7,
+      199.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyContact",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      236.7,
+      435.7,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      451.6,
+      435.7,
+      122,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1CB-PCI-DSS",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      434.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.5,
+      434.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1a-levelrequirement",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      406.5,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1b-version",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      392.9,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1c-howmanycreditcardtransactions",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      379.5,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1dCB-PCI",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      367.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.5,
+      367.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1di-percentagecompliance",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      339,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1dii-fullcompliance",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      326,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1diii-PCIaudit",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      476.5,
+      312.2,
+      99.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2CB-ISAC",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      295.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      295.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3CB-Trained",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No",
+    "N/A"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      277.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      277.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      547.8,
+      277.2,
+      8.4,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4CB-WhiteListing",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      258.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      258.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5CBPatches",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      228.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      228.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBPointofSale",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      210.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      210.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CBPointofSaleYes",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      197.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      197.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7CB-AllowEmail",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      179.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      179.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8CB-Softwarepatches",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.9,
+      148.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      148.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-SoftwarepatchesText",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      58,
+      121.2,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9CB-PointofSale",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.8,
+      103.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      103.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10CB-Credentials",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.8,
+      85.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      85.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11CB-ChipPINSign",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No",
+    "N/A"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      477.8,
+      66.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      514.3,
+      66.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      547.8,
+      66.7,
+      8.4,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11-ChipPINSignText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      350.7,
+      52.1,
+      225.3,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11-ChipPINSignText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      58,
+      38.6,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12CB-StoreData",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478,
+      738.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.6,
+      738.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12CB-StoreDataYes",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478,
+      725.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.6,
+      725.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-endtoend",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      707.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      514.8,
+      707.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-endtoendyesText1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      216.8,
+      692.3,
+      359.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-endtoendyesText2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      58,
+      678.8,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14CB-token",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      477.8,
+      661.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      661.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14-tokentext1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      216.8,
+      647.1,
+      359.2,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14CB-token2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      58,
+      633.5,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15CB-mobileapp",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.1,
+      616.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      616.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15aCB-creditcarddata",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      578.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      578.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15bCB-ecommerce",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      565.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      565.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15cCB-paymentpage",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      552.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      552.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16CB-POSnetwork",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      534.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      534.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16aCB-vendorsremote",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      508.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      508.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16bCB-vendorspasswords",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      484,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      484,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16cCB-romoteaccess",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      470.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      470.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16dCB-accessrestricted",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      458,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      458,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16eCB-accesslogged",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      478.2,
+      444.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      513.8,
+      444.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "17-AdditionalControls",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      58.4,
+      399.8,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18-InformationSecurity",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      58.4,
+      367.9,
+      518.7,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditionalInfo",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      36.2,
+      34.4,
+      537.7,
+      374.2
+     ]
+    }
+   ]
+  }
+ ]
+}

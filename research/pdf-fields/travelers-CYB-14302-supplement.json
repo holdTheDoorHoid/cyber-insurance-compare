@@ -1,0 +1,1413 @@
+{
+ "file": "travelers-CYB-14302-supplement.pdf",
+ "sha256": "9c5a178731e120e2d993fe6eb80af42a0b48cef7a242c8d9504346c0921b43a6",
+ "size": 1045755,
+ "encrypted": false,
+ "pageCount": 4,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 60,
+ "fields": [
+  {
+   "name": "InsuredName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36.1,
+      520.4,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredAddress",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36.1,
+      496.1,
+      537.7,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredCity",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      36.1,
+      470.5,
+      284,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredState",
+   "type": "dropdown",
+   "options": [
+    " ",
+    "AK",
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      326.1,
+      470.5,
+      61.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "InsuredZipCode",
+   "type": "text",
+   "maxLength": 5,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      411.3,
+      470.5,
+      107.3,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-ElecSignature",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      37.5,
+      565.8,
+      9.1,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      48.6,
+      494,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-NameTitle",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      242.5,
+      481,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AuthorizedRep-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      458.3,
+      481,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Signature",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      48.6,
+      456,
+      188.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-LicenseNo",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      242.5,
+      457,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Producer-Date",
+   "type": "text",
+   "maxLength": 10,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      457.3,
+      457,
+      120.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyName",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.1,
+      431.1,
+      199.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyContact",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      242.5,
+      431.1,
+      210.5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AgencyPhoneNum",
+   "type": "text",
+   "maxLength": 100,
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      457.3,
+      431.1,
+      122,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CB-ApplicantAcceptPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      505.2,
+      376.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.8,
+      376.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1CB-ApplicantPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      433.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.1,
+      433.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1-ApplicantPayments",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      260.3,
+      418.2,
+      112.9,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2CB-EmployeesPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      377.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.9,
+      377.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3CB-ApplicantVerify",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      315.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.9,
+      315.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4CB-ApplicantProcedures",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      284.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.9,
+      284.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5CB-ApplicantReceipt",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      254.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.9,
+      254.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6aCB-CallBack",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      505.4,
+      162.2,
+      7.7,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.6,
+      162.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6CB-ApplicantConfirmChanges",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.9,
+      199.6,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.9,
+      199.6,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6bCB-Refrain",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      505,
+      138.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.6,
+      138.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6cCB-Confirm",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      505,
+      113.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.6,
+      113.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6dCB-Require",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      505,
+      89.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.6,
+      89.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7CB-LengthofTime",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.9,
+      703,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.5,
+      703,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8CB-ProceduresCredit",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.9,
+      653.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.5,
+      653.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-ProceduresCredit1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      180.4,
+      625.3,
+      395.9,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8-ProceduresCredit2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      76.7,
+      611.6,
+      499,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9CB-Prepayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.9,
+      556.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.5,
+      556.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8bCB-GoodsServices",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505.2,
+      587.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.8,
+      587.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10CB-ApplicantCustody",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505.4,
+      526.5,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      542,
+      526.5,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10-NatureofAccess",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.4,
+      498.4,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11CB-ApplicantAccess",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505.5,
+      469.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      542.1,
+      469.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11-ApplicantAccess",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.4,
+      442.1,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12CB-ApplicantAcceptPaymentsTransfers",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.9,
+      412.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.5,
+      412.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12-MethodsofTransfers",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      57.4,
+      373.6,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13CB-ApplicantConfirmPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.7,
+      331.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.3,
+      331.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13aCB-Callback",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505,
+      294.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.6,
+      294.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13bCB-ConfirmPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505,
+      258.3,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.6,
+      258.3,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13cCB-RefrainPayments",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505.5,
+      221.1,
+      7.7,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      221.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13dCB-Require",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      505.4,
+      185,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      542,
+      185,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14CB-FundTransfers",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.8,
+      134.8,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.4,
+      134.8,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14aCB-AuthenticityPayment",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      504.9,
+      85.2,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.5,
+      85.2,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14aCB-Describe1",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      210.7,
+      69.9,
+      365.5,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14aCB-Describe2",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      76.8,
+      56.4,
+      499.4,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14bCB-ProceduresPerformed",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      505,
+      733.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.5,
+      733.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15CB-PaymentsFunds",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      505,
+      715.4,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.6,
+      715.4,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15-Amount",
+   "type": "text",
+   "maxLength": 15,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      175.7,
+      700.4,
+      125.1,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16CB-InternalCompany",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      504.6,
+      658.9,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.2,
+      658.9,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "17CB-Authority",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      504.7,
+      604,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.3,
+      604,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "17CB-AuthorityAmount",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57,
+      575.2,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18CB-ElectricFunds",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      504.7,
+      546.1,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.3,
+      546.1,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "19CB-LimitonFunds",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      504.7,
+      516,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.3,
+      516,
+      8,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "19-NumberofTransfers",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57,
+      487.3,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20CB-LimitTotalDollar",
+   "type": "checkbox",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      504.7,
+      458.7,
+      8,
+      8.2
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.3,
+      458.7,
+      8,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20-LimitTotalDollar",
+   "type": "text",
+   "maxLength": 500,
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      57,
+      431.2,
+      517.6,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AdditionalInfo",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      38.1,
+      33.9,
+      537.7,
+      375.6
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "file": "beazley-cyber-application-above-250m.pdf",
+ "sha256": "4a681647b5605ab890d90749db5d1f81e82e76b05597cc32ad430aec49c2bbd6",
+ "size": 867155,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

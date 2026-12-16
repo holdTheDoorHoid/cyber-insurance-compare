@@ -1,0 +1,10 @@
+{
+ "file": "phly-cyber-new-business-MT.pdf",
+ "sha256": "f35920eb8a02a9af56134b162cfcee0341b6cbdff13190be79e8abef6a8b1b65",
+ "size": 1359572,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

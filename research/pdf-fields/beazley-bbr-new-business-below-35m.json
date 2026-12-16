@@ -1,0 +1,3021 @@
+{
+ "file": "beazley-bbr-new-business-below-35m.pdf",
+ "sha256": "2484518d72cb76eed48241b886d009edacf76f800b2ca107dce076008466efdf",
+ "size": 618346,
+ "encrypted": false,
+ "pageCount": 5,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 136,
+ "fields": [
+  {
+   "name": "Name of Organization or Legal Entity Applicant including any subsidiaries",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      54.1,
+      608.9,
+      532.9,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Address Not PO Box",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      54.1,
+      564.1,
+      533.6,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Authorized Officer 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      136.8,
+      467.8,
+      160.7,
+      16.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      325.3,
+      468.8,
+      136.1,
+      16.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      508,
+      467.8,
+      81.1,
+      16.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breach Response Contact 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      163,
+      448.8,
+      134.5,
+      17.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Email_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      325.3,
+      448.8,
+      136.1,
+      17.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telephone_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      508,
+      449.3,
+      81.1,
+      17.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 Please provide a brief description of your business 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      47,
+      382,
+      538.1,
+      10.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 Please provide a brief description of your business 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      47.5,
+      369.2,
+      537,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MOST RECENT TWELVE 12 MONTHSCDN Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      243.6,
+      298.3,
+      168.4,
+      10.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEXT YEAR EstimateCDN Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      413,
+      298.3,
+      168.2,
+      10.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MOST RECENT TWELVE 12 MONTHSUSD Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      243.6,
+      286.8,
+      168.4,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEXT YEAR EstimateUSD Revenue",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      413,
+      286.8,
+      168.2,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MOST RECENT TWELVE 12 MONTHSOTHER Revenue specify",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      243.6,
+      275.3,
+      168.4,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEXT YEAR EstimateOTHER Revenue specify",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      413,
+      275.3,
+      168.2,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MOST RECENT TWELVE 12 MONTHSTOTAL",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      243.6,
+      263.8,
+      168.4,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEXT YEAR EstimateTOTAL",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      413,
+      263.8,
+      168.2,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      310.2,
+      243,
+      31,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      433.7,
+      243,
+      44,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please explain 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53.9,
+      189.2,
+      510,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please explain 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53.9,
+      176,
+      510,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please explain",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      53.9,
+      108,
+      510,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If number is greater than 200000 enter estimated number of PII records maintained here",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      417.1,
+      598,
+      153.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If No please indicate what position s if any are responsible for privacy issues",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      347.4,
+      565,
+      171.5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If NO please indicate what position is responsible for computer security",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      54,
+      305,
+      509.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "At network perimeter",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      729.6,
+      9.8,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "internally within the network to protect sensitive resources",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      158.4,
+      730.6,
+      9.8,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other Please describe",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      632.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Laptops",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      555.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Portable Media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      544.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Backup Tapes",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      533.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "at rest written computer databases",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      522.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "While in transit",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      511.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant outsource any of the following  Check all that apply and please identify the vendors 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      180,
+      479.6,
+      114.4,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant outsource any of the following  Check all that apply and please identify the vendors 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      180,
+      468.6,
+      114.4,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Does the Applicant outsource any of the following  Check all that apply and please identify the vendors 3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      180,
+      457.7,
+      114.4,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data Center Hosting",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      479.3,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Managed Security",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      468.2,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alert Log Monitoring",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      456.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      508.9,
+      389.2,
+      70.6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      508.9,
+      378.2,
+      70.6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If NO to any of the above please provide explanation 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.3,
+      246,
+      526.7,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If NO to any of the above please provide explanation 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.3,
+      235.1,
+      525.9,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Television",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      176.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Print",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      165.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internet Advertising",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      154.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marketing Materials",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      143.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radio",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.3,
+      176.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants Website s",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.3,
+      165.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Social Media",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.3,
+      154.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Audio or Video Streaming",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      311.3,
+      143.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please provide details 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      54.3,
+      354,
+      528.1,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please provide details 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      54.3,
+      343,
+      528.1,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please provide details of any such action notification investigation or subpoena 1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      54.3,
+      178.2,
+      522.3,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If YES please provide details of any such action notification investigation or subpoena 2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      54.3,
+      167.2,
+      522.3,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SIGNED",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      70.3,
+      429.2,
+      210.8,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DATE",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      349.1,
+      429.2,
+      219.6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SSN",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.6,
+      684.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other (Specify):",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      209,
+      641.9,
+      360.5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Group2",
+   "type": "radio",
+   "onValues": [
+    "0 - 20000",
+    "20000 - 50000",
+    "50000 - 100000",
+    "100000 - 200000",
+    ">200000"
+   ],
+   "options": [
+    "0 - 20000",
+    "20000 - 50000",
+    "50000 - 100000",
+    "100000 - 200000",
+    ">200000"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      72.6,
+      608.2,
+      9.7,
+      9.7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      153.6,
+      608.2,
+      9.7,
+      9.7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      243.7,
+      608.2,
+      9.7,
+      9.7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      351.3,
+      608.2,
+      9.7,
+      9.7
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      441.6,
+      608.2,
+      9.7,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "20",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      247.2,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.8,
+      247.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "22",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.6,
+      181.3,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.8,
+      181.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13",
+   "type": "radio",
+   "onValues": [
+    "YES_5",
+    "NO_5"
+   ],
+   "options": [
+    "YES_5",
+    "NO_5"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      575.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.6,
+      575,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14",
+   "type": "radio",
+   "onValues": [
+    "YES_5",
+    "NO_6"
+   ],
+   "options": [
+    "YES_5",
+    "NO_6"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.8,
+      540.7,
+      9.5,
+      -9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.7,
+      540.7,
+      9.5,
+      -9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15",
+   "type": "radio",
+   "onValues": [
+    "YES_7",
+    "NO_7"
+   ],
+   "options": [
+    "YES_7",
+    "NO_7"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      494.3,
+      9.5,
+      -9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.7,
+      484.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "15b",
+   "type": "radio",
+   "onValues": [
+    "YES_8",
+    "NO_8"
+   ],
+   "options": [
+    "YES_8",
+    "NO_8"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.8,
+      472.2,
+      9.5,
+      -9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      559.3,
+      472.2,
+      9.5,
+      -9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "17",
+   "type": "radio",
+   "onValues": [
+    "YES_9",
+    "NO_9"
+   ],
+   "options": [
+    "YES_9",
+    "NO_9"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.8,
+      361.7,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.6,
+      361.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "18",
+   "type": "radio",
+   "onValues": [
+    "YES_10",
+    "NO_10"
+   ],
+   "options": [
+    "YES_10",
+    "NO_10"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.8,
+      326.4,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.6,
+      326.3,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "19",
+   "type": "radio",
+   "onValues": [
+    "NO",
+    "YES"
+   ],
+   "options": [
+    "NO",
+    "YES"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      558.7,
+      280,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      525.9,
+      280,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "21",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.8,
+      214.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.6,
+      214.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "23",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      159.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.8,
+      159.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "24",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      137.2,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.8,
+      137.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "25",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      115.2,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.8,
+      115.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "26",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      82.3,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.7,
+      82.4,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "10",
+   "type": "radio",
+   "onValues": [
+    "YES_2",
+    "NO_2"
+   ],
+   "options": [
+    "YES_2",
+    "NO_2"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.5,
+      210.5,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.7,
+      210.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11",
+   "type": "radio",
+   "onValues": [
+    "YES_3",
+    "NO_3"
+   ],
+   "options": [
+    "YES_3",
+    "NO_3"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      504.5,
+      129.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      540.7,
+      129.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12",
+   "type": "radio",
+   "onValues": [
+    "YES_4",
+    "NO_4"
+   ],
+   "options": [
+    "YES_4",
+    "NO_4"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.7,
+      718,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      558.7,
+      727.4,
+      9.5,
+      -9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "29",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      588.6,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.5,
+      588.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "32a",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      384,
+      399.4,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      419.4,
+      399.4,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "32b",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      384,
+      388.3,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      419.4,
+      388.3,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "32c",
+   "type": "radio",
+   "onValues": [
+    "YES",
+    "NO"
+   ],
+   "options": [
+    "YES",
+    "NO"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      384,
+      377.4,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      419.4,
+      377.4,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "33",
+   "type": "radio",
+   "onValues": [
+    "YES_23",
+    "NO_20"
+   ],
+   "options": [
+    "YES_23",
+    "NO_20"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      343.9,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      343.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "34a",
+   "type": "radio",
+   "onValues": [
+    "YES_24",
+    "NO_21"
+   ],
+   "options": [
+    "YES_24",
+    "NO_21"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      310.9,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      310.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "34b",
+   "type": "radio",
+   "onValues": [
+    "YES_25",
+    "NO_22"
+   ],
+   "options": [
+    "YES_25",
+    "NO_22"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      300,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      300,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "34c",
+   "type": "radio",
+   "onValues": [
+    "YES_26",
+    "NO_23"
+   ],
+   "options": [
+    "YES_26",
+    "NO_23"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      289,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      289,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "34d",
+   "type": "radio",
+   "onValues": [
+    "YES_27",
+    "NO_24"
+   ],
+   "options": [
+    "YES_27",
+    "NO_24"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      278,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      278,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "36",
+   "type": "radio",
+   "onValues": [
+    "YES_28",
+    "NO_25"
+   ],
+   "options": [
+    "YES_28",
+    "NO_25"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      110.8,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      557.4,
+      110.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "37a",
+   "type": "radio",
+   "onValues": [
+    "YES_29",
+    "NO_26"
+   ],
+   "options": [
+    "YES_29",
+    "NO_26"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      720.5,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      720.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "37b",
+   "type": "radio",
+   "onValues": [
+    "YES_30",
+    "NO_27"
+   ],
+   "options": [
+    "YES_30",
+    "NO_27"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      709.4,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      709.4,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "38",
+   "type": "radio",
+   "onValues": [
+    "YES_31",
+    "NO_28"
+   ],
+   "options": [
+    "YES_31",
+    "NO_28"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      687.5,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      687.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "39",
+   "type": "radio",
+   "onValues": [
+    "YES_32",
+    "NO_29"
+   ],
+   "options": [
+    "YES_32",
+    "NO_29"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      630.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      630.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "40",
+   "type": "radio",
+   "onValues": [
+    "YES_33",
+    "NO_30"
+   ],
+   "options": [
+    "YES_33",
+    "NO_30"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      597.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      597.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "41",
+   "type": "radio",
+   "onValues": [
+    "YES_34",
+    "NO_31"
+   ],
+   "options": [
+    "YES_34",
+    "NO_31"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      526,
+      564.8,
+      9.8,
+      9.8
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.3,
+      564.8,
+      9.8,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "42b",
+   "type": "radio",
+   "onValues": [
+    "YES_36",
+    "NO_33"
+   ],
+   "options": [
+    "YES_36",
+    "NO_33"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525,
+      497.6,
+      9.8,
+      9.2
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.3,
+      497.6,
+      9.8,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "42a",
+   "type": "radio",
+   "onValues": [
+    "YES_35",
+    "NO_32"
+   ],
+   "options": [
+    "YES_35",
+    "NO_32"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.5,
+      509.4,
+      9.8,
+      9.2
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      556.8,
+      509.4,
+      9.8,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "43",
+   "type": "radio",
+   "onValues": [
+    "YES_37",
+    "NO_34"
+   ],
+   "options": [
+    "YES_37",
+    "NO_34"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.5,
+      467.8,
+      9.8,
+      9.2
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.3,
+      467.3,
+      9.8,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "44",
+   "type": "radio",
+   "onValues": [
+    "YES_38",
+    "NO_35"
+   ],
+   "options": [
+    "YES_38",
+    "NO_35"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      385.9,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      385.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "45a",
+   "type": "radio",
+   "onValues": [
+    "YES_39",
+    "NO_36"
+   ],
+   "options": [
+    "YES_39",
+    "NO_36"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      287,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      287,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "45b",
+   "type": "radio",
+   "onValues": [
+    "YES_40",
+    "NO_37"
+   ],
+   "options": [
+    "YES_40",
+    "NO_37"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      254,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      254,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "45c",
+   "type": "radio",
+   "onValues": [
+    "YES_41",
+    "NO_38"
+   ],
+   "options": [
+    "YES_41",
+    "NO_38"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      232.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      232.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "45d",
+   "type": "radio",
+   "onValues": [
+    "YES_42",
+    "NO_39"
+   ],
+   "options": [
+    "YES_42",
+    "NO_39"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      525.7,
+      210.1,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      557.4,
+      210.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NAME Please Print",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      117.4,
+      385.3,
+      197.9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TITLE/POSITION",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      394.4,
+      384.9,
+      197.9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If the Applicant is not compliant with applicable data security standards please describe the current status of any compliance work and the",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      166.2,
+      397.7,
+      404.5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BAI",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      414.5,
+      684.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "INaA",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      414.5,
+      674.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EA",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      414.5,
+      663.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CCI",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.6,
+      674,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EI",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.6,
+      663.1,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PHD",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.6,
+      651.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OTHER",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      198.6,
+      640.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TPCI",
+   "type": "checkbox",
+   "onValues": [
+    "Yes"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      414.5,
+      651.9,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30a",
+   "type": "radio",
+   "onValues": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "options": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      359.1,
+      555.7,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      420.9,
+      555.7,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "type": "radio",
+   "onValues": [
+    "NO",
+    "YES"
+   ],
+   "options": [
+    "NO",
+    "YES"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      525.7,
+      495.2,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      482.3,
+      495.2,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      508.9,
+      400.2,
+      70.6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Number of Employees3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      139.1,
+      540.1,
+      448.6,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Number of Employees4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      99.5,
+      518.1,
+      488.8,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30b",
+   "type": "radio",
+   "onValues": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "options": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      359.1,
+      544.6,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      420.9,
+      544.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30c",
+   "type": "radio",
+   "onValues": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "options": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      359,
+      533.5,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      420.9,
+      533.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30d",
+   "type": "radio",
+   "onValues": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "options": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      359.1,
+      522.5,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      420.9,
+      522.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30e",
+   "type": "radio",
+   "onValues": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "options": [
+    "Encrypted",
+    "Not Encrypted"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      359.1,
+      511.8,
+      9.5,
+      9.5
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      420.9,
+      511.8,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other28",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54,
+      622.4,
+      443.9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Internal Vulnerability Scanning",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      676.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "External Vulnerability Scanning against Internetfacing IP Addresses",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      665.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Penetration Testing",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      54.7,
+      654.6,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QuarterlyA",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      676.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QuarterlyB",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      665.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QuarterlyC",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      525.7,
+      654.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MonthlyA",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      447.9,
+      676.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MonthlyB",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      447.9,
+      665.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Semiannually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      447.9,
+      654.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ContinuouslyA",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      377,
+      676.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ContinuouslyB",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      377,
+      665.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QuarterlyD",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      377,
+      654.5,
+      9.5,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Approximate percentage of revenue from credit card transactions in the most recent 12 months",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      55.2,
+      429.8,
+      475.8,
+      10
+     ]
+    }
+   ]
+  }
+ ]
+}

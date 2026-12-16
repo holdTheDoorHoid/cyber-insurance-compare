@@ -1,0 +1,10 @@
+{
+ "file": "phly-cyber-new-business-countrywide.pdf",
+ "sha256": "56b0f745a718145a684b663527a0452d2e21ac0cc7a24f18639c1faa854bd2ba",
+ "size": 1222554,
+ "encrypted": true,
+ "pdfLibError": "Expected instance of PDFDict, but got instance of undefined",
+ "hasAcroForm": null,
+ "fieldCount": 0,
+ "fields": []
+}

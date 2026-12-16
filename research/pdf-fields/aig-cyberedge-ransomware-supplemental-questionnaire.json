@@ -1,0 +1,2252 @@
+{
+ "file": "aig-cyberedge-ransomware-supplemental-questionnaire.pdf",
+ "sha256": "89cf6909067c1836117aad7bb2dfe062389970ad18b196d680df2b8c04df391e",
+ "size": 391313,
+ "encrypted": false,
+ "pageCount": 9,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 127,
+ "fields": [
+  {
+   "name": "Full Name of Applicant",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      141.7,
+      620.1,
+      407.6,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant provides security awareness training to employees at least annually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      588.6,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses simulated phishing attacks to test employees cybersecurity awareness at least annually",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      574.3,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Where the Applicant is conducting simulated phishing attacks the success ratio was less than 15 on the last test",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      559.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant tags or otherwise marks emails from outside the organisation",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      534.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has a process to report suspicious emails to an internal security team to investigate",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      519.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      505.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional Commentary on efforts to mitigate phishing",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      63.7,
+      427.1,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      470.6,
+      396.3,
+      11.3,
+      11.4
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      513.1,
+      396.1,
+      11.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "If Yes please describe the principal steps to respond",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      63.7,
+      318.4,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses an email filtering solution which blocks known malicious attachments and suspicious file",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      284.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses an email filtering solution which blocks suspicious messages based on their content or attributes",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      259,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses a webfiltering solution which stops employees from visiting known malicious or suspicious web pages",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      233.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses block uncategorized and newly registered domains using web proxies or DNS filters",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      218.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses a webfiltering solution which blocks known malicious or suspicious downloads including executables",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      204.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants email filtering solution has the capability to run suspicious attachments in a sandbox",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      190.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants web filtering capabilities are effective on all corporate assets even if the corporate asset is not on a",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      175.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      62.4,
+      138.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on efforts to block malicious websites andor email",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      63.7,
+      62.1,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remote access to corporate resources requires a valid username and password single factor authentication",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      687.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multifactor authentication is in place for some types of remote access to corporate resources but not all",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      672.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multifactor authentication is required by policy for all remote access to corporate resources all exceptions to the",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      658.5,
+      11.4,
+      11.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not provide remote access to employees",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      632.6,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on authentication for employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      63.5,
+      554.3,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Remote access to corporate resources requires a valid username and password single factor authentication_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      483.3,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multifactor authentication is in place for some types of remote access to corporate resources but not all_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      468.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multifactor authentication is required by policy for all remote access to corporate resources all exceptions to the_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      454.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not provide remote access to independent contractorsvendors",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      428.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on authentication for independent contractorsvendors",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      63.5,
+      350.7,
+      485,
+      53.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Not Applicable Applicant does not use multifactor authentication",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      265.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No Applicants multifactor implementation does not meet the above criteria",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      250.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Yes the Applicants multifactor implementation meets the above criteria",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      62.2,
+      236.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on Multifactor authentication implementation",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      63.5,
+      158,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants policy is that all workstations have antivirus with heuristic capabilities",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      747.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses endpoint security tools with behavioraldetection and exploit mitigation capabilities",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      733.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has an internal group which monitors the output of endpoint security tools and investigates any anomalies",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      719,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      704.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on endpoint security capabilities",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      63.5,
+      623.5,
+      485,
+      56.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not have staff dedicated to monitoring security operations a Security Operations Center",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      575.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has a Security Operations Center but its not 247 can be internal or external",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      561.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has a 247 monitoring of security operations by a 3rd party such as a Managed Security Services Provider",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      546.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has 247 monitoring of security operations internally",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      532.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on security monitoring",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      63.5,
+      454.2,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not track this metricDo not know",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      406.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30 minutes",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      391.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "30 minutes2 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      377.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "28 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      363.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      348.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on average time to remediate",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      63.5,
+      270.4,
+      485,
+      53.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No employees are in the Administrators group or have local admin access to their workstations",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      222.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants policy is that employees by default are not in the Administrators group and do not have local admin",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      208.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Some of Applicants employees are in the Administrators group or are local admins",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      182.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Do not know",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      62.2,
+      168,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on access controls for workstations",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      63.5,
+      89.6,
+      485,
+      53.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "System administrators at the Applicant have a unique privileged credential for administrative tasks",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      747.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Privileged accounts including Domain Administrators require multifactor authentication",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      721.6,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Privileged accounts are kept in a password safe that require the user to check out the credential",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      707.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "There is a log of all privileged account use for at least the last thirty days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      681.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Privileged Access Workstations workstations that do not have access to internet or email are used for the",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      667.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      641.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on protecting privileged credentials",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      63.7,
+      563.1,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_2",
+   "type": "radio",
+   "onValues": [
+    "Yes_2",
+    "No_2"
+   ],
+   "options": [
+    "Yes_2",
+    "No_2"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      470.4,
+      526.3,
+      11.4,
+      11.4
+     ]
+    },
+    {
+     "page": 4,
+     "rect": [
+      513.1,
+      526.2,
+      11.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Number of user accounts in the Domain Administrators group include service accounts if any in this total",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      502.1,
+      504,
+      47.3,
+      16.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      502.1,
+      484.2,
+      47.3,
+      16.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on the number of Domain Administrators",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      63.7,
+      385.3,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Please enter an integer",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      162,
+      312,
+      42.7,
+      16.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on the number of privileged accounts",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      63.7,
+      235.9,
+      485,
+      53.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant conducts a penetration test at least annually to assess the security of its externally facing systems",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      199.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has a Web Application Firewall WAF in front of all externally facing applications and it is in blocking mode",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      185.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses an external service to monitor its attack surface externalinternet facing systems",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      170.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      62.4,
+      156.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "There is no defined policy for when patches must be deployed",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      736.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Within 24 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      721.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2472 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      707.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "37 days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      693.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "7 days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      678.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on target times for patching",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      63.5,
+      600.4,
+      485,
+      53.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not track this metricDo not know_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      566.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "95",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      552.6,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "9095",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      538.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "8090",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      523.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "80",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      509.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on patching compliance",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      63.5,
+      431.1,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses a security information and event monitoring SIEM tool to correlate the output of multiple security tools",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      397.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant monitors network traffic for anomalous and potentially suspicious data transfers",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      383.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant monitors for performance and storage capacity issues such as high memory or processor usage",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      368.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has tools to monitor for data loss DLP and they are in blocking mode",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      343,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_6",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      328.6,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on network monitoring",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      63.5,
+      250.3,
+      485,
+      53.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has segmented the network by geography eg traffic between offices in different locations is denied",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      205.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has segmented the network by business function eg traffic between asset supporting different",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      179.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has implemented host firewall rules that prevent the use of RDP to log into workstations",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      153.4,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has configured all service accounts to deny interactive logons",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      139.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_7",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      62.2,
+      124.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on segmentation",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 5,
+     "rect": [
+      63.5,
+      46.4,
+      485,
+      53.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      88.1,
+      741.9,
+      24.4,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      113.7,
+      741.9,
+      18.1,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      132.7,
+      741.9,
+      25.6,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No ransomware exercise has been conducted",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      175,
+      743.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_4",
+   "type": "radio",
+   "onValues": [
+    "Yes_3",
+    "No_3"
+   ],
+   "options": [
+    "Yes_3",
+    "No_3"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      470.7,
+      709.4,
+      11.3,
+      11.4
+     ]
+    },
+    {
+     "page": 6,
+     "rect": [
+      513.4,
+      709.3,
+      11.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3rd party ransomware response principle steps",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      64,
+      633.8,
+      485,
+      53.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant uses Breach and Attack Simulation BAS software to verify the effectiveness of security controls",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.7,
+      585.9,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has an internal red team that tests security controls and response",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.7,
+      571.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has engaged an external party to simulate threat actors and test security controls in the last year",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.7,
+      557.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_8",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.7,
+      542.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on controls verification",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      64,
+      464.5,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A process for creating backups exists but it is undocumented andor ad hoc",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      428,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant has a documented Disaster Recovery Policy including standards for backups based on information criticality",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      413.7,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "At least twice a year Applicant tests its ability to restore different critical systems and data in a timely fashion from",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      399.3,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "None of the above_9",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      373.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant does not have an RTODoes not know",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      339.2,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      324.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "424 hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      310.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 to 2 days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      296.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "27 days",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      281.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants backup strategy includes offline backups can be stored on site",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      247.5,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants backup strategy includes offline backups stored offsite",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      233.1,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicants backups can only be accessed via an authentication mechanism outside of our corporate Active Directory",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      62.4,
+      218.8,
+      11.4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary on backup capabilities",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      64,
+      140.5,
+      485,
+      53.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_5",
+   "type": "radio",
+   "onValues": [
+    "Yes_4",
+    "No_4"
+   ],
+   "options": [
+    "Yes_4",
+    "No_4"
+   ],
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      470.4,
+      121.4,
+      11.3,
+      11.4
+     ]
+    },
+    {
+     "page": 6,
+     "rect": [
+      513.1,
+      121.3,
+      11.5,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Additional commentary",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 6,
+     "rect": [
+      64,
+      45.5,
+      485,
+      53.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature8",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      81.6,
+      604.5,
+      215.1,
+      29.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      81.6,
+      565.9,
+      23.7,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      106.7,
+      565.9,
+      18.7,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text11",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      126.3,
+      565.9,
+      24.7,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Title",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      81.3,
+      542.9,
+      216,
+      16.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Signature12",
+   "type": "signature",
+   "widgets": [
+    {
+     "page": 7,
+     "rect": [
+      371.1,
+      557.1,
+      179.3,
+      60.6
+     ]
+    }
+   ]
+  }
+ ]
+}

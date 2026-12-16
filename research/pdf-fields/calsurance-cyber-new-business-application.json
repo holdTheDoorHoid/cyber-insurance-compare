@@ -1,0 +1,2365 @@
+{
+ "file": "calsurance-cyber-new-business-application.pdf",
+ "sha256": "e4ffd36a1e773b81192cc942b515bf090d4255a8e5d7928da9ed93b40dd8534a",
+ "size": 190779,
+ "encrypted": false,
+ "pageCount": 4,
+ "hasAcroForm": true,
+ "xfa": false,
+ "fieldCount": 85,
+ "fields": [
+  {
+   "name": "Name of Applicant include names of all subsidiaries or affiliated companies to be insured attach a separate sheet if necessary",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      223.9,
+      645.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applicant Type",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      106.9,
+      645.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corporation",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      313.9,
+      645.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Partnership",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      408.4,
+      645.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1  Has the Applicant been involved in a merger acquisition or consolidation with another entity in the last",
+   "type": "radio",
+   "onValues": [
+    "Yes",
+    "No"
+   ],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      487.4,
+      504.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      541.6,
+      504.2,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "UKTotal number of employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      268.2,
+      413.2,
+      128.9,
+      17.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other CountriesTotal number of employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      398.6,
+      413.2,
+      84,
+      17.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TotalTotal number of employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      484.2,
+      413.2,
+      74.9,
+      17.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_12",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      201.7,
+      385.9,
+      64.7,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_13",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      321,
+      385.9,
+      75.8,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_14",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      429,
+      385.9,
+      53.4,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_15",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      510,
+      385.9,
+      48.8,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_16",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      201.7,
+      358.7,
+      64.7,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_17",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      321,
+      358.7,
+      75.8,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_18",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      429,
+      358.7,
+      53.4,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fill_19",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      510,
+      358.7,
+      48.8,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      225.4,
+      303.8,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      533.6,
+      303.8,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      225.4,
+      283.2,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      533.6,
+      283.2,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      225.4,
+      262.6,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      533.6,
+      262.6,
+      7.1,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other please specify",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      132.5,
+      241.1,
+      426.6,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_8",
+   "type": "radio",
+   "onValues": [
+    "Yes_2",
+    "Yes_3",
+    "Yes_4",
+    "Yes_5",
+    "Yes_6"
+   ],
+   "options": [
+    "Yes_2",
+    "Yes_3",
+    "Yes_4",
+    "Yes_5",
+    "Yes_6"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      195.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      174.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      154.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      134.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      442.4,
+      114.7,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_9",
+   "type": "radio",
+   "onValues": [
+    "No_2",
+    "No_3",
+    "No_4",
+    "No_5",
+    "No_6"
+   ],
+   "options": [
+    "No_2",
+    "No_3",
+    "No_4",
+    "No_5",
+    "No_6"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      487.9,
+      195.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      487.9,
+      174.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      487.9,
+      154.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      487.9,
+      134.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      487.9,
+      114.7,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      541,
+      195.4,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      541,
+      174.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_3",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      541,
+      154.3,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_4",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      541,
+      134.5,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_5",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      541,
+      114.7,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_10",
+   "type": "radio",
+   "onValues": [
+    "Yes_7",
+    "Yes_8",
+    "Yes_9",
+    "Yes_10"
+   ],
+   "options": [
+    "Yes_7",
+    "Yes_8",
+    "Yes_9",
+    "Yes_10"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      442.4,
+      760.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      442.4,
+      744.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      442.4,
+      729.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      442.4,
+      713.5,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_11",
+   "type": "radio",
+   "onValues": [
+    "No_7",
+    "No_8",
+    "No_9",
+    "No_10"
+   ],
+   "options": [
+    "No_7",
+    "No_8",
+    "No_9",
+    "No_10"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      487.1,
+      760.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      487.1,
+      744.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      487.1,
+      729.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      487.1,
+      713.5,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_6",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      540.1,
+      760.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_7",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      540.1,
+      744.8,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_8",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      540.1,
+      729.1,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NA_9",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      540.1,
+      713.5,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A written corporate privacy policy which is reviewed by a qualified lawyer actively followed and regularly",
+   "type": "radio",
+   "onValues": [
+    "Yes_11",
+    "Yes_12",
+    "Yes_13",
+    "Yes_14",
+    "Yes_15",
+    "Yes_16",
+    "Yes_17",
+    "Yes_18"
+   ],
+   "options": [
+    "Yes_11",
+    "Yes_12",
+    "Yes_13",
+    "Yes_14",
+    "Yes_15",
+    "Yes_16",
+    "Yes_17",
+    "Yes_18"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      491,
+      656.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      636.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      616.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      600.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      585.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      569.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      551.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      491,
+      533,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_12",
+   "type": "radio",
+   "onValues": [
+    "No_11",
+    "No_12",
+    "No_13",
+    "No_14",
+    "No_15",
+    "No_16",
+    "No_17",
+    "No_18"
+   ],
+   "options": [
+    "No_11",
+    "No_12",
+    "No_13",
+    "No_14",
+    "No_15",
+    "No_16",
+    "No_17",
+    "No_18"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      656.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      636.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      616.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      600.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      585.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      569.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      551.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      536.6,
+      533,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_13",
+   "type": "radio",
+   "onValues": [
+    "Yes_19",
+    "Yes_20",
+    "Yes_21",
+    "Yes_22",
+    "Yes_23",
+    "Yes_24",
+    "Yes_25"
+   ],
+   "options": [
+    "Yes_19",
+    "Yes_20",
+    "Yes_21",
+    "Yes_22",
+    "Yes_23",
+    "Yes_24",
+    "Yes_25"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      475.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      460.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      444.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      428.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      412.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      396.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      494.4,
+      381,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_14",
+   "type": "radio",
+   "onValues": [
+    "Yes_26",
+    "Yes_27"
+   ],
+   "options": [
+    "Yes_26",
+    "Yes_27"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      496.2,
+      337.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      496.2,
+      321.4,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "14 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      109.1,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "48 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      185.5,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "812 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      267,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1224 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      352.9,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2448 Hours",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      438.4,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "48 Hours_2",
+   "type": "checkbox",
+   "onValues": [
+    "On"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      525.1,
+      289.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "13  Are patching and other system changes released in a test environment prior to release on main systems",
+   "type": "radio",
+   "onValues": [
+    "Yes_28",
+    "Yes_29",
+    "Yes_30",
+    "Yes_31",
+    "Yes_32",
+    "Yes_33"
+   ],
+   "options": [
+    "Yes_28",
+    "Yes_29",
+    "Yes_30",
+    "Yes_31",
+    "Yes_32",
+    "Yes_33"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      273.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      257.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      237.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      217.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      197.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      500.6,
+      172.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_15",
+   "type": "radio",
+   "onValues": [
+    "No_19",
+    "No_20",
+    "No_21",
+    "No_22",
+    "No_23",
+    "No_24",
+    "No_25",
+    "No_26",
+    "No_27",
+    "No_28",
+    "No_29",
+    "No_30",
+    "No_31",
+    "No_32",
+    "No_33"
+   ],
+   "options": [
+    "No_19",
+    "No_20",
+    "No_21",
+    "No_22",
+    "No_23",
+    "No_24",
+    "No_25",
+    "No_26",
+    "No_27",
+    "No_28",
+    "No_29",
+    "No_30",
+    "No_31",
+    "No_32",
+    "No_33"
+   ],
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      475.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      460.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      444.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      428.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      412.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      396.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      540.2,
+      381,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      337.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      321.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      273.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      257.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      237.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      217.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      197.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 2,
+     "rect": [
+      541.7,
+      172.6,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DomesticDaily average number of transfers",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      263.3,
+      89.6,
+      146.9,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ForeignDaily average number of transfers",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      411.7,
+      89.6,
+      147.4,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DomesticAverage amount transferred per day",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      263.3,
+      73.3,
+      146.9,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ForeignAverage amount transferred per day",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      411.7,
+      73.3,
+      147.4,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DomesticMaximum amount in any one transfer",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      263.3,
+      57,
+      146.9,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ForeignMaximum amount in any one transfer",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      411.7,
+      57,
+      147.4,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DomesticPercentage going to AsiaRussia combined",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      263.3,
+      40.6,
+      146.9,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ForeignPercentage going to AsiaRussia combined",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 2,
+     "rect": [
+      411.7,
+      40.6,
+      147.4,
+      15.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "16  Please indicate if you employ any of the following media and intellectual property controls check all that apply",
+   "type": "radio",
+   "onValues": [
+    "Yes_34",
+    "Yes_35",
+    "Yes_36",
+    "Yes_37",
+    "Yes_38",
+    "Yes_39",
+    "Yes_40",
+    "Yes_41"
+   ],
+   "options": [
+    "Yes_34",
+    "Yes_35",
+    "Yes_36",
+    "Yes_37",
+    "Yes_38",
+    "Yes_39",
+    "Yes_40",
+    "Yes_41"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.2,
+      783.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.2,
+      721,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      658.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      642.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      622.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      602.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      582.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      484.9,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_16",
+   "type": "radio",
+   "onValues": [
+    "No_34",
+    "No_35",
+    "No_36",
+    "No_37",
+    "No_38",
+    "No_39",
+    "No_40",
+    "No_41"
+   ],
+   "options": [
+    "No_34",
+    "No_35",
+    "No_36",
+    "No_37",
+    "No_38",
+    "No_39",
+    "No_40",
+    "No_41"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      541.7,
+      783.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.7,
+      721,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      658.1,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      642.2,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      622.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      602.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      582.8,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      484.9,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "omission breach of duty cease and desist letter alleged breach of intellectual property rights or any other circumstance which",
+   "type": "radio",
+   "onValues": [
+    "No_42",
+    "No_43",
+    "No_44",
+    "No_45",
+    "No_46",
+    "No_47",
+    "No_48",
+    "No_49"
+   ],
+   "options": [
+    "No_42",
+    "No_43",
+    "No_44",
+    "No_45",
+    "No_46",
+    "No_47",
+    "No_48",
+    "No_49"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      409.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      395.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      382.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      328.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      277.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      217.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      155.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      541.9,
+      102.4,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "directors officers partners professional employees or independent contractors ever been the subject of",
+   "type": "radio",
+   "onValues": [
+    "Yes_42",
+    "Yes_43",
+    "Yes_44",
+    "Yes_45",
+    "Yes_46",
+    "Yes_47",
+    "Yes_48",
+    "Yes_49"
+   ],
+   "options": [
+    "Yes_42",
+    "Yes_43",
+    "Yes_44",
+    "Yes_45",
+    "Yes_46",
+    "Yes_47",
+    "Yes_48",
+    "Yes_49"
+   ],
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      409.4,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      395.9,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      382.3,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      328.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      277.7,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      217.6,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      155.5,
+      8.8,
+      8.8
+     ]
+    },
+    {
+     "page": 3,
+     "rect": [
+      496.4,
+      102.4,
+      8.8,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_17",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      473.4,
+      376.4,
+      16.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_18",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      441.8,
+      376.4,
+      17.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_19",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      414.2,
+      376.4,
+      15.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_20",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      386.6,
+      376.4,
+      15.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_21",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.8,
+      347,
+      376.2,
+      19.1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_22",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.5,
+      319.9,
+      376.7,
+      14.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_23",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      290.5,
+      376.4,
+      17.3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Street",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      210.4,
+      261.7,
+      345.7,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "City",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      201.7,
+      243.7,
+      108.4,
+      16.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      339.4,
+      243.7,
+      42.7,
+      16.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zip",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      402.8,
+      243.7,
+      153.2,
+      16.8
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EMail Address",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      247.3,
+      225.8,
+      308.8,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "undefined_24",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 4,
+     "rect": [
+      179.6,
+      197,
+      376.4,
+      16.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text1",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      127.8,
+      629.6,
+      161.9,
+      12.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text2",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      127.2,
+      613,
+      161.9,
+      12.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text3",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      144.8,
+      593.4,
+      144.8,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text4",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      113.8,
+      576.3,
+      175.3,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text5",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      377.6,
+      594.4,
+      148.4,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US  CanadaTotal number of employees",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      160.2,
+      413.2,
+      106.4,
+      17.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text6",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      120.5,
+      515.8,
+      150,
+      17.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text7",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      367.2,
+      516.3,
+      150,
+      18.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text8",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      367.2,
+      497.2,
+      150,
+      18.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text9",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 3,
+     "rect": [
+      120.5,
+      494.6,
+      150,
+      18.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text10",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      378.1,
+      612,
+      148.4,
+      13.7
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Text11",
+   "type": "text",
+   "widgets": [
+    {
+     "page": 1,
+     "rect": [
+      377.6,
+      628,
+      22.8,
+      12.7
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      406.5,
+      629.2,
+      25.9,
+      12.7
+     ]
+    },
+    {
+     "page": 1,
+     "rect": [
+      438.6,
+      628.7,
+      31,
+      12.7
+     ]
+    }
+   ]
+  }
+ ]
+}
