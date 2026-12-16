@@ -67,6 +67,12 @@ const FORM_SOURCE_NAMES = {
   'RT Specialty (multi-carrier Connector portal)': 'RT Specialty (wholesale broker, multi-insurer form)',
   'Arch': 'Arch',
   'CNA': 'CNA',
+  'AIG': 'AIG',
+  'AXIS': 'AXIS',
+  'CFC': 'CFC',
+  'Calsurance (program agency; carrier per form text)': 'Calsurance (program agency form)',
+  'Markel': 'Markel',
+  'Philadelphia Insurance (PHLY)': 'Philadelphia Insurance (PHLY)',
 }
 
 // ---------------------------------------------------------------- checklist

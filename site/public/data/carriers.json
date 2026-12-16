@@ -109,9 +109,26 @@
      "url": "https://www.insurancebusinessmag.com/us/guides/top-cyber-insurance-companies-us-brokers-should-know-557207.aspx",
      "label": "Insurance Business: cyber insurers brokers should know",
      "kind": "web"
+    },
+    {
+     "id": "form-aig_cyberedge_ransomware",
+     "url": "https://cdn-res.keymedia.com/insurr/ProgramForm/34082.pdf",
+     "label": "Supplemental Questionnaire | CyberEdge Ransomware (Proposal Form), (not shown), edition March 2021 (footer)",
+     "kind": "form"
     }
    ],
-   "forms": [],
+   "forms": [
+    {
+     "form_id": "aig_cyberedge_ransomware",
+     "title": "Supplemental Questionnaire | CyberEdge Ransomware (Proposal Form)",
+     "form_number": "(not shown)",
+     "edition": "March 2021 (footer)",
+     "kind": "supplemental_ransomware",
+     "url": "https://cdn-res.keymedia.com/insurr/ProgramForm/34082.pdf",
+     "source_id": "form-aig_cyberedge_ransomware",
+     "apply_href": "apply.html#aig_cyberedge_ransomware"
+    }
+   ],
    "facts": {
     "types": {
      "value": [
@@ -175,7 +192,20 @@
      "contingent_bi": null,
      "bricking": null
     },
-    "application_topics": null
+    "application_topics": {
+     "value": [
+      "MFA for remote access",
+      "Backups",
+      "Patching and out-of-date software",
+      "Email filtering and email security"
+     ],
+     "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
+     "src": [
+      "form-aig_cyberedge_ransomware"
+     ],
+     "as_of": "2026-12-16",
+     "confidence": "medium"
+    }
    }
   },
   {
@@ -284,7 +314,11 @@
     },
     "application_topics": {
      "value": [
-      "How many personal records you hold"
+      "Backups",
+      "Patching and out-of-date software",
+      "Incident response plan",
+      "How many personal records you hold",
+      "Past incidents and claims"
      ],
      "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
      "src": [
@@ -666,6 +700,42 @@
      "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley-bbr-shortform-application.pdf",
      "label": "Beazley Breach Response Short Form Application, F00659, edition 11/2017",
      "kind": "form"
+    },
+    {
+     "id": "form-beazley_renewal_f00472",
+     "url": "https://www.beazley.com/globalassets/product-documents/application/beazley-bbr-renewal-application-form.pdf",
+     "label": "Breach Response Renewal Application, F00472, edition 12/2014 ed.",
+     "kind": "form"
+    },
+    {
+     "id": "form-beazley_above250m",
+     "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_above_250m.pdf",
+     "label": "Cyber Insurance Application $250M+ (applicants with revenues greater than $250M), F00657 (printed in footer; likely carried over from the BBR form number), edition 042023 ed.",
+     "kind": "form"
+    },
+    {
+     "id": "form-beazley_bbr_full_f00657",
+     "url": "https://alliant.com/media/bxdnaf4t/beazley-new-business-bbr-cyber-app_fillable_-011022.pdf",
+     "label": "Beazley Breach Response Application (full, 2022 fillable copy), F00657, edition 112017 ed. (Alliant copy dated 01/10/22 in filename)",
+     "kind": "form"
+    },
+    {
+     "id": "form-beazley_bbr_below35m",
+     "url": "https://www.beazley.com/globalassets/product-documents/application/beazley_breach_response_new_business_application_revenues_below_35ml_0.pdf",
+     "label": "Beazley Breach Response Insurance Application (BBR), new business, revenues below $35M, (not shown; footer 'CAN_DMS: 134141399'), edition unknown",
+     "kind": "form"
+    },
+    {
+     "id": "form-beazley_long_sub20m",
+     "url": "https://beazley.com/globalassets/product-documents/app-form/beazley-cyber-insurance-application-long-sub-20m.pdf",
+     "label": "Cyber Insurance Questionnaire for Applicants with revenues lower than GBP 20M, (not shown), edition unknown",
+     "kind": "form"
+    },
+    {
+     "id": "form-beazley_f00765_ransomware",
+     "url": "https://procurement.sc.gov/files/attach/Ransomware%20Application%20-%20F00765%20082020ed%20-%20v6%20%28encrypted%29.pdf",
+     "label": "Ransomware Supplemental Application, F00765, edition 082020 ed.",
+     "kind": "form"
     }
    ],
    "forms": [
@@ -688,6 +758,66 @@
      "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley-bbr-shortform-application.pdf",
      "source_id": "form-beazley_f00659",
      "apply_href": "apply.html#beazley_f00659"
+    },
+    {
+     "form_id": "beazley_renewal_f00472",
+     "title": "Breach Response Renewal Application",
+     "form_number": "F00472",
+     "edition": "12/2014 ed.",
+     "kind": "renewal",
+     "url": "https://www.beazley.com/globalassets/product-documents/application/beazley-bbr-renewal-application-form.pdf",
+     "source_id": "form-beazley_renewal_f00472",
+     "apply_href": "apply.html#beazley_renewal_f00472"
+    },
+    {
+     "form_id": "beazley_above250m",
+     "title": "Cyber Insurance Application $250M+ (applicants with revenues greater than $250M)",
+     "form_number": "F00657 (printed in footer; likely carried over from the BBR form number)",
+     "edition": "042023 ed.",
+     "kind": "new_business",
+     "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_above_250m.pdf",
+     "source_id": "form-beazley_above250m",
+     "apply_href": "apply.html#beazley_above250m"
+    },
+    {
+     "form_id": "beazley_bbr_full_f00657",
+     "title": "Beazley Breach Response Application (full, 2022 fillable copy)",
+     "form_number": "F00657",
+     "edition": "112017 ed. (Alliant copy dated 01/10/22 in filename)",
+     "kind": "new_business",
+     "url": "https://alliant.com/media/bxdnaf4t/beazley-new-business-bbr-cyber-app_fillable_-011022.pdf",
+     "source_id": "form-beazley_bbr_full_f00657",
+     "apply_href": "apply.html#beazley_bbr_full_f00657"
+    },
+    {
+     "form_id": "beazley_bbr_below35m",
+     "title": "Beazley Breach Response Insurance Application (BBR), new business, revenues below $35M",
+     "form_number": "(not shown; footer 'CAN_DMS: 134141399')",
+     "edition": "unknown",
+     "kind": "new_business",
+     "url": "https://www.beazley.com/globalassets/product-documents/application/beazley_breach_response_new_business_application_revenues_below_35ml_0.pdf",
+     "source_id": "form-beazley_bbr_below35m",
+     "apply_href": "apply.html#beazley_bbr_below35m"
+    },
+    {
+     "form_id": "beazley_long_sub20m",
+     "title": "Cyber Insurance Questionnaire for Applicants with revenues lower than GBP 20M",
+     "form_number": "(not shown)",
+     "edition": "unknown",
+     "kind": "new_business",
+     "url": "https://beazley.com/globalassets/product-documents/app-form/beazley-cyber-insurance-application-long-sub-20m.pdf",
+     "source_id": "form-beazley_long_sub20m",
+     "apply_href": "apply.html#beazley_long_sub20m"
+    },
+    {
+     "form_id": "beazley_f00765_ransomware",
+     "title": "Ransomware Supplemental Application",
+     "form_number": "F00765",
+     "edition": "082020 ed.",
+     "kind": "supplemental_ransomware",
+     "url": "https://procurement.sc.gov/files/attach/Ransomware%20Application%20-%20F00765%20082020ed%20-%20v6%20%28encrypted%29.pdf",
+     "source_id": "form-beazley_f00765_ransomware",
+     "apply_href": "apply.html#beazley_f00765_ransomware"
     }
    ],
    "facts": {
@@ -803,19 +933,28 @@
      "value": [
       "Multi-factor authentication (MFA) for email",
       "MFA for remote access",
+      "MFA for administrator accounts",
       "Endpoint detection and response (EDR)",
       "Backups",
+      "Offline, immutable or separated backups",
       "Patching and out-of-date software",
       "Email filtering and email security",
       "Security awareness training",
       "Incident response plan",
       "Payment and wire-transfer checks",
+      "How many personal records you hold",
       "Past incidents and claims"
      ],
      "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
      "src": [
       "form-beazley_f00863",
-      "form-beazley_f00659"
+      "form-beazley_f00659",
+      "form-beazley_renewal_f00472",
+      "form-beazley_above250m",
+      "form-beazley_bbr_full_f00657",
+      "form-beazley_bbr_below35m",
+      "form-beazley_long_sub20m",
+      "form-beazley_f00765_ransomware"
      ],
      "as_of": "2026-12-16",
      "confidence": "medium"
@@ -1045,6 +1184,12 @@
      "url": "https://chubb.com/us/asset/smallbusiness/cyber-erm--new-business-application-small-business-pf-48163.pdf",
      "label": "Chubb Cyber Enterprise Risk Management Policy - Cyber and Privacy Insurance Short Form Application, PF-48163, edition 10/16",
      "kind": "form"
+    },
+    {
+     "id": "form-chubb_digitech_pf48204",
+     "url": "https://www.chubb.com/us/asset/smallbusiness/digitech-erm--new-business-application-small-business-pf-48204.pdf",
+     "label": "Chubb Digitech Enterprise Risk Management Policy - Technology E&O, Cyber and Privacy Insurance Short Form Application, PF-48204, edition 10/16 (PDF modified Jun 2021)",
+     "kind": "form"
     }
    ],
    "forms": [
@@ -1057,6 +1202,16 @@
      "url": "https://chubb.com/us/asset/smallbusiness/cyber-erm--new-business-application-small-business-pf-48163.pdf",
      "source_id": "form-chubb_pf48163",
      "apply_href": "apply.html#chubb_pf48163"
+    },
+    {
+     "form_id": "chubb_digitech_pf48204",
+     "title": "Chubb Digitech Enterprise Risk Management Policy - Technology E&O, Cyber and Privacy Insurance Short Form Application",
+     "form_number": "PF-48204",
+     "edition": "10/16 (PDF modified Jun 2021)",
+     "kind": "new_business",
+     "url": "https://www.chubb.com/us/asset/smallbusiness/digitech-erm--new-business-application-small-business-pf-48204.pdf",
+     "source_id": "form-chubb_digitech_pf48204",
+     "apply_href": "apply.html#chubb_digitech_pf48204"
     }
    ],
    "facts": {
@@ -1144,7 +1299,8 @@
      ],
      "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
      "src": [
-      "form-chubb_pf48163"
+      "form-chubb_pf48163",
+      "form-chubb_digitech_pf48204"
      ],
      "as_of": "2026-12-16",
      "confidence": "medium"
@@ -1330,6 +1486,8 @@
     },
     "application_topics": {
      "value": [
+      "Patching and out-of-date software",
+      "Security awareness training",
       "Past incidents and claims"
      ],
      "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
@@ -2737,9 +2895,42 @@
      "url": "https://www.insurancejournal.com/news/national/2026/02/20/858818.htm",
      "label": "Insurance Journal, Feb 2026 (Markel and Upfort)",
      "kind": "web"
+    },
+    {
+     "id": "form-markel_cyber360",
+     "url": "https://medjames.com/assets/insurance-application/cyber-protection-package-general-and-professional-liability",
+     "label": "Markel Cyber 360 Insurance Application, MACY 5001 03 20, edition 03/20 (footer \"MACY 5001 03 20\"); copy on a third-party broker site, publication date not shown",
+     "kind": "form"
+    },
+    {
+     "id": "form-markel_cyber360_supp",
+     "url": "https://content.markel.com/api/public/content/cyber-360-supplemental",
+     "label": "Markel Cyber 360 Insurance Supplemental Application, MAFA 0009 05 22, edition 05/22",
+     "kind": "form"
     }
    ],
-   "forms": [],
+   "forms": [
+    {
+     "form_id": "markel_cyber360",
+     "title": "Markel Cyber 360 Insurance Application",
+     "form_number": "MACY 5001 03 20",
+     "edition": "03/20 (footer \"MACY 5001 03 20\"); copy on a third-party broker site, publication date not shown",
+     "kind": "new_business",
+     "url": "https://medjames.com/assets/insurance-application/cyber-protection-package-general-and-professional-liability",
+     "source_id": "form-markel_cyber360",
+     "apply_href": "apply.html#markel_cyber360"
+    },
+    {
+     "form_id": "markel_cyber360_supp",
+     "title": "Markel Cyber 360 Insurance Supplemental Application",
+     "form_number": "MAFA 0009 05 22",
+     "edition": "05/22",
+     "kind": "supplemental_other",
+     "url": "https://content.markel.com/api/public/content/cyber-360-supplemental",
+     "source_id": "form-markel_cyber360_supp",
+     "apply_href": "apply.html#markel_cyber360_supp"
+    }
+   ],
    "facts": {
     "types": {
      "value": [
@@ -2793,7 +2984,29 @@
      "contingent_bi": null,
      "bricking": null
     },
-    "application_topics": null
+    "application_topics": {
+     "value": [
+      "MFA for remote access",
+      "MFA for administrator accounts",
+      "Endpoint detection and response (EDR)",
+      "Backups",
+      "Offline, immutable or separated backups",
+      "Patching and out-of-date software",
+      "Email filtering and email security",
+      "Security awareness training",
+      "Incident response plan",
+      "Payment and wire-transfer checks",
+      "How many personal records you hold",
+      "Past incidents and claims"
+     ],
+     "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
+     "src": [
+      "form-markel_cyber360",
+      "form-markel_cyber360_supp"
+     ],
+     "as_of": "2026-12-16",
+     "confidence": "medium"
+    }
    }
   },
   {
@@ -3190,9 +3403,90 @@
      "url": "https://www.phly.com/products/CyberSecurity.aspx",
      "label": "PHLY: cyber security liability page",
      "kind": "web"
+    },
+    {
+     "id": "form-phly_nb_countrywide",
+     "url": "https://www.phly.com/cms/assets/4K4QLyNuu9PpZUEduPKjHn/Application_-_Cyber_Security_Liability_-_Countrywide.pdf",
+     "label": "Cyber Security Liability Application, PI-CYB-014 (05/17), edition 04/2023 (footer date; form edition 05/17)",
+     "kind": "form"
+    },
+    {
+     "id": "form-phly_nb_mt",
+     "url": "https://www.phly.com/cms/assets/57BMktxov80wu1g3jOvPkr/New_Business_-_Cyber_-_MT.pdf",
+     "label": "Cyber Security Liability Application - Montana, PI-CYB-014 MT (08/23), edition 12/2023 (footer date; form edition 08/23)",
+     "kind": "form"
+    },
+    {
+     "id": "form-phly_nb_fl",
+     "url": "https://www.phly.com/cms/assets/4MQQ1iu4U2F5rUHcRTxBkX/Application_-_Cyber_Security_Liability_-_FL.pdf",
+     "label": "Cyber Security Liability Application - Florida, PI-CYB-014 FL (05/17), edition 04/2023 (footer date; form edition 05/17)",
+     "kind": "form"
+    },
+    {
+     "id": "form-phly_ren_countrywide",
+     "url": "https://www.phly.com/cms/assets/5tR9am7ELghvHSuO0KX8go/Renewal_-_Cyber_-_Countrywide.pdf",
+     "label": "Cyber Security Liability Renewal Application, PI-CYB-021 05/17, edition 04/2023 (footer date; form edition 05/17)",
+     "kind": "form"
+    },
+    {
+     "id": "form-phly_ren_ny",
+     "url": "https://www.phly.com/cms/assets/6KXd6jAzxZclplECpig8RD/Renewal_-_Cyber_-_NY.pdf",
+     "label": "Cyber Security Liability Renewal Application - New York, PI-CYB-021 NY 05/17, edition 04/2023 (footer date; form edition 05/17)",
+     "kind": "form"
     }
    ],
-   "forms": [],
+   "forms": [
+    {
+     "form_id": "phly_nb_countrywide",
+     "title": "Cyber Security Liability Application",
+     "form_number": "PI-CYB-014 (05/17)",
+     "edition": "04/2023 (footer date; form edition 05/17)",
+     "kind": "new_business",
+     "url": "https://www.phly.com/cms/assets/4K4QLyNuu9PpZUEduPKjHn/Application_-_Cyber_Security_Liability_-_Countrywide.pdf",
+     "source_id": "form-phly_nb_countrywide",
+     "apply_href": "apply.html#phly_nb_countrywide"
+    },
+    {
+     "form_id": "phly_nb_mt",
+     "title": "Cyber Security Liability Application - Montana",
+     "form_number": "PI-CYB-014 MT (08/23)",
+     "edition": "12/2023 (footer date; form edition 08/23)",
+     "kind": "new_business",
+     "url": "https://www.phly.com/cms/assets/57BMktxov80wu1g3jOvPkr/New_Business_-_Cyber_-_MT.pdf",
+     "source_id": "form-phly_nb_mt",
+     "apply_href": "apply.html#phly_nb_mt"
+    },
+    {
+     "form_id": "phly_nb_fl",
+     "title": "Cyber Security Liability Application - Florida",
+     "form_number": "PI-CYB-014 FL (05/17)",
+     "edition": "04/2023 (footer date; form edition 05/17)",
+     "kind": "new_business",
+     "url": "https://www.phly.com/cms/assets/4MQQ1iu4U2F5rUHcRTxBkX/Application_-_Cyber_Security_Liability_-_FL.pdf",
+     "source_id": "form-phly_nb_fl",
+     "apply_href": "apply.html#phly_nb_fl"
+    },
+    {
+     "form_id": "phly_ren_countrywide",
+     "title": "Cyber Security Liability Renewal Application",
+     "form_number": "PI-CYB-021 05/17",
+     "edition": "04/2023 (footer date; form edition 05/17)",
+     "kind": "renewal",
+     "url": "https://www.phly.com/cms/assets/5tR9am7ELghvHSuO0KX8go/Renewal_-_Cyber_-_Countrywide.pdf",
+     "source_id": "form-phly_ren_countrywide",
+     "apply_href": "apply.html#phly_ren_countrywide"
+    },
+    {
+     "form_id": "phly_ren_ny",
+     "title": "Cyber Security Liability Renewal Application - New York",
+     "form_number": "PI-CYB-021 NY 05/17",
+     "edition": "04/2023 (footer date; form edition 05/17)",
+     "kind": "renewal",
+     "url": "https://www.phly.com/cms/assets/6KXd6jAzxZclplECpig8RD/Renewal_-_Cyber_-_NY.pdf",
+     "source_id": "form-phly_ren_ny",
+     "apply_href": "apply.html#phly_ren_ny"
+    }
+   ],
    "facts": {
     "types": {
      "value": [
@@ -3252,7 +3546,26 @@
      "contingent_bi": null,
      "bricking": null
     },
-    "application_topics": null
+    "application_topics": {
+     "value": [
+      "Backups",
+      "Patching and out-of-date software",
+      "Security awareness training",
+      "Incident response plan",
+      "How many personal records you hold",
+      "Past incidents and claims"
+     ],
+     "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
+     "src": [
+      "form-phly_nb_countrywide",
+      "form-phly_nb_mt",
+      "form-phly_nb_fl",
+      "form-phly_ren_countrywide",
+      "form-phly_ren_ny"
+     ],
+     "as_of": "2026-12-16",
+     "confidence": "medium"
+    }
    }
   },
   {
@@ -3867,6 +4180,30 @@
      "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/TechGuard_Renewal-Application_712020.pdf",
      "label": "TechGuard Cyber Liability Insurance Renewal Application, TEO-RNA, edition 5.2020",
      "kind": "form"
+    },
+    {
+     "id": "form-tmhcc_ngp_snba_2021",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_0-10M_March-2021_NGPSNBA-12021.pdf",
+     "label": "NetGuard Plus Cyber Liability Insurance Short Form Application, NGP-SNBA, edition 1.2021",
+     "kind": "form"
+    },
+    {
+     "id": "form-tmhcc_cbonba_2026",
+     "url": "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cbonba-42026.pdf",
+     "label": "NetGuard Plus & MEDEFENSE Plus Insurance Application, CBO-NBA, edition 4.2026",
+     "kind": "form"
+    },
+    {
+     "id": "form-tmhcc_ngp_rna_2021",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_10M-Renewal_March-2021_NGPRNA-12021.pdf",
+     "label": "NetGuard Plus Cyber Liability Insurance Renewal Application, NGP-RNA, edition 1.2021",
+     "kind": "form"
+    },
+    {
+     "id": "form-tmhcc_ngp_rna_2020",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Renewal-Application_NGPRNA-102020.pdf",
+     "label": "NetGuard Plus Cyber Liability Insurance Renewal Application, NGP-RNA, edition 10.2020",
+     "kind": "form"
     }
    ],
    "forms": [
@@ -3879,6 +4216,46 @@
      "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/TechGuard_Renewal-Application_712020.pdf",
      "source_id": "form-tmhcc_teorna_2020",
      "apply_href": "apply.html#tmhcc_teorna_2020"
+    },
+    {
+     "form_id": "tmhcc_ngp_snba_2021",
+     "title": "NetGuard Plus Cyber Liability Insurance Short Form Application",
+     "form_number": "NGP-SNBA",
+     "edition": "1.2021",
+     "kind": "new_business",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_0-10M_March-2021_NGPSNBA-12021.pdf",
+     "source_id": "form-tmhcc_ngp_snba_2021",
+     "apply_href": "apply.html#tmhcc_ngp_snba_2021"
+    },
+    {
+     "form_id": "tmhcc_cbonba_2026",
+     "title": "NetGuard Plus & MEDEFENSE Plus Insurance Application",
+     "form_number": "CBO-NBA",
+     "edition": "4.2026",
+     "kind": "new_business",
+     "url": "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cbonba-42026.pdf",
+     "source_id": "form-tmhcc_cbonba_2026",
+     "apply_href": "apply.html#tmhcc_cbonba_2026"
+    },
+    {
+     "form_id": "tmhcc_ngp_rna_2021",
+     "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+     "form_number": "NGP-RNA",
+     "edition": "1.2021",
+     "kind": "renewal",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_10M-Renewal_March-2021_NGPRNA-12021.pdf",
+     "source_id": "form-tmhcc_ngp_rna_2021",
+     "apply_href": "apply.html#tmhcc_ngp_rna_2021"
+    },
+    {
+     "form_id": "tmhcc_ngp_rna_2020",
+     "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+     "form_number": "NGP-RNA",
+     "edition": "10.2020",
+     "kind": "renewal",
+     "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Renewal-Application_NGPRNA-102020.pdf",
+     "source_id": "form-tmhcc_ngp_rna_2020",
+     "apply_href": "apply.html#tmhcc_ngp_rna_2020"
     }
    ],
    "facts": {
@@ -3936,17 +4313,24 @@
      "value": [
       "Multi-factor authentication (MFA) for email",
       "MFA for remote access",
+      "MFA for administrator accounts",
       "Endpoint detection and response (EDR)",
       "Backups",
       "Offline, immutable or separated backups",
+      "Patching and out-of-date software",
       "Email filtering and email security",
       "Security awareness training",
       "Payment and wire-transfer checks",
-      "How many personal records you hold"
+      "How many personal records you hold",
+      "Past incidents and claims"
      ],
      "detail": "Topics from the \"Before you apply\" list that appear on this provider's public application forms we reviewed. Older form editions may differ from the current application.",
      "src": [
-      "form-tmhcc_teorna_2020"
+      "form-tmhcc_teorna_2020",
+      "form-tmhcc_ngp_snba_2021",
+      "form-tmhcc_cbonba_2026",
+      "form-tmhcc_ngp_rna_2021",
+      "form-tmhcc_ngp_rna_2020"
      ],
      "as_of": "2026-12-16",
      "confidence": "medium"
@@ -4028,6 +4412,54 @@
      "url": "https://alliant.com/media/3anac2cr/corvus-ransomware-supplemental-application_-073122.pdf",
      "label": "Ransomware Supplemental Application, (none shown), edition 07/31/22 per filename (PDF copy via Alliant)",
      "kind": "form"
+    },
+    {
+     "id": "form-travelers_14202",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14202.pdf/ae2148d463c911ee959276f195a9a139",
+     "label": "CyberRisk Renewal Application, CYB-14202, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14104",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14104.pdf/bfa68ff663c911eeb7b206b700163137",
+     "label": "CyberRisk Community Association Coverage Application, CYB-14104, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14204",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14204.pdf/afc8bfd263c911ee99b9b26fa5d7ee20",
+     "label": "CyberRisk Community Association Coverage Renewal Application, CYB-14204, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14301",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14301.pdf/afb901c863c911eeb9029e98f6b6ed6a",
+     "label": "CyberRisk Social Engineering Fraud Short Form Supplement, CYB-14301, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14302",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14302.pdf/b3e018fe63c911eebbb306e978c86228",
+     "label": "CyberRisk Social Engineering Fraud Supplement, CYB-14302, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14303",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14303.pdf/b19ef48463c911eebd670eda10c0a4d0",
+     "label": "CyberRisk Healthcare & Managed Care Supplement, CYB-14303, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14304",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14304.pdf/b3ee449263c911eeb61bc28f151b2ac2",
+     "label": "CyberRisk Payment Card Supplement, CYB-14304, edition Ed. 01-19",
+     "kind": "form"
+    },
+    {
+     "id": "form-travelers_14305",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14305.pdf/b6228ec663c911ee8c434641efede6a9",
+     "label": "CyberRisk Employed Lawyers Supplement, CYB-14305, edition Ed. 01-19",
+     "kind": "form"
     }
    ],
    "forms": [
@@ -4090,6 +4522,86 @@
      "url": "https://alliant.com/media/3anac2cr/corvus-ransomware-supplemental-application_-073122.pdf",
      "source_id": "form-corvus_rsa_0722",
      "apply_href": "apply.html#corvus_rsa_0722"
+    },
+    {
+     "form_id": "travelers_14202",
+     "title": "CyberRisk Renewal Application",
+     "form_number": "CYB-14202",
+     "edition": "Ed. 01-19",
+     "kind": "renewal",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14202.pdf/ae2148d463c911ee959276f195a9a139",
+     "source_id": "form-travelers_14202",
+     "apply_href": "apply.html#travelers_14202"
+    },
+    {
+     "form_id": "travelers_14104",
+     "title": "CyberRisk Community Association Coverage Application",
+     "form_number": "CYB-14104",
+     "edition": "Ed. 01-19",
+     "kind": "new_business",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14104.pdf/bfa68ff663c911eeb7b206b700163137",
+     "source_id": "form-travelers_14104",
+     "apply_href": "apply.html#travelers_14104"
+    },
+    {
+     "form_id": "travelers_14204",
+     "title": "CyberRisk Community Association Coverage Renewal Application",
+     "form_number": "CYB-14204",
+     "edition": "Ed. 01-19",
+     "kind": "renewal",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14204.pdf/afc8bfd263c911ee99b9b26fa5d7ee20",
+     "source_id": "form-travelers_14204",
+     "apply_href": "apply.html#travelers_14204"
+    },
+    {
+     "form_id": "travelers_14301",
+     "title": "CyberRisk Social Engineering Fraud Short Form Supplement",
+     "form_number": "CYB-14301",
+     "edition": "Ed. 01-19",
+     "kind": "supplemental_other",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14301.pdf/afb901c863c911eeb9029e98f6b6ed6a",
+     "source_id": "form-travelers_14301",
+     "apply_href": "apply.html#travelers_14301"
+    },
+    {
+     "form_id": "travelers_14302",
+     "title": "CyberRisk Social Engineering Fraud Supplement",
+     "form_number": "CYB-14302",
+     "edition": "Ed. 01-19",
+     "kind": "supplemental_other",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14302.pdf/b3e018fe63c911eebbb306e978c86228",
+     "source_id": "form-travelers_14302",
+     "apply_href": "apply.html#travelers_14302"
+    },
+    {
+     "form_id": "travelers_14303",
+     "title": "CyberRisk Healthcare & Managed Care Supplement",
+     "form_number": "CYB-14303",
+     "edition": "Ed. 01-19",
+     "kind": "supplemental_other",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14303.pdf/b19ef48463c911eebd670eda10c0a4d0",
+     "source_id": "form-travelers_14303",
+     "apply_href": "apply.html#travelers_14303"
+    },
+    {
+     "form_id": "travelers_14304",
+     "title": "CyberRisk Payment Card Supplement",
+     "form_number": "CYB-14304",
+     "edition": "Ed. 01-19",
+     "kind": "supplemental_other",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14304.pdf/b3ee449263c911eeb61bc28f151b2ac2",
+     "source_id": "form-travelers_14304",
+     "apply_href": "apply.html#travelers_14304"
+    },
+    {
+     "form_id": "travelers_14305",
+     "title": "CyberRisk Employed Lawyers Supplement",
+     "form_number": "CYB-14305",
+     "edition": "Ed. 01-19",
+     "kind": "supplemental_other",
+     "url": "https://asset.trvstatic.com/download/assets/cyb-14305.pdf/b6228ec663c911ee8c434641efede6a9",
+     "source_id": "form-travelers_14305",
+     "apply_href": "apply.html#travelers_14305"
     }
    ],
    "facts": {
@@ -4306,7 +4818,15 @@
       "form-travelers_14203",
       "form-travelers_14306",
       "form-corvus_smart_v32",
-      "form-corvus_rsa_0722"
+      "form-corvus_rsa_0722",
+      "form-travelers_14202",
+      "form-travelers_14104",
+      "form-travelers_14204",
+      "form-travelers_14301",
+      "form-travelers_14302",
+      "form-travelers_14303",
+      "form-travelers_14304",
+      "form-travelers_14305"
      ],
      "as_of": "2026-12-16",
      "confidence": "medium"

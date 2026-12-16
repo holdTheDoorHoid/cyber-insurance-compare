@@ -1,16 +1,22 @@
 {
  "schema_version": 1,
  "as_of": "2026-12-16",
- "sources_reviewed": 11,
- "forms_reviewed": 18,
+ "sources_reviewed": 17,
+ "forms_reviewed": 51,
  "sources": [
+  "AIG",
+  "AXIS",
   "Arch",
   "At-Bay",
   "Beazley",
+  "CFC",
   "CNA",
+  "Calsurance (program agency form)",
   "Chubb",
   "Coalition",
   "Corvus (Travelers)",
+  "Markel",
+  "Philadelphia Insurance (PHLY)",
   "RT Specialty (wholesale broker, multi-insurer form)",
   "The Hartford",
   "Tokio Marine HCC",
@@ -22,10 +28,11 @@
    "key": "mfa_email",
    "label": "Multi-factor authentication (MFA) for email",
    "description": "A second login step, such as an app prompt or code, for email accounts.",
-   "count": 7,
+   "count": 8,
    "asked_by": [
     "At-Bay",
     "Beazley",
+    "CFC",
     "Coalition",
     "Corvus (Travelers)",
     "RT Specialty (wholesale broker, multi-insurer form)",
@@ -41,12 +48,17 @@
    "key": "mfa_remote",
    "label": "MFA for remote access",
    "description": "MFA on VPN, remote desktop and other ways into your network from outside.",
-   "count": 7,
+   "count": 12,
    "asked_by": [
+    "AIG",
+    "AXIS",
     "At-Bay",
     "Beazley",
+    "CFC",
+    "Calsurance (program agency form)",
     "Coalition",
     "Corvus (Travelers)",
+    "Markel",
     "RT Specialty (wholesale broker, multi-insurer form)",
     "Tokio Marine HCC",
     "Travelers"
@@ -60,11 +72,16 @@
    "key": "mfa_admin",
    "label": "MFA for administrator accounts",
    "description": "MFA on accounts that can change systems, servers, backups or network gear.",
-   "count": 4,
+   "count": 9,
    "asked_by": [
+    "AXIS",
+    "Beazley",
+    "CFC",
     "Coalition",
     "Corvus (Travelers)",
+    "Markel",
     "RT Specialty (wholesale broker, multi-insurer form)",
+    "Tokio Marine HCC",
     "Travelers"
    ],
    "fields": [
@@ -79,11 +96,14 @@
    "key": "edr",
    "label": "Endpoint detection and response (EDR)",
    "description": "Security software on computers and servers that detects and stops attacks, and which product you use.",
-   "count": 5,
+   "count": 8,
    "asked_by": [
+    "AXIS",
     "At-Bay",
     "Beazley",
+    "CFC",
     "Corvus (Travelers)",
+    "Markel",
     "The Hartford",
     "Tokio Marine HCC"
    ],
@@ -97,12 +117,18 @@
    "key": "backups",
    "label": "Backups",
    "description": "Whether you back up data, how often, and whether you have tested restoring.",
-   "count": 7,
+   "count": 13,
    "asked_by": [
+    "AIG",
+    "AXIS",
+    "Arch",
     "At-Bay",
     "Beazley",
+    "CFC",
     "Chubb",
     "Corvus (Travelers)",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "The Hartford",
     "Tokio Marine HCC",
     "Travelers"
@@ -128,10 +154,14 @@
    "key": "backups_offline",
    "label": "Offline, immutable or separated backups",
    "description": "Backup copies that ransomware cannot reach or change: offline, immutable or on a separate network.",
-   "count": 5,
+   "count": 9,
    "asked_by": [
+    "AXIS",
     "At-Bay",
+    "Beazley",
+    "CFC",
     "Coalition",
+    "Markel",
     "RT Specialty (wholesale broker, multi-insurer form)",
     "The Hartford",
     "Tokio Marine HCC"
@@ -147,12 +177,21 @@
    "key": "patching",
    "label": "Patching and out-of-date software",
    "description": "How quickly you install security updates, and whether you still run unsupported software.",
-   "count": 5,
+   "count": 14,
    "asked_by": [
+    "AIG",
+    "AXIS",
+    "Arch",
     "At-Bay",
     "Beazley",
+    "CFC",
+    "CNA",
+    "Calsurance (program agency form)",
     "Chubb",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "The Hartford",
+    "Tokio Marine HCC",
     "Travelers"
    ],
    "fields": [
@@ -167,11 +206,14 @@
    "key": "email_filtering",
    "label": "Email filtering and email security",
    "description": "Filtering of malicious email and attachments, and email authentication settings.",
-   "count": 6,
+   "count": 9,
    "asked_by": [
+    "AIG",
+    "AXIS",
     "At-Bay",
     "Beazley",
     "Corvus (Travelers)",
+    "Markel",
     "RT Specialty (wholesale broker, multi-insurer form)",
     "The Hartford",
     "Tokio Marine HCC"
@@ -191,11 +233,17 @@
    "key": "training",
    "label": "Security awareness training",
    "description": "Training staff to spot phishing and fraud, and how often.",
-   "count": 6,
+   "count": 12,
    "asked_by": [
+    "AXIS",
     "At-Bay",
     "Beazley",
+    "CFC",
+    "CNA",
+    "Calsurance (program agency form)",
     "Corvus (Travelers)",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "The Hartford",
     "Tokio Marine HCC",
     "Travelers"
@@ -210,11 +258,17 @@
    "key": "ir_plan",
    "label": "Incident response plan",
    "description": "A written plan for what to do during a cyber incident, or a business continuity / disaster recovery plan.",
-   "count": 4,
+   "count": 10,
    "asked_by": [
+    "AXIS",
+    "Arch",
     "Beazley",
+    "CFC",
+    "Calsurance (program agency form)",
     "Chubb",
     "Corvus (Travelers)",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "Travelers"
    ],
    "fields": [
@@ -227,15 +281,19 @@
    "key": "payments",
    "label": "Payment and wire-transfer checks",
    "description": "Verifying requests to send money or change bank details by a second channel, such as a phone call.",
-   "count": 7,
+   "count": 11,
    "asked_by": [
+    "AXIS",
     "At-Bay",
     "Beazley",
+    "Calsurance (program agency form)",
     "Chubb",
     "Coalition",
     "Corvus (Travelers)",
+    "Markel",
     "RT Specialty (wholesale broker, multi-insurer form)",
-    "Tokio Marine HCC"
+    "Tokio Marine HCC",
+    "Travelers"
    ],
    "fields": [
     "fundstransfer_oob_verify",
@@ -248,13 +306,19 @@
    "key": "records",
    "label": "How many personal records you hold",
    "description": "Roughly how many records of personal information (customers, employees, patients) you store, and what kinds.",
-   "count": 9,
+   "count": 15,
    "asked_by": [
+    "AXIS",
     "Arch",
     "At-Bay",
+    "Beazley",
+    "CFC",
+    "Calsurance (program agency form)",
     "Chubb",
     "Coalition",
     "Corvus (Travelers)",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "RT Specialty (wholesale broker, multi-insurer form)",
     "The Hartford",
     "Tokio Marine HCC",
@@ -269,16 +333,23 @@
    "key": "incidents",
    "label": "Past incidents and claims",
    "description": "Cyber incidents, claims or known problems in the past few years.",
-   "count": 9,
+   "count": 16,
    "asked_by": [
+    "AXIS",
+    "Arch",
     "At-Bay",
     "Beazley",
+    "CFC",
     "CNA",
+    "Calsurance (program agency form)",
     "Chubb",
     "Coalition",
     "Corvus (Travelers)",
+    "Markel",
+    "Philadelphia Insurance (PHLY)",
     "RT Specialty (wholesale broker, multi-insurer form)",
     "The Hartford",
+    "Tokio Marine HCC",
     "Travelers"
    ],
    "fields": [
@@ -435,6 +506,270 @@
    "form_number": "(not shown)",
    "edition": "unknown (legacy)",
    "url": "https://www.cna.com/web/wcm/connect/46a07069-7aee-4721-a8bf-ebf3759e89ac/SmallBizAppDataBreach_CNA.pdf?fid"
+  },
+  {
+   "id": "travelers_14202",
+   "source": "Travelers",
+   "title": "CyberRisk Renewal Application",
+   "form_number": "CYB-14202",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14202.pdf/ae2148d463c911ee959276f195a9a139"
+  },
+  {
+   "id": "travelers_14104",
+   "source": "Travelers",
+   "title": "CyberRisk Community Association Coverage Application",
+   "form_number": "CYB-14104",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14104.pdf/bfa68ff663c911eeb7b206b700163137"
+  },
+  {
+   "id": "travelers_14204",
+   "source": "Travelers",
+   "title": "CyberRisk Community Association Coverage Renewal Application",
+   "form_number": "CYB-14204",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14204.pdf/afc8bfd263c911ee99b9b26fa5d7ee20"
+  },
+  {
+   "id": "travelers_14301",
+   "source": "Travelers",
+   "title": "CyberRisk Social Engineering Fraud Short Form Supplement",
+   "form_number": "CYB-14301",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14301.pdf/afb901c863c911eeb9029e98f6b6ed6a"
+  },
+  {
+   "id": "travelers_14302",
+   "source": "Travelers",
+   "title": "CyberRisk Social Engineering Fraud Supplement",
+   "form_number": "CYB-14302",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14302.pdf/b3e018fe63c911eebbb306e978c86228"
+  },
+  {
+   "id": "travelers_14303",
+   "source": "Travelers",
+   "title": "CyberRisk Healthcare & Managed Care Supplement",
+   "form_number": "CYB-14303",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14303.pdf/b19ef48463c911eebd670eda10c0a4d0"
+  },
+  {
+   "id": "travelers_14304",
+   "source": "Travelers",
+   "title": "CyberRisk Payment Card Supplement",
+   "form_number": "CYB-14304",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14304.pdf/b3ee449263c911eeb61bc28f151b2ac2"
+  },
+  {
+   "id": "travelers_14305",
+   "source": "Travelers",
+   "title": "CyberRisk Employed Lawyers Supplement",
+   "form_number": "CYB-14305",
+   "edition": "Ed. 01-19",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14305.pdf/b6228ec663c911ee8c434641efede6a9"
+  },
+  {
+   "id": "beazley_renewal_f00472",
+   "source": "Beazley",
+   "title": "Breach Response Renewal Application",
+   "form_number": "F00472",
+   "edition": "12/2014 ed.",
+   "url": "https://www.beazley.com/globalassets/product-documents/application/beazley-bbr-renewal-application-form.pdf"
+  },
+  {
+   "id": "beazley_above250m",
+   "source": "Beazley",
+   "title": "Cyber Insurance Application $250M+ (applicants with revenues greater than $250M)",
+   "form_number": "F00657 (printed in footer; likely carried over from the BBR form number)",
+   "edition": "042023 ed.",
+   "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_above_250m.pdf"
+  },
+  {
+   "id": "beazley_bbr_full_f00657",
+   "source": "Beazley",
+   "title": "Beazley Breach Response Application (full, 2022 fillable copy)",
+   "form_number": "F00657",
+   "edition": "112017 ed. (Alliant copy dated 01/10/22 in filename)",
+   "url": "https://alliant.com/media/bxdnaf4t/beazley-new-business-bbr-cyber-app_fillable_-011022.pdf"
+  },
+  {
+   "id": "beazley_bbr_below35m",
+   "source": "Beazley",
+   "title": "Beazley Breach Response Insurance Application (BBR), new business, revenues below $35M",
+   "form_number": "(not shown; footer 'CAN_DMS: 134141399')",
+   "edition": "unknown",
+   "url": "https://www.beazley.com/globalassets/product-documents/application/beazley_breach_response_new_business_application_revenues_below_35ml_0.pdf"
+  },
+  {
+   "id": "beazley_long_sub20m",
+   "source": "Beazley",
+   "title": "Cyber Insurance Questionnaire for Applicants with revenues lower than GBP 20M",
+   "form_number": "(not shown)",
+   "edition": "unknown",
+   "url": "https://beazley.com/globalassets/product-documents/app-form/beazley-cyber-insurance-application-long-sub-20m.pdf"
+  },
+  {
+   "id": "beazley_f00765_ransomware",
+   "source": "Beazley",
+   "title": "Ransomware Supplemental Application",
+   "form_number": "F00765",
+   "edition": "082020 ed.",
+   "url": "https://procurement.sc.gov/files/attach/Ransomware%20Application%20-%20F00765%20082020ed%20-%20v6%20%28encrypted%29.pdf"
+  },
+  {
+   "id": "tmhcc_ngp_snba_2021",
+   "source": "Tokio Marine HCC",
+   "title": "NetGuard Plus Cyber Liability Insurance Short Form Application",
+   "form_number": "NGP-SNBA",
+   "edition": "1.2021",
+   "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_0-10M_March-2021_NGPSNBA-12021.pdf"
+  },
+  {
+   "id": "tmhcc_cbonba_2026",
+   "source": "Tokio Marine HCC",
+   "title": "NetGuard Plus & MEDEFENSE Plus Insurance Application",
+   "form_number": "CBO-NBA",
+   "edition": "4.2026",
+   "url": "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cbonba-42026.pdf"
+  },
+  {
+   "id": "tmhcc_ngp_rna_2021",
+   "source": "Tokio Marine HCC",
+   "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+   "form_number": "NGP-RNA",
+   "edition": "1.2021",
+   "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_10M-Renewal_March-2021_NGPRNA-12021.pdf"
+  },
+  {
+   "id": "tmhcc_ngp_rna_2020",
+   "source": "Tokio Marine HCC",
+   "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+   "form_number": "NGP-RNA",
+   "edition": "10.2020",
+   "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Renewal-Application_NGPRNA-102020.pdf"
+  },
+  {
+   "id": "axis_sb_1012985",
+   "source": "AXIS",
+   "title": "AXIS Cyber Technology & MPL Application for Small Business",
+   "form_number": "AXIS 1012985",
+   "edition": "0623 (printed 06/23)",
+   "url": "https://www.axiscapital.com/docs/default-source/resources/axis-1012985-0623-axis-cyber-technology-mpl-application-for-small-business-7-20-23102cf8d16c28485aab411be518212fa0.pdf"
+  },
+  {
+   "id": "axis_rsw_1012729",
+   "source": "AXIS",
+   "title": "AXIS Cyber Ransomware Supplemental Application",
+   "form_number": "AXIS 1012729",
+   "edition": "0122 (printed 01/22)",
+   "url": "https://www.axiscapital.com/docs/default-source/default-document-library/axis-1012729-0122.pdf"
+  },
+  {
+   "id": "cfc_large_v21",
+   "source": "CFC",
+   "title": "Cyber Large Corporate (US) Insurance Application Form",
+   "form_number": "(not shown)",
+   "edition": "v21; (c) 1999-2019",
+   "url": "https://www.cfc.com/media/4570/cyber-large-application-us-v21.pdf"
+  },
+  {
+   "id": "cfc_one_page_v10",
+   "source": "CFC",
+   "title": "Cyber Private Enterprise (US) Insurance Application Form (one page)",
+   "form_number": "(not shown)",
+   "edition": "v10; (c) 1999-2024",
+   "url": "https://webcdn.cfc.com/media/r5zfzedf/cyber-one-page-application-us-v10.pdf"
+  },
+  {
+   "id": "cfc_combined_usa",
+   "source": "CFC",
+   "title": "Cyber Private Enterprise (US) Insurance Application Form, with Supplementary Application",
+   "form_number": "(not shown)",
+   "edition": "(c) 1999-2018",
+   "url": "https://www.cfc.com/media/1568/cyber-combined-application-usa.pdf"
+  },
+  {
+   "id": "phly_nb_countrywide",
+   "source": "Philadelphia Insurance (PHLY)",
+   "title": "Cyber Security Liability Application",
+   "form_number": "PI-CYB-014 (05/17)",
+   "edition": "04/2023 (footer date; form edition 05/17)",
+   "url": "https://www.phly.com/cms/assets/4K4QLyNuu9PpZUEduPKjHn/Application_-_Cyber_Security_Liability_-_Countrywide.pdf"
+  },
+  {
+   "id": "phly_nb_mt",
+   "source": "Philadelphia Insurance (PHLY)",
+   "title": "Cyber Security Liability Application - Montana",
+   "form_number": "PI-CYB-014 MT (08/23)",
+   "edition": "12/2023 (footer date; form edition 08/23)",
+   "url": "https://www.phly.com/cms/assets/57BMktxov80wu1g3jOvPkr/New_Business_-_Cyber_-_MT.pdf"
+  },
+  {
+   "id": "phly_nb_fl",
+   "source": "Philadelphia Insurance (PHLY)",
+   "title": "Cyber Security Liability Application - Florida",
+   "form_number": "PI-CYB-014 FL (05/17)",
+   "edition": "04/2023 (footer date; form edition 05/17)",
+   "url": "https://www.phly.com/cms/assets/4MQQ1iu4U2F5rUHcRTxBkX/Application_-_Cyber_Security_Liability_-_FL.pdf"
+  },
+  {
+   "id": "phly_ren_countrywide",
+   "source": "Philadelphia Insurance (PHLY)",
+   "title": "Cyber Security Liability Renewal Application",
+   "form_number": "PI-CYB-021 05/17",
+   "edition": "04/2023 (footer date; form edition 05/17)",
+   "url": "https://www.phly.com/cms/assets/5tR9am7ELghvHSuO0KX8go/Renewal_-_Cyber_-_Countrywide.pdf"
+  },
+  {
+   "id": "phly_ren_ny",
+   "source": "Philadelphia Insurance (PHLY)",
+   "title": "Cyber Security Liability Renewal Application - New York",
+   "form_number": "PI-CYB-021 NY 05/17",
+   "edition": "04/2023 (footer date; form edition 05/17)",
+   "url": "https://www.phly.com/cms/assets/6KXd6jAzxZclplECpig8RD/Renewal_-_Cyber_-_NY.pdf"
+  },
+  {
+   "id": "markel_cyber360",
+   "source": "Markel",
+   "title": "Markel Cyber 360 Insurance Application",
+   "form_number": "MACY 5001 03 20",
+   "edition": "03/20 (footer \"MACY 5001 03 20\"); copy on a third-party broker site, publication date not shown",
+   "url": "https://medjames.com/assets/insurance-application/cyber-protection-package-general-and-professional-liability"
+  },
+  {
+   "id": "markel_cyber360_supp",
+   "source": "Markel",
+   "title": "Markel Cyber 360 Insurance Supplemental Application",
+   "form_number": "MAFA 0009 05 22",
+   "edition": "05/22",
+   "url": "https://content.markel.com/api/public/content/cyber-360-supplemental"
+  },
+  {
+   "id": "calsurance_cyber_nb",
+   "source": "Calsurance (program agency form)",
+   "title": "Cyber Insurance Application - New Business Application",
+   "form_number": "XXX A00XXS CW (XX/XX) (placeholder footer)",
+   "edition": "unknown (footer is an unfilled template code; PDF metadata dated Feb 2019)",
+   "url": "https://www.calsurance.com/api/ManagedFile/1851/file/CyberApplication.pdf"
+  },
+  {
+   "id": "aig_cyberedge_ransomware",
+   "source": "AIG",
+   "title": "Supplemental Questionnaire | CyberEdge Ransomware (Proposal Form)",
+   "form_number": "(not shown)",
+   "edition": "March 2021 (footer)",
+   "url": "https://cdn-res.keymedia.com/insurr/ProgramForm/34082.pdf"
+  },
+  {
+   "id": "chubb_digitech_pf48204",
+   "source": "Chubb",
+   "title": "Chubb Digitech Enterprise Risk Management Policy - Technology E&O, Cyber and Privacy Insurance Short Form Application",
+   "form_number": "PF-48204",
+   "edition": "10/16 (PDF modified Jun 2021)",
+   "url": "https://www.chubb.com/us/asset/smallbusiness/digitech-erm--new-business-application-small-business-pf-48204.pdf"
   }
  ]
 }
