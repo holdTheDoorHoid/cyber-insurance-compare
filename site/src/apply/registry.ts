@@ -17,9 +17,23 @@ import { rt_connector_v112 } from './forms/rt_connector_v112'
 import { hartford_cc_premier_ll } from './forms/hartford_cc_premier_ll'
 import { hartford_cc_ransomware } from './forms/hartford_cc_ransomware'
 import { tmhcc_teorna_2020 } from './forms/tmhcc_teorna_2020'
+import { tmhcc_ngp_snba_2021 } from './forms/tmhcc_ngp_snba_2021'
+import { tmhcc_ngp_rna_2021 } from './forms/tmhcc_ngp_rna_2021'
+import { tmhcc_ngp_rna_2020 } from './forms/tmhcc_ngp_rna_2020'
+import { tmhcc_cbonba_2026 } from './forms/tmhcc_cbonba_2026'
+import { beazley_renewal_f00472 } from './forms/beazley_renewal_f00472'
+import { axis_sb_1012985 } from './forms/axis_sb_1012985'
 import { arch_netsafe2_2016 } from './forms/arch_netsafe2_2016'
 import { chubb_pf48163 } from './forms/chubb_pf48163'
 import { cna_databreach_smallbiz } from './forms/cna_databreach_smallbiz'
+import { travelers_14202 } from './forms/travelers_14202'
+import { travelers_14301 } from './forms/travelers_14301'
+import { travelers_14302 } from './forms/travelers_14302'
+import { travelers_14303 } from './forms/travelers_14303'
+import { travelers_14304 } from './forms/travelers_14304'
+import { travelers_14104 } from './forms/travelers_14104'
+import { travelers_14204 } from './forms/travelers_14204'
+import { travelers_14305 } from './forms/travelers_14305'
 
 /** In the order the page lists them. */
 export const FORMS: FormMap[] = [
@@ -27,6 +41,10 @@ export const FORMS: FormMap[] = [
   corvus_smart_v32, corvus_rsa_0722, rt_connector_v112, hartford_cc_premier_ll, hartford_cc_ransomware,
   travelers_14102, travelers_14203, beazley_f00659, tmhcc_teorna_2020, arch_netsafe2_2016, chubb_pf48163,
   cna_databreach_smallbiz,
+  tmhcc_ngp_snba_2021, tmhcc_ngp_rna_2021, tmhcc_ngp_rna_2020, tmhcc_cbonba_2026, beazley_renewal_f00472,
+  axis_sb_1012985,
+  travelers_14202, travelers_14301, travelers_14302, travelers_14303, travelers_14304, travelers_14104, travelers_14204,
+  travelers_14305,
 ]
 
 export const formById = (id: string): FormMap | undefined => FORMS.find(f => f.id === id)
