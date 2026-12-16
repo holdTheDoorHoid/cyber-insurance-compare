@@ -1,35 +1,27 @@
 // Travelers - CyberRisk Short Form Renewal Application
 // Form CYB-14203, edition Rev. 03-19. Field listing: research/pdf-fields/travelers-CYB-14203-short-form-renewal.json
 //
-// STUB: mapping not written yet. Research transcription (forms.json, our abbreviated wording):
-//      hdr  applicant_name                     text           Name
-//      hdr  applicant_address                  text           Address
-//      hdr  website_domains                    text           Website
-//      hdr  expiring_policy_number             text           Expiring policy number
-//      hdr  year_established                   number         Year established
-//      hdr  naics                              text           NAICS
-//      hdr  total_assets                       currency       Total assets
-//      hdr  revenue_last_fy                    currency       Annual revenue
-//      hdr  entity_type                        multi_choice   Entity type
-//        1  coverage_limits_requested          yes_no         Desired changes to expiring limits/retentions
-//        2  known_circumstances                yes_no         (Increased limits only) aware of circumstances that could give rise to claim
-//       3a  firewall                           yes_no         Firewall
-//       3b  antivirus                          yes_no         AV
-//       3c  patch_process                      yes_no         Patch process
-//       3d  backups_exist                      yes_no         Backup/recovery
-//       3e  incident_response_plan             yes_no         IR plan
-//       3f  bcp_drp_plan                       yes_no         DR/BC plan
-//       3g  media_content_controls             yes_no         Media content controls
-//       3h  vendor_security_requirements       yes_no         Vendor security requirements
-//       3i  mfa_email_and_sensitive_remote     yes_no_na      MFA remote email/sensitive systems
-//        4  pci_compliant                      yes_no_na      PCI-DSS compliant
-//        5  hipaa_compliant                    yes_no_na      HIPAA compliant
-//       6a  encryption_at_rest                 yes_no_na      Encrypt at rest
-//       6b  encryption_in_transit              yes_no_na      Encrypt in transit
-//       6c  encryption_mobile                  yes_no_na      Encrypt mobile
-//       6d  encryption_employee_devices        yes_no_na      Encrypt employee devices
-//       6e  encryption_third_party             yes_no_na      Encrypt at third party
-import type { FormMap } from '../types'
+// Fills 42 of 48 fields. Left blank on purpose: the electronic-signature checkbox, the authorized
+// representative's signature and date, and the three producer (agent) signature/licence/date fields.
+//
+// Each question is one checkbox field whose widgets carry the on-states "Yes", "No" (and "N/A"
+// where printed), so yes/no questions use `yn` / `ynna`, as on CYB-14103.
+//
+// Mapping notes:
+// - Q1 (any change wanted to the expiring limits or retentions) is an extra question. The requested
+//   aggregate limit and retention are only written when the answer is yes, because the form asks
+//   for them only in that case.
+// - Q2 asks about known circumstances "solely with respect to increased limits". The underlying
+//   question is the same as known_circumstances, so it is mapped as is.
+// - Q3i, Q4, Q5 and Q6 are worded as on CYB-14103 and use the same master questions.
+import type { FormMap, Question } from '../types'
+import { check, s, select, text, yn, ynna } from './helpers'
+
+const extras: Question[] = [
+  { id: 'trv_renewal_change_terms', section: 'coverage', type: 'yesno',
+    label: 'At renewal, do you want to change the limit or retention on your current policy?',
+    help: 'The limit is the most the policy pays; the retention is what the business pays itself first. If yes, the limit and retention you entered under "Coverage wanted" are written as the requested new terms.' },
+]
 
 export const travelers_14203: FormMap = {
   id: 'travelers_14203',
@@ -45,6 +37,66 @@ export const travelers_14203: FormMap = {
   },
   fillable: true,
   totalFields: 48,
-  fills: [],
-  sheet: [],
+  coverageNote: 'Signature, signature date and the agent’s section are left blank for you and your agent.',
+  fills: [
+    text('InsuredName', 'applicant_name'),
+    text('InsuredAddress', 'address_street'),
+    text('InsuredCity', 'address_city'),
+    select('InsuredState', 'address_state'),
+    text('InsuredZipCode', 'address_zip'),
+    text('ApplicantWebsite', 'website_domains'),
+    text('ExpiringPolicyNumber', 'expiring_policy_number'),
+    text('YearEstablished', 'year_established', 'year'),
+    text('NAICSCd', 'naics'),
+    text('TotalAssets', 'total_assets', 'currency'),
+    text('AnnualRevenue', 'revenue_last_fy', 'currency'),
+    check('EntityTypePrivate', 'entity_type', 'private'),
+    check('EntityTypeNonProfit', 'entity_type', 'nonprofit'),
+    check('EntityTypeFI', 'entity_type', 'financial_institution'),
+    check('EntityTypePubliclyTraded', 'entity_type', 'public'),
+    check('EntityTypeFranchisor', 'entity_type', 'franchisor'),
+    check('EntityTypeHomeowner', 'entity_type', 'hoa'),
+    yn('CBExpiringLimitsRetentions', 'trv_renewal_change_terms'),
+    { kind: 'text', f: 'LimitRequested', q: 'limit_requested', fmt: 'currency', when: { q: 'trv_renewal_change_terms', eq: 'yes' } },
+    { kind: 'text', f: 'RetentionRequested', q: 'retention_requested', fmt: 'currency', when: { q: 'trv_renewal_change_terms', eq: 'yes' } },
+    yn('2CB-IncreasedLimits', 'known_circumstances'),
+    yn('3aCB-ActiveFirewall', 'firewall'),
+    yn('3bCB-ActiveFirewall', 'antivirus'), // field name is a typo on the PDF; it is the anti-virus line (3b)
+    yn('3cCB-InstallPatches', 'patch_process'),
+    yn('3dCB-Backup', 'backups_exist'),
+    yn('3eCB-NetworkIntrusion', 'incident_response_plan'),
+    yn('3fCB-RecoveryPlan', 'bcp_drp_plan'),
+    yn('3gCB-Lawful', 'media_content_controls'),
+    yn('3hCB-Procedures', 'vendor_security_requirements'),
+    ynna('3iCB-Multi-factor', 'mfa_email_and_sensitive_remote'),
+    ynna('4CBCompliant', 'pci_compliant'),
+    ynna('5CB-HIPAA', 'hipaa_compliant'),
+    ynna('6aCBRest', 'encryption_at_rest'),
+    ynna('6bCBTransit', 'encryption_in_transit'),
+    ynna('6cCB-Mobile', 'encryption_mobile'),
+    ynna('6dCB-EmployeeOwned', 'encryption_employee_devices'),
+    ynna('6eCB-ThirdParty', 'encryption_third_party'),
+    { kind: 'join', f: 'AuthorizedRep-NameTitle', parts: ['signer_name', 'signer_title'], sep: ', ' },
+    text('AgencyName', 'broker_agency'),
+    { kind: 'join', f: 'AgencyContact', parts: ['broker_contact', 'broker_email'], sep: ', ' },
+    text('AgencyPhoneNum', 'broker_phone'),
+    text('AdditionalInfo', 'coverage_notes'),
+  ],
+  sheet: [
+    s('General information', 'applicant_name'), s('General information', 'address_street'), s('General information', 'address_city'),
+    s('General information', 'address_state'), s('General information', 'address_zip'), s('General information', 'website_domains'),
+    s('General information', 'expiring_policy_number'), s('General information', 'year_established'), s('General information', 'naics'),
+    s('General information', 'total_assets'), s('General information', 'revenue_last_fy'), s('General information', 'entity_type'),
+    s('1', 'trv_renewal_change_terms'), s('1', 'limit_requested', 'only if changing'), s('1', 'retention_requested', 'only if changing'),
+    s('2', 'known_circumstances', 'asked when increasing limits'),
+    s('3a', 'firewall'), s('3b', 'antivirus'), s('3c', 'patch_process'), s('3d', 'backups_exist'), s('3e', 'incident_response_plan'),
+    s('3f', 'bcp_drp_plan'), s('3g', 'media_content_controls'), s('3h', 'vendor_security_requirements'), s('3i', 'mfa_email_and_sensitive_remote'),
+    s('4', 'pci_compliant'), s('5', 'hipaa_compliant'),
+    s('6a', 'encryption_at_rest'), s('6b', 'encryption_in_transit'), s('6c', 'encryption_mobile'), s('6d', 'encryption_employee_devices'),
+    s('6e', 'encryption_third_party'),
+    s('Signature', 'signer_name'), s('Signature', 'signer_title'),
+    s('Agency', 'broker_agency'), s('Agency', 'broker_contact'), s('Agency', 'broker_email'), s('Agency', 'broker_phone'),
+    s('Additional information', 'coverage_notes'),
+  ],
+  extraQuestions: extras,
 }
