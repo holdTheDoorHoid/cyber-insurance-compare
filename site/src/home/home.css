@@ -1,0 +1,24 @@
+.hero { padding: 1rem 0 .5rem; }
+.entry { margin-top: 1.5rem; }
+.entry-card { display: flex; flex-direction: column; gap: .4rem; color: var(--text); text-decoration: none; transition: border-color .15s; }
+.entry-card:hover { border-color: var(--accent); }
+.entry-card .btn { align-self: flex-start; margin-top: .6rem; }
+.entry-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+.entry-title { font-size: 1.3rem; font-weight: 700; }
+.entry-text { color: var(--text-muted); }
+.is-isnt h3 { margin-top: 0; }
+.is-isnt ul, .cards .card p:last-child { margin-bottom: 0; }
+.cards .card h3 { margin-top: 0; }
+
+.checklist { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.check-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; }
+.check-head { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; }
+.check-label { font-weight: 650; }
+.check-count { white-space: nowrap; color: var(--text-muted); font-size: .92rem; }
+.check-count strong { color: var(--text); font-size: 1.05rem; }
+.check-bar { height: 6px; background: var(--surface-2); border-radius: 3px; margin: .45rem 0 .55rem; overflow: hidden; }
+.check-bar span { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.check-desc { color: var(--text-muted); font-size: .95rem; margin-bottom: .35rem; }
+.check-item summary { cursor: pointer; font-size: .9rem; color: var(--link); }
+.check-item details p { margin: .35rem 0 0; }

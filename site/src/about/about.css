@@ -1,0 +1,5 @@
+.toc { margin: 1.25rem 0 .5rem; padding: .8rem 1.1rem; }
+.toc ul { margin: 0; padding-left: 1.1rem; columns: 2 16rem; column-gap: 2rem; }
+.toc li { margin: .15rem 0; }
+main section { max-width: 48rem; }
+main section h2 { scroll-margin-top: 1rem; }
