@@ -1,0 +1,8373 @@
+{
+ "generated": "2026-12-16",
+ "note": "Carriers counted as distinct carrier strings (Corvus counted separately from Travelers). 'hdr'/'sig' question numbers are header/signature fields. Wording is abbreviated paraphrase of the form, not verbatim.",
+ "stats": {
+  "forms_transcribed": 18,
+  "carriers_with_forms": 11,
+  "fields_total": 225,
+  "fields_asked_by_2plus_carriers": 87,
+  "pct_overlap_2plus": 38.7,
+  "fields_asked_by_3plus_carriers": 47,
+  "pct_overlap_3plus": 20.9,
+  "single_carrier_fields": 138
+ },
+ "fields": [
+  {
+   "field": "applicant_name",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 11,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Named Insured",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Applicant name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "hdr",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "Full name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Full name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "01",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "1",
+      "wording": "Company name",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "1a",
+      "wording": "Company name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "1",
+      "wording": "Applicant company",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "1",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "1",
+      "wording": "Named insured / DBA",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Name",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Company, address, website, contact, agency",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "applicant_address",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 10,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Address/city/state/zip",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Street/city/state/zip",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "hdr",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "HQ address",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Mailing address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "2",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "1",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "1",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "1",
+      "wording": "Street, city, state, zip, phone",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Address",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "revenue_last_fy",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 10,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Global revenue prior fiscal year",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Annual revenues most recent FYE",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Annual revenue",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Annual revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "1",
+      "wording": "Total revenue most recent FY",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "rev",
+      "wording": "Revenue most recent 12 months / previous / next year; US and non-US",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Prior FY gross revenue",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "01",
+      "wording": "Prior FY revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "5a",
+      "wording": "Current gross annual revenue (previous 12 months)",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "3b",
+      "wording": "US and foreign revenues (last two FYs)",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "3",
+      "wording": "Total gross revenues current/last FY",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "6a",
+      "wording": "(>= $50M) Most recent FY revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "fin",
+      "wording": "Gross revenue past 12 months",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Annual gross revenue current/next year",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "website_domains",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 10,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Website and email domain(s)",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "hdr",
+      "wording": "Websites",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "Website URLs",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Websites",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Website/domains incl email domains",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "01",
+      "wording": "Websites/domains",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "3a",
+      "wording": "Primary website",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "1",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "1",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "1",
+      "wording": "Primary website, email domain, additional sites",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Website",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pii_record_count",
+   "answer_types": [
+    "choice",
+    "number"
+   ],
+   "carrier_count": 9,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "4b",
+      "wording": "Number of PII/PHI records",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Max unique persons/orgs whose Protected Information could be compromised",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "2",
+      "wording": "Approx unique individuals whose personal info is held",
+      "type": "choice",
+      "choices": [
+       "<100k",
+       "100-250k",
+       "250-500k",
+       "500k-1M",
+       "1-2.5M",
+       "2.5-5M",
+       ">5M"
+      ]
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "03",
+      "wording": "Number of individuals whose sensitive info is stored/processed",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "7",
+      "wording": "Estimated unique PII records incl third-party stored",
+      "type": "choice",
+      "choices": [
+       "0-250k",
+       "250k-500k",
+       "500k-1M",
+       "1-2.5M",
+       "2.5-5M",
+       "5-10M",
+       ">10M"
+      ]
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4e",
+      "wording": "People whose NPI is handled",
+      "type": "choice",
+      "choices": [
+       "<50k",
+       "51k-100k",
+       "100k-1M",
+       "1M-5M",
+       ">5M"
+      ]
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "4a",
+      "wording": "Holds private/sensitive info; paper and electronic record counts",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "2",
+      "wording": "Estimated unique PII/PHI/card records",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c1",
+      "wording": "Records processed per year / stored at once",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_incident_3y",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 8,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "1",
+      "wording": "Cyber incident, claim or loss in past 3 years (insured or not)?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "3",
+      "wording": "Any professional/E&O/tech/media/cyber incidents or claims in 3 years?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "5a",
+      "wording": "Disruption, breach or extortion in past 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "p4-5",
+      "wording": "Prior claims & circumstances (Beazley pages 4-5, wording not captured in full)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "30",
+      "wording": "Cyber event/loss/claim > $10,000 in last 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "22",
+      "wording": "Cyber/privacy incident or multimedia claim in 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4c",
+      "wording": "If not insured, facts/claims that would have been reportable",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "4",
+      "wording": "Cyber event/loss/claim in past 3 years (amount, details)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "employee_count",
+   "answer_types": [
+    "choice",
+    "number"
+   ],
+   "carrier_count": 8,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "No. of employees",
+      "type": "choice",
+      "choices": [
+       "1-25",
+       "26-50",
+       "51-250",
+       "251-1000",
+       "1000+"
+      ]
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Total employees",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "Employees",
+      "type": "number",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Employees",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Employees",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "1b",
+      "wording": "Employees",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "3c",
+      "wording": "Current employees",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "6b",
+      "wording": "(>= $50M) Employee count",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Employees",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "known_circumstances",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 8,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Travelers",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "2",
+      "wording": "Knowledge of any fact/circumstance that could give rise to a claim?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "3",
+      "wording": "Aware of circumstances that could give rise to a claim?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "6",
+      "wording": "Aware of circumstance that could give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "2",
+      "wording": "(Increased limits only) aware of circumstances that could give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "31",
+      "wording": "Aware of circumstances that could give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "23",
+      "wording": "Knowledge of breach/incident that may give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4a",
+      "wording": "Knowledge of any matter that may give rise to cyber claim",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4b",
+      "wording": "If currently insured, facts/claims that could have been reported",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "5",
+      "wording": "Aware of circumstances that could give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "5",
+      "wording": "Aware of prior incident/circumstance that could give rise to claim",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_email",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 7,
+   "carriers": [
+    "Coalition",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "6a",
+      "wording": "MFA enforced for email",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7j",
+      "wording": "MFA remote access to email",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "1",
+      "wording": "MFA for all employees accessing email via web/cloud",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "6",
+      "wording": "MFA for web-based email",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "19",
+      "wording": "MFA on all email access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "11c",
+      "wording": "MFA email (webmail, apps, non-corp devices)",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "2a",
+      "wording": "MFA for email all employees",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6b",
+      "wording": "2FA remote email",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "3",
+      "wording": "MFA email",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_remote_access",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 7,
+   "carriers": [
+    "Coalition",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "6b",
+      "wording": "MFA enforced for VPN",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "6c",
+      "wording": "MFA enforced for RDP/RDWeb/other remote access",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7i",
+      "wording": "MFA remote access to network/sensitive systems",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "2",
+      "wording": "MFA for all remote network access (employees, contractors, 3rd parties)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "5",
+      "wording": "MFA for remote access (cloud and on-prem, incl VPN)",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "20",
+      "wording": "MFA on all remote access incl VPN",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "11a",
+      "wording": "MFA all remote access",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "5b",
+      "wording": "MFA all remote access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6a",
+      "wording": "2FA remote access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "3",
+      "wording": "MFA remote access employees and third parties",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "industry",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 6,
+   "carriers": [
+    "Coalition",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Industry",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "01",
+      "wording": "Primary industry",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "4",
+      "wording": "Nature of business",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "1",
+      "wording": "Nature of business and SIC/NAICS",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "2",
+      "wording": "Industry",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Industry",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pci_compliant",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 6,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4d2",
+      "wording": "Self-attested PCI compliant in past 12 months?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1a-i",
+      "wording": "Currently PCI-DSS compliant?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "2",
+      "wording": "PCI-DSS compliant",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "4",
+      "wording": "PCI-DSS compliant",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "f",
+      "wording": "Compliant with applicable data security standards (PCI)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "08",
+      "wording": "Confirmed PCI-DSS compliance",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "21",
+      "wording": "PCI compliant (or outsourced processor)",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "10",
+      "wording": "Accepts cards: PCI compliant or outsourced",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_current_coverage",
+   "answer_types": [
+    "date",
+    "yes_no"
+   ],
+   "carrier_count": 5,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "8b",
+      "wording": "Currently buys cyber/privacy? retro date",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "8",
+      "wording": "Currently purchases CyberRisk? expiring carrier/limit/first purchased",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "2",
+      "wording": "Cyber currently purchased? date first purchased, limits, retention, carrier, premium",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "1",
+      "wording": "Existing coverage: carrier, dates, limit, premium",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Inception of first cyber policy; desired retro date",
+      "type": "date",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "restricted_industry_activities",
+   "answer_types": [
+    "multi_choice",
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 5,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Beazley",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Engaged in adult content?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Cryptocurrency or blockchain?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Gambling?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Payment processing?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "MSP/MSSP/remote network administration provider?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "2",
+      "wording": "Financial institution, crypto exchange, TPA, payment processor, data broker, social media, adult, gambling, or >50% tech revenue?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "4",
+      "wording": "Adult/gambling/cannabis; crypto/payment processing/debt collection; data hosting/MSP/aggregator; managed care",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Provides data processing/storage/hosting to third parties",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4d",
+      "wording": "Crypto offerings/mining/trading/exchange/storage",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "2",
+      "wording": "Adult, cannabis, crypto, debt collection, gambling, MSP, remote network admin, payment processing",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "antivirus",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4a",
+      "wording": "Third-party software protecting network (AV, encryption, firewalls)?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7c",
+      "wording": "Active AV on all computers/networks/mobile",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1b",
+      "wording": "Active AV",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3b",
+      "wording": "AV",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "9",
+      "wording": "All devices protected by AV/anti-malware/endpoint software",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "d",
+      "wording": "Commercial AV",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "5a",
+      "wording": "Anti-virus and firewall",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_frequency",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Beazley",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "10",
+      "wording": "Regularly back up critical data",
+      "type": "choice",
+      "choices": [
+       "no",
+       "at least monthly",
+       "weekly or daily"
+      ]
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "10",
+      "wording": "Frequency",
+      "type": "choice",
+      "choices": [
+       "continuous",
+       "daily",
+       "weekly",
+       "monthly"
+      ]
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3b",
+      "wording": "Backup frequency",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R4",
+      "wording": "Frequency of critical backups",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6e1",
+      "wording": "Frequency",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backups_exist",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Travelers",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7l",
+      "wording": "Backup and recovery for important data",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1d",
+      "wording": "Backup and recovery procedures",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3d",
+      "wording": "Backup/recovery",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "13",
+      "wording": "Procedures/tools to back up and restore",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "10",
+      "wording": "Backup solution",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6e",
+      "wording": "Backup solution for critical data",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "collects_card_data",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4d",
+      "wording": "Website/system/phone captures payment card info?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1a",
+      "wording": "Collects/processes credit/debit card data?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "f",
+      "wording": "Accepts credit cards",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c5",
+      "wording": "Accept/store/process cards next 12 months",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "edr_product",
+   "answer_types": [
+    "choice",
+    "multi_choice",
+    "text"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Beazley",
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "14",
+      "wording": "EPP / EDR / MDR solutions and vendors",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "26",
+      "wording": "EDR product (vendor list)",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "14",
+      "wording": "Endpoint security products (~20 vendors)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "13",
+      "wording": "NGAV / EDR / MDR / XDR + product",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "5c",
+      "wording": "Standard AV / NGAV / EDR products",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "12",
+      "wording": "EDR solution used (22 vendors / none)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "fundstransfer_oob_verify",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Corvus (Travelers)",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "7a",
+      "wording": "Secondary communication to validate funds transfer requests > $5,000",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "7b",
+      "wording": "Same for > $25,000",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "7b",
+      "wording": "Authenticates instructions by call-back/ID code?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "19",
+      "wording": "Verify funds-transfer/payment change requests via separate channel",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "7b",
+      "wording": "(>= $50M) Verify payment change requests via separate channel",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "hipaa_compliant",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "At-Bay",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4e1",
+      "wording": "Compliant with HIPAA/HITECH?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "4",
+      "wording": "If so, HIPAA compliant?",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "3",
+      "wording": "HIPAA compliant",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "5",
+      "wording": "HIPAA compliant",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "07",
+      "wording": "Confirmed HIPAA compliance",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c3a",
+      "wording": "HIPAA compliant",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_takedown_procedure",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Coalition",
+    "Travelers",
+    "Beazley",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "11",
+      "wording": "Procedures to remove infringing/privacy-violating content?",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "10b",
+      "wording": "Policy for editing/removing offensive/infringing content",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "19",
+      "wording": "Notice and take-down procedures",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "9c",
+      "wording": "Procedures to remove infringing content",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_privileged",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Coalition",
+    "Travelers",
+    "Corvus (Travelers)",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "6d",
+      "wording": "MFA on network/cloud admin or privileged accounts",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7h",
+      "wording": "MFA admin/privileged",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "11b",
+      "wording": "MFA privileged accounts",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "3",
+      "wording": "MFA internal privileged accounts",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mna_12m",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Beazley",
+    "The Hartford",
+    "Tokio Marine HCC",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "22",
+      "wording": "Merger/acquisition/consolidation in past 12 months",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "b",
+      "wording": "Merger/acquisition within 12 months or contemplated",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "3d",
+      "wording": "Merger/acquisition/asset sale past 24 months or next 12",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "2a",
+      "wording": "Name change or merger past 12 months",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "2c",
+      "wording": "Acquired subsidiaries in 12 months",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "fin",
+      "wording": "Merger/acquisition/change of control",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "patch_process",
+   "answer_types": [
+    "choice",
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Travelers",
+    "Beazley",
+    "At-Bay",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7d",
+      "wording": "Regular patch process",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1c",
+      "wording": "Regular patch process",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3c",
+      "wording": "Patch process",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "11",
+      "wording": "Critical patches on internet-facing systems (you or outsourced)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "06",
+      "wording": "Patch management: none / ad hoc / manual scheduled / automated",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "16",
+      "wording": "Patch management procedure",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_contact",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Coalition",
+    "Beazley",
+    "At-Bay",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "sig",
+      "wording": "Security contact email/phone; policyholder email",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "3",
+      "wording": "Cybersecurity point of contact name/title/email/phone",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Authorized officer; breach response contact",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "sig",
+      "wording": "Security contact(s) name/email/phone (required: 1)",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "sig",
+      "wording": "Security contact",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "sig",
+      "wording": "IT security contact name/email/phone",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "subsidiaries_list",
+   "answer_types": [
+    "text",
+    "yes_no"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Corvus (Travelers)",
+    "The Hartford",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Subsidiaries for which coverage desired",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "6",
+      "wording": "Subsidiaries to cover (+org chart)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "3a",
+      "wording": "Subsidiaries (name, nature, date, ownership %)",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Subsidiaries/affiliates",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "year_established",
+   "answer_types": [
+    "date",
+    "number"
+   ],
+   "carrier_count": 4,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Year established",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Year established",
+      "type": "number",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Year established",
+      "type": "number",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Year established",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Date established",
+      "type": "date",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Date of formation",
+      "type": "date",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backups_offline_weekly",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Coalition",
+    "The Hartford",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "5",
+      "wording": "At least weekly backups of critical data/systems offline or on separate network?",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4f",
+      "wording": "Regular backups of critical data, recent backups offline and isolated",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "3",
+      "wording": "Backups of critical data at least weekly, protected/separate from production",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "biometric_data",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Corvus (Travelers)",
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "8",
+      "wording": "Collects biometric data",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "4b",
+      "wording": "Collects biometric data",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "11",
+      "wording": "Collects biometric data",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "business_description",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Beazley",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "2",
+      "wording": "Class of business / description of operations",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "Business description",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "Business description",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Description of operations",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "card_txn_volume",
+   "answer_types": [
+    "number"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Coalition",
+    "Travelers",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "4a",
+      "wording": "Estimated annual payment card transaction volume",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1a-ii",
+      "wording": "Card transactions per year",
+      "type": "number",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c6",
+      "wording": "Expected card transactions",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "coverage_limits_requested",
+   "answer_types": [
+    "text",
+    "yes_no"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "9",
+      "wording": "Desired limits/retentions/waiting periods per coverage",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "7",
+      "wording": "Aggregate limit, retention, effective date requested",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "1",
+      "wording": "Desired changes to expiring limits/retentions",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "2",
+      "wording": "Limit/retention selection",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_at_rest",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Travelers",
+    "At-Bay",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "3a",
+      "wording": "Encrypted at rest",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "4a",
+      "wording": "Encrypts at rest",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "6a",
+      "wording": "Encrypt at rest",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "05",
+      "wording": "Encrypt data on databases/servers",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "5c",
+      "wording": "Encrypt all sensitive info on systems",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_endpoints",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Coalition",
+    "Beazley",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "3",
+      "wording": "Encryption on laptops, desktops, portable media?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "g",
+      "wording": "Encrypts data on laptops/portable media",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4i",
+      "wording": "Encrypts all info leaving physical control (strong encryption)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "entity_type",
+   "answer_types": [
+    "choice",
+    "multi_choice"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Applicant type / ownership structure",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Entity type (private, nonprofit, FI, public, franchise, HOA)",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Entity type",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Entity type",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "1",
+      "wording": "Corporation/partnership/individual/other",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "eol_software",
+   "answer_types": [
+    "choice",
+    "multi_choice",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "At-Bay",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4c",
+      "wording": "No end-of-life software/hardware and patches applied per manufacturer?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "16",
+      "wording": "End-of-life hardware/software status",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "13",
+      "wording": "Extent of unsupported systems/applications",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "incident_response_plan",
+   "answer_types": [
+    "yes_no",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers",
+    "Beazley"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4b",
+      "wording": "IR plans for breaches and BI established?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "11b",
+      "wording": "IR plan for network intrusion",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1e",
+      "wording": "IR plan",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3e",
+      "wording": "IR plan",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "17",
+      "wording": "IR plan for intrusions/malware",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_legal_review",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Beazley",
+    "At-Bay"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "5c",
+      "wording": "Legal counsel reviews content / takedown?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "18a",
+      "wording": "Formal screening of published material for IP/privacy",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "m",
+      "wording": "Formal review of published material",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "29",
+      "wording": "Legal review of content before publishing",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pci_level",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Travelers",
+    "At-Bay",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1a-iii",
+      "wording": "PCI reporting level",
+      "type": "choice",
+      "choices": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "09",
+      "wording": "PCI level",
+      "type": "choice",
+      "choices": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "N/A"
+      ]
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c5a",
+      "wording": "PCI level",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pct_revenue_foreign",
+   "answer_types": [
+    "percent"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Beazley",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "% domestic revenue",
+      "type": "percent",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "2",
+      "wording": "Revenue-generating operations outside domiciled country (percentage)",
+      "type": "percent",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "fin",
+      "wording": "% outside US",
+      "type": "percent",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "phishing_training_frequency",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Beazley",
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "8",
+      "wording": "Interactive phishing training frequency",
+      "type": "choice",
+      "choices": [
+       "never",
+       "annually",
+       "2x+/yr"
+      ]
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "2d",
+      "wording": "Phishing training frequency",
+      "type": "choice",
+      "choices": [
+       "ad hoc",
+       "quarterly",
+       "semi-annually",
+       "annually",
+       "never"
+      ]
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "9",
+      "wording": "Anti-phishing training frequency",
+      "type": "choice",
+      "choices": [
+       "none",
+       "annually",
+       "quarterly",
+       "monthly"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "field": "remote_access_methods",
+   "answer_types": [
+    "choice",
+    "multi_choice"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "At-Bay",
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "17",
+      "wording": "Remote access: RDP, VPN (+hosting), RMM, SASE/ZTNA, other",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "5a",
+      "wording": "RDP, Citrix, VPN, remote software, none",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "5",
+      "wording": "How users access network remotely",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "revenue_current_fy",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Beazley",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Global revenue current fiscal year",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "1",
+      "wording": "Total revenue current FY (projected)",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "2",
+      "wording": "Current FY projected revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "revenue_next_12m",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Coalition",
+    "Corvus (Travelers)",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Revenue (expected next 12 months)",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "5b",
+      "wording": "Projected revenue next 12 months",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "fin",
+      "wording": "Projected revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_training_annual",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Travelers",
+    "At-Bay",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6e",
+      "wording": "Annual privacy and security training",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "12",
+      "wording": "Network security training for all employees (phishing)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "18",
+      "wording": "Annual security/phishing training for all",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_bank_change_verify",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 3,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)",
+    "Beazley"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "7c",
+      "wording": "Validate any request to change banking details",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "7d",
+      "wording": "Verifies vendor bank accounts by call to bank before setup?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "21",
+      "wording": "Out-of-band confirmation of vendor bank detail changes",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_controls",
+   "answer_types": [
+    "choice",
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "10b",
+      "wording": "Segmented, offline/air-gapped, cloud, not domain-joined, immutable, unique credentials, MFA, multi-location",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3d",
+      "wording": "MFA to backup console/files, not domain joined, unique creds, segmented, immutable, offline",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R3",
+      "wording": "Backup procedure (encrypted, immutable, offline, air-gapped, cloud w/ MFA)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_media_type",
+   "answer_types": [
+    "choice",
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Beazley",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "h",
+      "wording": "Backup format: tape/online/other",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6e2",
+      "wording": "Backup type",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_tested_annually",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "6a",
+      "wording": "Backup/recovery implemented, documented, tested at least annually?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7l",
+      "wording": "Tested annually?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "bcp_drp_plan",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "11a",
+      "wording": "DR/BC plan",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1f",
+      "wording": "DR/BC plan",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3f",
+      "wording": "DR/BC plan",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "15",
+      "wording": "BCP/DRP in place",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3e",
+      "wording": "BCP/DRP",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "bcp_drp_tested",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "17",
+      "wording": "BC/DR plan tested in last year",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "15",
+      "wording": "Tested last 12 months",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "biometric_legal_review",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Tokio Marine HCC",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "4b",
+      "wording": "Reviewed biometric policies with attorney",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "11",
+      "wording": "Reviewed laws with attorney",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "card_emv_chip",
+   "answer_types": [
+    "yes_no_na",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4d1",
+      "wording": "All POS terminals chip-enabled?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "8c",
+      "wording": "EMV-capable devices for card-present",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "claims_3y",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "5b",
+      "wording": "Complaints/claims/litigation (data protection, IP, defamation, privacy, DoS, malware, etc.) in 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "4",
+      "wording": "Complaints/claims/litigation (privacy, identity theft, DoS etc.); how many in 5 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "collects_phi",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "Travelers"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4e",
+      "wording": "Captures medical records/PHI?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1b",
+      "wording": "Medical information (non-employee)?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_incident_description",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "1d",
+      "wording": "Description and remediation",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "3",
+      "wording": "Details",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "desired_effective_date",
+   "answer_types": [
+    "date"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "CNA"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "Desired effective date",
+      "type": "date",
+      "choices": null
+     }
+    ],
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Desired effective date",
+      "type": "date",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "dual_approval_wire",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "At-Bay"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "7c",
+      "wording": "Approval by >1 person for wires?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "11",
+      "wording": "Wires > $25,000 authorized by 2+ employees",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "edr_coverage",
+   "answer_types": [
+    "choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "15",
+      "wording": "Deployment extent of endpoint security",
+      "type": "choice",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6c",
+      "wording": "EDR or NGAV on all endpoints (+provider)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_filtering",
+   "answer_types": [
+    "choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "9",
+      "wording": "Email filtering",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Type of email filtering (spam, malicious content, both, none)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_security_controls",
+   "answer_types": [
+    "multi_choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Beazley",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "7",
+      "wording": "Incoming email controls: malicious attachments / malicious links / tag external",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "12",
+      "wording": "Scans email for malicious attachments/links",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_security_gateway",
+   "answer_types": [
+    "multi_choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "25",
+      "wording": "Inbound email security product (SEG vendor list)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "9b",
+      "wording": "Advanced email security with URL/attachment sandboxing",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "firewall",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Beazley"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7b",
+      "wording": "Active firewall",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1a",
+      "wording": "Active firewall",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3a",
+      "wording": "Firewall",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "d",
+      "wording": "Commercial firewall",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "fundstransfer_training",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Beazley",
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "20",
+      "wording": "Staff who disburse funds get anti-fraud/social-engineering training annually",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "7a",
+      "wording": "Finance staff social-engineering training (+phishing simulation)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "ids_ips",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7e",
+      "wording": "IDS",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7f",
+      "wording": "IPS",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "16",
+      "wording": "IDS/IPS",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "it_management",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "02",
+      "wording": "Who manages IT (internal, MSP/MSSP, none, other)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "1d",
+      "wording": "IT/security managed by internal / MSP / MSSP / MDR / none",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "logging_monitoring",
+   "answer_types": [
+    "choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7o",
+      "wording": "Systematic storage/monitoring of logs",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "17",
+      "wording": "Security monitoring and logging extent (SIEM, SOC)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_allegation_response",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "10c",
+      "wording": "Policy for responding to libel/privacy allegations",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4l",
+      "wording": "Formal policy for allegations of libel/infringement",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_complaints_3y",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Coalition",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "10",
+      "wording": "Complaints about website/advertising/social content in last 3 years?",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "9b",
+      "wording": "Complaints about content in 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_rights_obtained",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Corvus (Travelers)",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "20",
+      "wording": "Obtains rights/licenses for third-party multimedia",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "9a",
+      "wording": "(>= $50M) Obtains rights for multimedia",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "msp_used",
+   "answer_types": [
+    "yes_no",
+    "yes_no_unknown"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "24",
+      "wording": "Uses MSP (+names)",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "6c",
+      "wording": "(>= $50M) Uses MSP",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "naics",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Beazley"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "NAICS code",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "NAICS",
+      "type": "text",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "NAICS",
+      "type": "text",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "hdr",
+      "wording": "NAICS",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "network_outage_6h",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Corvus (Travelers)",
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "24",
+      "wording": "Unscheduled network outage > 6 hours in 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "13",
+      "wording": "Unscheduled outage > 6 hours in 3 years",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "offboarding_access_termination",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Beazley"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7q",
+      "wording": "Terminate access on exit",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "e",
+      "wording": "Terminate access on exit",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "outsourced_services",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "15",
+      "wording": "Outsourced: backup, payment processing, data center hosting, physical security, IT infrastructure, software dev, IT security, marketing, web hosting, data processing (+provider names)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "n1",
+      "wording": "Providers: hosting, colo, MSSP, ASP, data storage, payroll, benefits, HR",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "patch_critical_timeframe",
+   "answer_types": [
+    "choice",
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "At-Bay"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7d",
+      "wording": "Critical patches within 30 days?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "07",
+      "wording": "Time to install critical/high patches",
+      "type": "choice",
+      "choices": [
+       "continuous",
+       "1 week",
+       "1 month",
+       ">1 month"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "field": "pci_assessment_12m",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1a-iv",
+      "wording": "Last PCI assessment within 12 months?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c5b",
+      "wording": "QSA audit in last 12 months",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pct_revenue_online",
+   "answer_types": [
+    "percent"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Chubb (ACE American)",
+    "At-Bay"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "1",
+      "wording": "% online revenue",
+      "type": "percent",
+      "choices": null
+     }
+    ],
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "02",
+      "wording": "% revenue ecommerce / online advertising",
+      "type": "percent",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pen_test_annual",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7m",
+      "wording": "Annual penetration testing",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "17",
+      "wording": "Annual penetration test",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pii_record_types",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "At-Bay",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "04",
+      "wording": "Types: financial account, payment card, PHI, credentials",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c1",
+      "wording": "Private info types stored/processed with record counts: SSN, state ID, medical, financial, proprietary, 3rd-party confidential",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "privileged_access_control",
+   "answer_types": [
+    "choice",
+    "multi_choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Corvus (Travelers)",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "12",
+      "wording": "Separate admin accounts, password vault, no local admin rights, unique local admin",
+      "type": "multi_choice",
+      "choices": null
+     },
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "4a",
+      "wording": "Privileged account controls incl MFA internal",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "11",
+      "wording": "How privileged access controlled (PAM, MFA)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "rto_hours",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "13",
+      "wording": "Time to restore critical operations",
+      "type": "choice",
+      "choices": [
+       "unknown",
+       "0-12h",
+       "12-24h",
+       ">24h"
+      ]
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R2d",
+      "wording": "Estimated hours to restore operations",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "tech_eo_concurrent",
+   "answer_types": [
+    "yes_no",
+    "yes_no_na"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Coalition",
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "8",
+      "wording": "Active tech E&O policy concurrent?",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ],
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "8a",
+      "wording": "Currently buys E&O? retro date",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "total_assets",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "The Hartford"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "hdr",
+      "wording": "Total assets most recent FYE",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "hdr",
+      "wording": "Total assets",
+      "type": "currency",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Total assets",
+      "type": "currency",
+      "choices": null
+     }
+    ],
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "3b",
+      "wording": "Total assets (last two FYs)",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_indemnity",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14f",
+      "wording": "Hold harmless/indemnity in vendor contracts",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "n2b",
+      "wording": "Vendors must defend/indemnify",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_security_requirements",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 2,
+   "carriers": [
+    "Travelers",
+    "Arch"
+   ],
+   "only_one_carrier": false,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1h",
+      "wording": "Service providers must demonstrate network security controls",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3h",
+      "wording": "Vendor security requirements",
+      "type": "yes_no",
+      "choices": null
+     }
+    ],
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "n2a",
+      "wording": "Contracts require vendor controls as protective as yours",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "accepts_funds_instructions_remote",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "7a",
+      "wording": "Accepts funds transfer info via phone/email/text?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "access_control_model",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "10",
+      "wording": "How access controlled across network (least privilege, segregation)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_automated",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7l",
+      "wording": "Automated?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_cloud_sync",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "16",
+      "wording": "If cloud backup, is it a syncing service (Dropbox/OneDrive etc.)",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_encrypted",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "h",
+      "wording": "Backup media encrypted",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_immutable",
+   "answer_types": [
+    "yes_no_unknown"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "16",
+      "wording": "Critical backups immutable",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_offline",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "14",
+      "wording": "Offline backups or cloud provider backups",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_offsite_secured",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "h",
+      "wording": "Backup media offsite with secure transport/storage",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_scope",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3a",
+      "wording": "Systems in backup strategy",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_segmented",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6e4",
+      "wording": "Backup segregated/disconnected from network",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_solution_types",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3c",
+      "wording": "Onsite software, offsite, BaaS, none",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_storage_method",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "15",
+      "wording": "How backups stored (air-gapped, no separation, cloud sync, dedicated cloud) + vendors",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_test_frequency",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "3f",
+      "wording": "How often backups/DR tested",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "backup_vendor",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6e3",
+      "wording": "Provider",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "bi_contingency_plan",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "6b",
+      "wording": "Contingency plan if customer dependent on product/service?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "bi_impact_hours",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R2a",
+      "wording": "How quickly operations impacted if core network infected",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "business_change_12m",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "a",
+      "wording": "Significant changes in nature/size of business",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "california_cmia",
+   "answer_types": [
+    "yes_no_unknown"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4e2",
+      "wording": "Operations/customers in California or CMIA responsibilities?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "card_numbers_stored",
+   "answer_types": [
+    "number"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c7",
+      "wording": "Card account numbers stored",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "card_p2pe",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "8a",
+      "wording": "Cards processed with end-to-end/point-to-point encryption",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "card_tokenized",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "8b",
+      "wording": "Encrypts/tokenizes stored card data",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "ciso_or_security_owner",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7a",
+      "wording": "CISO / individual responsible for security",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cloud_infra_platforms",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "1c",
+      "wording": "Cloud platforms: Azure/AWS/GCP/none/other",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cloud_provider",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "5b",
+      "wording": "Cloud provider for data (name)",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "collects_hr_data",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1d",
+      "wording": "Employee/HR information?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "collects_pci_pii_phi",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "4",
+      "wording": "Collects/stores/has access to PCI, PII or PHI (non-employee)?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "collects_ssn",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "1c",
+      "wording": "Non-employee SSNs?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "compensating_controls",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "5c",
+      "wording": "If no: server segregation / role-based access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "compliance_audit_owner",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c4",
+      "wording": "Who is responsible and what auditing for compliance",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "consumer_products",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4f",
+      "wording": "Provides consumer products/services?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_incident_count_3y",
+   "answer_types": [
+    "number"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "1a",
+      "wording": "Number of claims/incidents",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_incident_over_25k",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "1c",
+      "wording": "Any single claim/loss > $25,000?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "cyber_incident_total_loss",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "1b",
+      "wording": "Total claims/loss amount",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "data_access_controls",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "14",
+      "wording": "Least privilege, segmentation, logging, MFA to sensitive data, encryption at rest/in transit",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "data_classification",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6c",
+      "wording": "Data classification and inventory",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "data_deletion_process",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c2",
+      "wording": "Process for deleting private info when not needed",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "data_retention_destruction",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6d",
+      "wording": "Data retention/destruction procedures",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "data_sharing_agreements",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "n2",
+      "wording": "Data sharing agreements with third parties",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "dlp",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7g",
+      "wording": "DLP",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "edr_monitoring",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "27",
+      "wording": "How EDR managed (3rd party 24/7, in-house 24/7, in-house business hours, not monitored)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_authentication_protocols",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "3",
+      "wording": "SPF / DKIM / DMARC",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_filtering_advanced",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "6d",
+      "wording": "Email filtering beyond provider (+vendor)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_malicious_handling",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "2",
+      "wording": "How suspected malicious email is handled (quarantine, sandbox, end-user alert)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_security_features",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "2c",
+      "wording": "Spam/phishing, impersonation, attachment sandbox, URL sandbox, block executables, block macros",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "email_security_vendor",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_rsa_0722",
+      "form_number": "(none shown)",
+      "q": "2b",
+      "wording": "Email security solution",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_employee_devices",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "3d",
+      "wording": "Encrypted on employee-owned devices",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "4d",
+      "wording": "Encrypts employee-owned",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "6d",
+      "wording": "Encrypt employee devices",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_in_transit",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "3b",
+      "wording": "Encrypted in transit",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "4b",
+      "wording": "Encrypts in transit",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "6b",
+      "wording": "Encrypt in transit",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_mobile",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "3c",
+      "wording": "Encrypted on mobile devices",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "4c",
+      "wording": "Encrypts mobile",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "6c",
+      "wording": "Encrypt mobile",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_policy",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "g",
+      "wording": "Policies on encryption of internal and external communication",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_scope",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "8",
+      "wording": "(>= $50M) Encrypts devices/data/emails",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "encryption_third_party",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "3e",
+      "wording": "Encrypted with third-party providers",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "4e",
+      "wording": "Encrypts at third party",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "6e",
+      "wording": "Encrypt at third party",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "expiring_policy_number",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "hdr",
+      "wording": "Expiring policy number",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "fcra_compliant",
+   "answer_types": [
+    "yes_no_unknown"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "4f1",
+      "wording": "Compliant with Fair Credit Reporting Act?",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "form_signed_with_it_security",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "4",
+      "wording": "Signer completed with assistance of person in charge of IT security",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "fundstransfer_policies",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "RT Specialty (multi-carrier Connector portal)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "RT Specialty (multi-carrier Connector portal)": [
+     {
+      "form_id": "rt_connector_v112",
+      "form_number": "Version 1.12",
+      "q": "7a",
+      "wording": "(>= $50M) Formal secure fund-transfer policies, senior approval, verbal confirmation",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "gdpr_compliant",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "5",
+      "wording": "If so, compliant?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "gdpr_subject",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "5",
+      "wording": "Subject to GDPR?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "glba_compliant",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "c3b",
+      "wording": "GLBA compliant",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "gross_profit_or_net_revenue",
+   "answer_types": [
+    "currency"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "hdr",
+      "wording": "Gross profit / net revenue",
+      "type": "currency",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "hardened_baseline",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "15",
+      "wording": "Hardened baseline config on substantially all devices",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "hipaa_covered_entity",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "4",
+      "wording": "Healthcare provider/BA/covered entity under HIPAA?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "it_architecture",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "05",
+      "wording": "IT architecture on-prem / hybrid / cloud native",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "least_privilege",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6f",
+      "wording": "Access restricted by job function",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "location_count",
+   "answer_types": [
+    "number"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Arch"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Arch": [
+     {
+      "form_id": "arch_netsafe2_2016",
+      "form_number": "00 NPL0151 00 07 16",
+      "q": "1",
+      "wording": "Branch offices and server locations",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "m365_defender_equiv",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "12",
+      "wording": "Microsoft 365 Defender add-on or equivalent with threat hunting (rev >$35M)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "macros_disabled",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "13",
+      "wording": "Disable macros by default (rev >$35M)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_activities",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "m",
+      "wording": "Media activities (TV, radio, print, website, social etc.)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_attorney_review",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00863",
+      "form_number": "F00863",
+      "q": "18b",
+      "wording": "Reviews supervised by attorney",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_complaints_detail",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "10a",
+      "wording": "Explain",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_content_controls",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1g",
+      "wording": "Controls to ensure media/website content lawful",
+      "type": "yes_no",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3g",
+      "wording": "Media content controls",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_current_coverage",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "8c",
+      "wording": "Currently buys media liability?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_editorial_policy",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4j",
+      "wording": "Written editorial policies & IP review (media only)",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_ip_infringement_policy",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "10a",
+      "wording": "Policy avoiding infringing content",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_ip_program",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "9",
+      "wording": "Written IP-rights management program",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_licensed_content",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "28",
+      "wording": "Posts content under third-party license",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_trademark_legal_screening",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "5a",
+      "wording": "Legal counsel screened trademarks/domain/metatags?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_trademark_screening",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4k",
+      "wording": "Trademarks acquired in 3 years; screened",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "media_written_permissions",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "5b",
+      "wording": "Written permission from third-party content providers?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_backup_admin",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "3b",
+      "wording": "MFA admin access to backup environments",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_critical_apps",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "11d",
+      "wording": "MFA all critical applications",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_directory_admin",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "3a",
+      "wording": "MFA internal+remote admin to directory services",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_email_and_sensitive_remote",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14103",
+      "form_number": "CYB-14103",
+      "q": "1i",
+      "wording": "MFA for remote access to email and bulk-sensitive systems",
+      "type": "yes_no_na",
+      "choices": null
+     },
+     {
+      "form_id": "travelers_14203",
+      "form_number": "CYB-14203",
+      "q": "3i",
+      "wording": "MFA remote email/sensitive systems",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_endpoint_admin",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "3d",
+      "wording": "MFA admin access to endpoints/servers",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_network_infra_admin",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14306",
+      "form_number": "CYB-14306",
+      "q": "3c",
+      "wording": "MFA admin access to firewalls/routers/switches",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "mfa_scope",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "10",
+      "wording": "Where MFA deployed: remote, email, critical assets, privileged, contractors, sensitive apps",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "msp_access_control",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "15",
+      "wording": "How MSP access controlled",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "network_assessment_annual",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7n",
+      "wording": "Annual network security assessments",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "network_assessment_third_party",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7n",
+      "wording": "By third party?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "network_redundancy_pct",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R2c",
+      "wording": "Network redundancy %",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "network_security_tech",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "13",
+      "wording": "Firewall, IDS/IPS, web gateway, other + vendors",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "new_markets_next_year",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Chubb (ACE American)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Chubb (ACE American)": [
+     {
+      "form_id": "chubb_pf48163",
+      "form_number": "PF-48163",
+      "q": "2",
+      "wording": "New markets/products substantially different within a year (incl. M&A)?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "o365_security_addons",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "8",
+      "wording": "Office 365 security add-ons / MFA",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "open_port_hygiene",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "14",
+      "wording": "Open port hygiene / scans",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "ot_remote_access",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "19",
+      "wording": "Internet remote access to OT and MFA",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "ot_usage",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "18",
+      "wording": "Operational technology usage / segmentation",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "outsource_payment_processing",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "10",
+      "wording": "Fully outsource card processing",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "outsourced_security_functions",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "04",
+      "wording": "Functions outsourced: endpoint, monitoring, IR, vuln mgmt, IAM, email security",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pam",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "12",
+      "wording": "Privileged Access Management usage",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "password_complexity",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7p",
+      "wording": "Enforced password complexity",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "patch_automated",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7d",
+      "wording": "Patching automated?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "patch_frequency",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4g",
+      "wording": "Frequency of security patches",
+      "type": "choice",
+      "choices": [
+       "immediately",
+       "weekly",
+       "monthly",
+       "yearly",
+       "never"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "field": "payment_platform_vendor",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "CNA"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "3",
+      "wording": "Platform / outsourced services vendor (First Data, PayPal, other)",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pct_revenue_b2b",
+   "answer_types": [
+    "percent"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "rev",
+      "wording": "% B2B",
+      "type": "percent",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pct_revenue_b2c",
+   "answer_types": [
+    "percent"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "rev",
+      "wording": "% direct to consumer",
+      "type": "percent",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pct_revenue_card",
+   "answer_types": [
+    "percent"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "f",
+      "wording": "% revenue from cards",
+      "type": "percent",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "pen_test_third_party",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7m",
+      "wording": "By third party?",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "plans_tested",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "12",
+      "wording": "Plans tested regularly with deficiencies remediated",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "privacy_officer",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6a",
+      "wording": "Chief Privacy Officer / responsible individual",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "privacy_policy_attorney_reviewed",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "6b",
+      "wording": "Public privacy policy reviewed by attorney",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "prof_eo_concurrent",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Coalition"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Coalition": [
+     {
+      "form_id": "coalition_us_new_2022",
+      "form_number": "CYUSP-00NA-1022-01",
+      "q": "9",
+      "wording": "Active E&O/professional indemnity policy concurrent?",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "rdp_protection",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "7",
+      "wording": "How RDP protected (VPN, NLA, MFA, IP allowlist, exposed)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "recoverable_pct_from_backup",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "R2b",
+      "wording": "% of network recoverable from backup",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "remote_access_control",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "6",
+      "wording": "How remote access controlled",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "remote_access_vpn_only",
+   "answer_types": [
+    "yes_no_na"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "7k",
+      "wording": "Remote access limited to VPN",
+      "type": "yes_no_na",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_controls_changed_12m",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "2b",
+      "wording": "Material changes in security controls",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_controls_list",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "18",
+      "wording": "Controls used: AV, DLP, IDS/IPS, MFA, pen tests",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_management",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "03",
+      "wording": "Who manages IT security; 24/7 monitoring; MDR vendor",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "security_tools_basic",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_premier_ll",
+      "form_number": "CB 00 H027 01 0618",
+      "q": "4h",
+      "wording": "Firewalls, AV, passwords/authentication",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "services_changed_12m",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "2d",
+      "wording": "Changed nature of professional services",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "siem",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "08",
+      "wording": "SIEM and % of critical assets ingested",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "sso_idp",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "09",
+      "wording": "Identity provider/SSO",
+      "type": "choice",
+      "choices": [
+       "yes",
+       "no",
+       "partially"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "field": "state_of_incorporation",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "hdr",
+      "wording": "State of incorporation",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "state_of_operation",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "CNA"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "State located",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_access_logging",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14d",
+      "wording": "Logging/monitoring of vendor access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_access_review",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14b",
+      "wording": "Periodic review of vendor access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_access_revocation",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14c",
+      "wording": "Prompt revocation of vendor access",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_insurance_required",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14e",
+      "wording": "Vendors must carry E&O/cyber insurance",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vendor_security_policies",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Travelers"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Travelers": [
+     {
+      "form_id": "travelers_14102",
+      "form_number": "CYB-14102",
+      "q": "14a",
+      "wording": "Written vendor security policies",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vpn_hosting",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "22",
+      "wording": "VPN hosting cloud/on-prem/hybrid",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vpn_used",
+   "answer_types": [
+    "yes_no_unknown"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "21",
+      "wording": "Uses VPN",
+      "type": "yes_no_unknown",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "vpn_vendor",
+   "answer_types": [
+    "multi_choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "23",
+      "wording": "VPN products used (list of ~18 vendors)",
+      "type": "multi_choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "web_filtering",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "The Hartford"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "The Hartford": [
+     {
+      "form_id": "hartford_cc_ransomware",
+      "form_number": "(not shown)",
+      "q": "4",
+      "wording": "Web filtering type (DNS, network, host)",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "website_domains_additional",
+   "answer_types": [
+    "text"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Corvus (Travelers)"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Corvus (Travelers)": [
+     {
+      "form_id": "corvus_smart_v32",
+      "form_number": "Version 3.2",
+      "q": "3b",
+      "wording": "Additional websites",
+      "type": "text",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "wire_transfer_controls",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Tokio Marine HCC"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Tokio Marine HCC": [
+     {
+      "form_id": "tmhcc_teorna_2020",
+      "form_number": "TEO-RNA",
+      "q": "7b",
+      "wording": "Wire transfers; request form, written authorization, separation of authority, callback to vendor, account change verification",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "workstation_admin_rights",
+   "answer_types": [
+    "choice"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_rsa_0626",
+      "form_number": "AB-CYB-RSA",
+      "q": "11",
+      "wording": "Control of local admin on workstations",
+      "type": "choice",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "written_data_policies",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "At-Bay"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "At-Bay": [
+     {
+      "form_id": "atbay_app_0626",
+      "form_number": "AB-CYB-APP",
+      "q": "06",
+      "wording": "Written policies/frameworks for storing/securing/transferring sensitive info",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "written_security_policies",
+   "answer_types": [
+    "yes_no"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "Beazley"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "Beazley": [
+     {
+      "form_id": "beazley_f00659",
+      "form_number": "F00659",
+      "q": "c",
+      "wording": "Written computer/info systems policies employees must follow",
+      "type": "yes_no",
+      "choices": null
+     }
+    ]
+   }
+  },
+  {
+   "field": "years_in_business",
+   "answer_types": [
+    "number"
+   ],
+   "carrier_count": 1,
+   "carriers": [
+    "CNA"
+   ],
+   "only_one_carrier": true,
+   "asked_by": {
+    "CNA": [
+     {
+      "form_id": "cna_databreach_smallbiz",
+      "form_number": "(not shown)",
+      "q": "1",
+      "wording": "Number of years in business",
+      "type": "number",
+      "choices": null
+     }
+    ]
+   }
+  }
+ ]
+}

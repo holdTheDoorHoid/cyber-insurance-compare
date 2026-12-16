@@ -1,0 +1,5 @@
+forms-private/
+*.pdf
+node_modules/
+dist/
+.claude/settings.local.json

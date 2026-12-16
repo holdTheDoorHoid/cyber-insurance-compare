@@ -1,0 +1,33 @@
+# Build plan (draft, 2026-12-16)
+
+Based on research/carriers.md, research/forms.md, research/legal.md and DECISIONS.md.
+
+## What the research changes
+
+1. **Most SMB cyber is sold through brokers.** Travelers, Beazley, Chubb, Coalition, At-Bay and Cowbell can't be bought directly. A prefilled application is most useful as a package the business hands to a broker. Only a few (Next, biBERK, Thimble, Hiscox, Hartford, Embroker) sell online.
+2. **Price tables and recommendations carry more licensing risk than links.** Per NAIC guidance, quoting rates and giving "opinions or recommendations as to coverage" is producer work. The site should show *published, sourced typical-cost ranges*, not quotes, and factual feature comparisons, not "best for you" picks.
+3. **The site must never submit applications and never advise how to answer.** It only organizes the business's own answers.
+4. **Browsers can't fetch carrier PDFs from carrier sites (CORS).** The visitor downloads the official PDF from the carrier link, then drops it into the page, and the page fills it locally. This is also the copyright-safe route the legal research recommends.
+5. **Overlap is modest.** About 225 distinct questions across 18 forms; 47 are asked by 3 or more carriers. So the questionnaire should be smart: ask the shared core first, then only the extra questions for the carriers the visitor picks.
+
+## Phase 1 — comparison site (no forms yet)
+- Static site on GitHub Pages, data from `data/carriers.json` (cleaned from research).
+- Provider cards + sortable table: how to buy (online / broker), revenue band, limits, key coverages, security requirements, value-add services, source links and "as of" dates on every fact.
+- "Typical cost" page with sourced ranges (Vouch, Insureon, Hartford, NAIC market data) and clear caveats.
+- "Before you apply" checklist built from the most-asked questions (MFA, EDR, backups, record counts, incidents).
+- Referral link slots in the data, empty and hidden (D-2). Disclaimers: not an insurance producer, not advice.
+
+## Phase 2 — answer-once questionnaire
+- Core questions (shared by 3+ carriers), then carrier-specific add-ons for the carriers the visitor selects.
+- Answers saved only in the visitor's browser (localStorage), exportable as a file so they can resume or reuse at renewal.
+- Output per carrier: (a) drop-in official PDF filled in the browser where we have a field map, (b) a printable answer sheet keyed to that form's question numbers, (c) a "broker packet" PDF of all answers.
+- Start with the forms already in hand: Travelers short + MFA supplement, Beazley F00863, At-Bay + ransomware supplement, Coalition, Corvus, RT Specialty Connector, Hartford ransomware supplement.
+
+## Phase 3 — fill the gaps
+- Carrier outreach (Gmail drafts, D-4) for current applications and permission to map them.
+- Verify field maps against each PDF's actual form fields (needs a PDF tool installed locally).
+- Attorney review of the legal.md questions before any paid referral link goes live.
+
+## Open questions for the owner
+- Project/site name (working name: cyber-insurance-compare).
+- Whether to run the Phase 2 questionnaire under a licensed partner later, which would allow more guidance.

@@ -1,0 +1,4163 @@
+{
+ "generated": "2026-12-16",
+ "note": "questions[].wording is abbreviated; field ids are our normalized ids. Not transcribed forms are listed under other_urls or in forms.md.",
+ "forms": [
+  {
+   "id": "coalition_us_new_2022",
+   "carrier": "Coalition",
+   "title": "Coalition Cyber Policy Application (US)",
+   "form_number": "CYUSP-00NA-1022-01",
+   "edition": "10/22 (file label 202302)",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://cdn.intelligencebank.com/us/share/NMXD/DX90l/Xo8rX/original/Coalition-Cyber-USA-NEWAPP-COMBINED-202302",
+   "other_urls": [
+    "https://help.coalitioninc.com/hc/en-us/articles/7665931229851-Our-Application-What-information-do-I-need-to-quote-a-policy-with-Coalition",
+    "https://files.thecoalition.com/Application/Coalition-Cyber-and-Tech-Errors-Omissions-Renewal-030519.pdf (2019 renewal, not transcribed)"
+   ],
+   "local_file": "forms-private/coalition-CYUSP-00NA-1022-01-cyber-application.pdf",
+   "fillable_acroform": true,
+   "pages": 6,
+   "transcribed": "full",
+   "notes": "Coalition's primary flow is the online quote; this PDF is the offline equivalent. Edition is older than 2026; current edition unverified.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Named Insured",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Address/city/state/zip",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Website and email domain(s)",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "industry",
+     "wording": "Industry",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "employee_count",
+     "wording": "No. of employees",
+     "type": "choice",
+     "choices": [
+      "1-25",
+      "26-50",
+      "51-250",
+      "251-1000",
+      "1000+"
+     ]
+    },
+    {
+     "q": "hdr",
+     "field": "revenue_next_12m",
+     "wording": "Revenue (expected next 12 months)",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "gross_profit_or_net_revenue",
+     "wording": "Gross profit / net revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "Engaged in adult content?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_adult_content"
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "Cryptocurrency or blockchain?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_crypto"
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "Gambling?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_gambling"
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "Payment processing?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_payment_processor"
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "MSP/MSSP/remote network administration provider?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_msp"
+    },
+    {
+     "q": "1",
+     "field": "cyber_incident_3y",
+     "wording": "Cyber incident, claim or loss in past 3 years (insured or not)?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1a",
+     "field": "cyber_incident_count_3y",
+     "wording": "Number of claims/incidents",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1b",
+     "field": "cyber_incident_total_loss",
+     "wording": "Total claims/loss amount",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "1c",
+     "field": "cyber_incident_over_25k",
+     "wording": "Any single claim/loss > $25,000?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1d",
+     "field": "cyber_incident_description",
+     "wording": "Description and remediation",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "known_circumstances",
+     "wording": "Knowledge of any fact/circumstance that could give rise to a claim?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "encryption_endpoints",
+     "wording": "Encryption on laptops, desktops, portable media?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "collects_pci_pii_phi",
+     "wording": "Collects/stores/has access to PCI, PII or PHI (non-employee)?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "card_txn_volume",
+     "wording": "Estimated annual payment card transaction volume",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "4b",
+     "field": "pii_record_count",
+     "wording": "Number of PII/PHI records",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "backups_offline_weekly",
+     "wording": "At least weekly backups of critical data/systems offline or on separate network?",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "mfa_email",
+     "wording": "MFA enforced for email",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "mfa_remote_access",
+     "wording": "MFA enforced for VPN",
+     "type": "yes_no_na",
+     "choices": null,
+     "original_field": "mfa_vpn"
+    },
+    {
+     "q": "6c",
+     "field": "mfa_remote_access",
+     "wording": "MFA enforced for RDP/RDWeb/other remote access",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6d",
+     "field": "mfa_privileged",
+     "wording": "MFA on network/cloud admin or privileged accounts",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7a",
+     "field": "fundstransfer_oob_verify",
+     "wording": "Secondary communication to validate funds transfer requests > $5,000",
+     "type": "yes_no_na",
+     "choices": null,
+     "original_field": "fundstransfer_secondary_verify_5k"
+    },
+    {
+     "q": "7b",
+     "field": "fundstransfer_oob_verify",
+     "wording": "Same for > $25,000",
+     "type": "yes_no_na",
+     "choices": null,
+     "original_field": "fundstransfer_secondary_verify_25k"
+    },
+    {
+     "q": "7c",
+     "field": "vendor_bank_change_verify",
+     "wording": "Validate any request to change banking details",
+     "type": "yes_no_na",
+     "choices": null,
+     "original_field": "bank_detail_change_verify"
+    },
+    {
+     "q": "8",
+     "field": "tech_eo_concurrent",
+     "wording": "Active tech E&O policy concurrent?",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "9",
+     "field": "prof_eo_concurrent",
+     "wording": "Active E&O/professional indemnity policy concurrent?",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "10",
+     "field": "media_complaints_3y",
+     "wording": "Complaints about website/advertising/social content in last 3 years?",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "10a",
+     "field": "media_complaints_detail",
+     "wording": "Explain",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "media_takedown_procedure",
+     "wording": "Procedures to remove infringing/privacy-violating content?",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "sig",
+     "field": "security_contact",
+     "wording": "Security contact email/phone; policyholder email",
+     "type": "text",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "chubb_pf48163",
+   "carrier": "Chubb (ACE American)",
+   "title": "Chubb Cyber Enterprise Risk Management Policy - Cyber and Privacy Insurance Short Form Application",
+   "form_number": "PF-48163",
+   "edition": "10/16",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://chubb.com/us/asset/smallbusiness/cyber-erm--new-business-application-small-business-pf-48163.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/chubb-PF-48163-1016-cyber-erm-short-form.pdf",
+   "fillable_acroform": true,
+   "pages": 7,
+   "transcribed": "full",
+   "notes": "2016 edition; Chubb may have a newer one behind its agent portal (unverified). Includes limit/retention grid (section 9) not itemised here.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Applicant name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "subsidiaries_list",
+     "wording": "Subsidiaries for which coverage desired",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "entity_type",
+     "wording": "Applicant type / ownership structure",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "year_established",
+     "wording": "Year established",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "revenue_last_fy",
+     "wording": "Global revenue prior fiscal year",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "revenue_current_fy",
+     "wording": "Global revenue current fiscal year",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "pct_revenue_foreign",
+     "wording": "% domestic revenue",
+     "type": "percent",
+     "choices": null,
+     "original_field": "pct_revenue_domestic"
+    },
+    {
+     "q": "1",
+     "field": "pct_revenue_online",
+     "wording": "% online revenue",
+     "type": "percent",
+     "choices": null,
+     "original_field": "pct_revenue_online"
+    },
+    {
+     "q": "1",
+     "field": "employee_count",
+     "wording": "Total employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "pii_record_count",
+     "wording": "Max unique persons/orgs whose Protected Information could be compromised",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "desired_effective_date",
+     "wording": "Desired effective date",
+     "type": "date",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "business_description",
+     "wording": "Class of business / description of operations",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "new_markets_next_year",
+     "wording": "New markets/products substantially different within a year (incl. M&A)?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "restricted_industry_activities",
+     "wording": "Financial institution, crypto exchange, TPA, payment processor, data broker, social media, adult, gambling, or >50% tech revenue?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "cyber_incident_3y",
+     "wording": "Any professional/E&O/tech/media/cyber incidents or claims in 3 years?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "known_circumstances",
+     "wording": "Aware of circumstances that could give rise to a claim?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "cyber_incident_description",
+     "wording": "Details",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "antivirus",
+     "wording": "Third-party software protecting network (AV, encryption, firewalls)?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "third_party_security_software"
+    },
+    {
+     "q": "4b",
+     "field": "incident_response_plan",
+     "wording": "IR plans for breaches and BI established?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "4c",
+     "field": "eol_software",
+     "wording": "No end-of-life software/hardware and patches applied per manufacturer?",
+     "type": "yes_no_unknown",
+     "choices": null,
+     "original_field": "eol_software_none_and_patched"
+    },
+    {
+     "q": "4d",
+     "field": "collects_card_data",
+     "wording": "Website/system/phone captures payment card info?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4d1",
+     "field": "card_emv_chip",
+     "wording": "All POS terminals chip-enabled?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "4d2",
+     "field": "pci_compliant",
+     "wording": "Self-attested PCI compliant in past 12 months?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "4e",
+     "field": "collects_phi",
+     "wording": "Captures medical records/PHI?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4e1",
+     "field": "hipaa_compliant",
+     "wording": "Compliant with HIPAA/HITECH?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "4e2",
+     "field": "california_cmia",
+     "wording": "Operations/customers in California or CMIA responsibilities?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "4f",
+     "field": "consumer_products",
+     "wording": "Provides consumer products/services?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4f1",
+     "field": "fcra_compliant",
+     "wording": "Compliant with Fair Credit Reporting Act?",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "5a",
+     "field": "media_trademark_legal_screening",
+     "wording": "Legal counsel screened trademarks/domain/metatags?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5b",
+     "field": "media_written_permissions",
+     "wording": "Written permission from third-party content providers?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5c",
+     "field": "media_legal_review",
+     "wording": "Legal counsel reviews content / takedown?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "backup_tested_annually",
+     "wording": "Backup/recovery implemented, documented, tested at least annually?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "bi_contingency_plan",
+     "wording": "Contingency plan if customer dependent on product/service?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7a",
+     "field": "accepts_funds_instructions_remote",
+     "wording": "Accepts funds transfer info via phone/email/text?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7b",
+     "field": "fundstransfer_oob_verify",
+     "wording": "Authenticates instructions by call-back/ID code?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "fundstransfer_callback_verify"
+    },
+    {
+     "q": "7c",
+     "field": "dual_approval_wire",
+     "wording": "Approval by >1 person for wires?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7d",
+     "field": "vendor_bank_change_verify",
+     "wording": "Verifies vendor bank accounts by call to bank before setup?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "vendor_bank_verify"
+    },
+    {
+     "q": "8a",
+     "field": "tech_eo_concurrent",
+     "wording": "Currently buys E&O? retro date",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "tech_eo_current"
+    },
+    {
+     "q": "8b",
+     "field": "cyber_current_coverage",
+     "wording": "Currently buys cyber/privacy? retro date",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "8c",
+     "field": "media_current_coverage",
+     "wording": "Currently buys media liability?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "9",
+     "field": "coverage_limits_requested",
+     "wording": "Desired limits/retentions/waiting periods per coverage",
+     "type": "text",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "travelers_14102",
+   "carrier": "Travelers",
+   "title": "CyberRisk Application (long form)",
+   "form_number": "CYB-14102",
+   "edition": "01-19",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14102.pdf/be54e56263c911ee9821de2badfa5774",
+   "other_urls": [
+    "https://www.travelers.com/business-insurance/professional-liability-insurance/apps-forms/cyberrisk",
+    "https://www.ftj.com/content/dam/ftjcom/site/pdfs/association-hq/Travelers_CyberApp.pdf"
+   ],
+   "local_file": "forms-private/travelers-CYB-14102-cyberrisk-application.pdf",
+   "fillable_acroform": true,
+   "pages": 5,
+   "transcribed": "full except Q15 tail/loss section (page 4-5)",
+   "notes": "Transcribed from the 01-19 copy hosted at ftj.com; travelers.com now hosts a re-issued file at the URL above (same form number; edition not shown on page). Page 4-5 (outsourcing tail, loss history, signature) only partly read.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Street/city/state/zip",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "year_established",
+     "wording": "Year established",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "naics",
+     "wording": "NAICS code",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "total_assets",
+     "wording": "Total assets most recent FYE",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "revenue_last_fy",
+     "wording": "Annual revenues most recent FYE",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "entity_type",
+     "wording": "Entity type (private, nonprofit, FI, public, franchise, HOA)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "1a",
+     "field": "collects_card_data",
+     "wording": "Collects/processes credit/debit card data?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1a-i",
+     "field": "pci_compliant",
+     "wording": "Currently PCI-DSS compliant?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1a-ii",
+     "field": "card_txn_volume",
+     "wording": "Card transactions per year",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1a-iii",
+     "field": "pci_level",
+     "wording": "PCI reporting level",
+     "type": "choice",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "q": "1a-iv",
+     "field": "pci_assessment_12m",
+     "wording": "Last PCI assessment within 12 months?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1b",
+     "field": "collects_phi",
+     "wording": "Medical information (non-employee)?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1c",
+     "field": "collects_ssn",
+     "wording": "Non-employee SSNs?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1d",
+     "field": "collects_hr_data",
+     "wording": "Employee/HR information?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "pii_record_count",
+     "wording": "Approx unique individuals whose personal info is held",
+     "type": "choice",
+     "choices": [
+      "<100k",
+      "100-250k",
+      "250-500k",
+      "500k-1M",
+      "1-2.5M",
+      "2.5-5M",
+      ">5M"
+     ]
+    },
+    {
+     "q": "3a",
+     "field": "encryption_at_rest",
+     "wording": "Encrypted at rest",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "encryption_in_transit",
+     "wording": "Encrypted in transit",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3c",
+     "field": "encryption_mobile",
+     "wording": "Encrypted on mobile devices",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3d",
+     "field": "encryption_employee_devices",
+     "wording": "Encrypted on employee-owned devices",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3e",
+     "field": "encryption_third_party",
+     "wording": "Encrypted with third-party providers",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "hipaa_covered_entity",
+     "wording": "Healthcare provider/BA/covered entity under HIPAA?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "hipaa_compliant",
+     "wording": "If so, HIPAA compliant?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "gdpr_subject",
+     "wording": "Subject to GDPR?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "gdpr_compliant",
+     "wording": "If so, compliant?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "privacy_officer",
+     "wording": "Chief Privacy Officer / responsible individual",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "privacy_policy_attorney_reviewed",
+     "wording": "Public privacy policy reviewed by attorney",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6c",
+     "field": "data_classification",
+     "wording": "Data classification and inventory",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6d",
+     "field": "data_retention_destruction",
+     "wording": "Data retention/destruction procedures",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6e",
+     "field": "security_training_annual",
+     "wording": "Annual privacy and security training",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6f",
+     "field": "least_privilege",
+     "wording": "Access restricted by job function",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7a",
+     "field": "ciso_or_security_owner",
+     "wording": "CISO / individual responsible for security",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7b",
+     "field": "firewall",
+     "wording": "Active firewall",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7c",
+     "field": "antivirus",
+     "wording": "Active AV on all computers/networks/mobile",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7d",
+     "field": "patch_process",
+     "wording": "Regular patch process",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7d",
+     "field": "patch_automated",
+     "wording": "Patching automated?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7d",
+     "field": "patch_critical_timeframe",
+     "wording": "Critical patches within 30 days?",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "patch_critical_30d"
+    },
+    {
+     "q": "7e",
+     "field": "ids_ips",
+     "wording": "IDS",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "ids"
+    },
+    {
+     "q": "7f",
+     "field": "ids_ips",
+     "wording": "IPS",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "ips"
+    },
+    {
+     "q": "7g",
+     "field": "dlp",
+     "wording": "DLP",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7h",
+     "field": "mfa_privileged",
+     "wording": "MFA admin/privileged",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7i",
+     "field": "mfa_remote_access",
+     "wording": "MFA remote access to network/sensitive systems",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7j",
+     "field": "mfa_email",
+     "wording": "MFA remote access to email",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7k",
+     "field": "remote_access_vpn_only",
+     "wording": "Remote access limited to VPN",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7l",
+     "field": "backups_exist",
+     "wording": "Backup and recovery for important data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7l",
+     "field": "backup_automated",
+     "wording": "Automated?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7l",
+     "field": "backup_tested_annually",
+     "wording": "Tested annually?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7m",
+     "field": "pen_test_annual",
+     "wording": "Annual penetration testing",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7m",
+     "field": "pen_test_third_party",
+     "wording": "By third party?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7n",
+     "field": "network_assessment_annual",
+     "wording": "Annual network security assessments",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7n",
+     "field": "network_assessment_third_party",
+     "wording": "By third party?",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7o",
+     "field": "logging_monitoring",
+     "wording": "Systematic storage/monitoring of logs",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7p",
+     "field": "password_complexity",
+     "wording": "Enforced password complexity",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7q",
+     "field": "offboarding_access_termination",
+     "wording": "Terminate access on exit",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "8a",
+     "field": "card_p2pe",
+     "wording": "Cards processed with end-to-end/point-to-point encryption",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "8b",
+     "field": "card_tokenized",
+     "wording": "Encrypts/tokenizes stored card data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "8c",
+     "field": "card_emv_chip",
+     "wording": "EMV-capable devices for card-present",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "9",
+     "field": "media_ip_program",
+     "wording": "Written IP-rights management program",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10a",
+     "field": "media_ip_infringement_policy",
+     "wording": "Policy avoiding infringing content",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10b",
+     "field": "media_takedown_procedure",
+     "wording": "Policy for editing/removing offensive/infringing content",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10c",
+     "field": "media_allegation_response",
+     "wording": "Policy for responding to libel/privacy allegations",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "11a",
+     "field": "bcp_drp_plan",
+     "wording": "DR/BC plan",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "11b",
+     "field": "incident_response_plan",
+     "wording": "IR plan for network intrusion",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "plans_tested",
+     "wording": "Plans tested regularly with deficiencies remediated",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "13",
+     "field": "rto_hours",
+     "wording": "Time to restore critical operations",
+     "type": "choice",
+     "choices": [
+      "unknown",
+      "0-12h",
+      "12-24h",
+      ">24h"
+     ]
+    },
+    {
+     "q": "14a",
+     "field": "vendor_security_policies",
+     "wording": "Written vendor security policies",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14b",
+     "field": "vendor_access_review",
+     "wording": "Periodic review of vendor access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14c",
+     "field": "vendor_access_revocation",
+     "wording": "Prompt revocation of vendor access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14d",
+     "field": "vendor_access_logging",
+     "wording": "Logging/monitoring of vendor access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14e",
+     "field": "vendor_insurance_required",
+     "wording": "Vendors must carry E&O/cyber insurance",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14f",
+     "field": "vendor_indemnity",
+     "wording": "Hold harmless/indemnity in vendor contracts",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "outsourced_services",
+     "wording": "Outsourced: backup, payment processing, data center hosting, physical security, IT infrastructure, software dev, IT security, marketing, web hosting, data processing (+provider names)",
+     "type": "multi_choice",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "travelers_14103",
+   "carrier": "Travelers",
+   "title": "CyberRisk Short Form Application",
+   "form_number": "CYB-14103",
+   "edition": "01-19",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14103.pdf/bfaccd3063c911ee82fddeb19c93b21f",
+   "other_urls": [],
+   "local_file": "forms-private/travelers-CYB-14103-cyberrisk-short-form.pdf",
+   "fillable_acroform": true,
+   "pages": 3,
+   "transcribed": "full",
+   "notes": "Only for revenue <= $50M and assets <= $500M. Best fit for SMBs.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "year_established",
+     "wording": "Year established",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "naics",
+     "wording": "NAICS",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "total_assets",
+     "wording": "Total assets",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "revenue_last_fy",
+     "wording": "Annual revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "entity_type",
+     "wording": "Entity type",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "1a",
+     "field": "firewall",
+     "wording": "Active firewall",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1b",
+     "field": "antivirus",
+     "wording": "Active AV",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1c",
+     "field": "patch_process",
+     "wording": "Regular patch process",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1d",
+     "field": "backups_exist",
+     "wording": "Backup and recovery procedures",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1e",
+     "field": "incident_response_plan",
+     "wording": "IR plan",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1f",
+     "field": "bcp_drp_plan",
+     "wording": "DR/BC plan",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1g",
+     "field": "media_content_controls",
+     "wording": "Controls to ensure media/website content lawful",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1h",
+     "field": "vendor_security_requirements",
+     "wording": "Service providers must demonstrate network security controls",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "1i",
+     "field": "mfa_email_and_sensitive_remote",
+     "wording": "MFA for remote access to email and bulk-sensitive systems",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "pci_compliant",
+     "wording": "PCI-DSS compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "hipaa_compliant",
+     "wording": "HIPAA compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "encryption_at_rest",
+     "wording": "Encrypts at rest",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4b",
+     "field": "encryption_in_transit",
+     "wording": "Encrypts in transit",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4c",
+     "field": "encryption_mobile",
+     "wording": "Encrypts mobile",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4d",
+     "field": "encryption_employee_devices",
+     "wording": "Encrypts employee-owned",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4e",
+     "field": "encryption_third_party",
+     "wording": "Encrypts at third party",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "5a",
+     "field": "cyber_incident_3y",
+     "wording": "Disruption, breach or extortion in past 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5b",
+     "field": "claims_3y",
+     "wording": "Complaints/claims/litigation (data protection, IP, defamation, privacy, DoS, malware, etc.) in 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6",
+     "field": "known_circumstances",
+     "wording": "Aware of circumstance that could give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7",
+     "field": "coverage_limits_requested",
+     "wording": "Aggregate limit, retention, effective date requested",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "8",
+     "field": "cyber_current_coverage",
+     "wording": "Currently purchases CyberRisk? expiring carrier/limit/first purchased",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "travelers_14203",
+   "carrier": "Travelers",
+   "title": "CyberRisk Short Form Renewal Application",
+   "form_number": "CYB-14203",
+   "edition": "Rev. 03-19",
+   "kind": "renewal",
+   "access": "public",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14203.pdf/ae74d9ea63c911eea2fad22664723407",
+   "other_urls": [
+    "Long renewal CYB-14202: https://asset.trvstatic.com/download/assets/cyb-14202.pdf/ae2148d463c911ee959276f195a9a139 (not transcribed)",
+    "Community assoc renewal CYB-14204 (not transcribed)"
+   ],
+   "local_file": "forms-private/travelers-CYB-14203-short-form-renewal.pdf",
+   "fillable_acroform": true,
+   "pages": 3,
+   "transcribed": "full",
+   "notes": "Same underwriting questions as CYB-14103 minus loss history; adds expiring policy number and change-request questions.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "expiring_policy_number",
+     "wording": "Expiring policy number",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "year_established",
+     "wording": "Year established",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "naics",
+     "wording": "NAICS",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "total_assets",
+     "wording": "Total assets",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "revenue_last_fy",
+     "wording": "Annual revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "entity_type",
+     "wording": "Entity type",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "coverage_limits_requested",
+     "wording": "Desired changes to expiring limits/retentions",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "known_circumstances",
+     "wording": "(Increased limits only) aware of circumstances that could give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3a",
+     "field": "firewall",
+     "wording": "Firewall",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "antivirus",
+     "wording": "AV",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3c",
+     "field": "patch_process",
+     "wording": "Patch process",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3d",
+     "field": "backups_exist",
+     "wording": "Backup/recovery",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3e",
+     "field": "incident_response_plan",
+     "wording": "IR plan",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3f",
+     "field": "bcp_drp_plan",
+     "wording": "DR/BC plan",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3g",
+     "field": "media_content_controls",
+     "wording": "Media content controls",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3h",
+     "field": "vendor_security_requirements",
+     "wording": "Vendor security requirements",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3i",
+     "field": "mfa_email_and_sensitive_remote",
+     "wording": "MFA remote email/sensitive systems",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "pci_compliant",
+     "wording": "PCI-DSS compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "hipaa_compliant",
+     "wording": "HIPAA compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "encryption_at_rest",
+     "wording": "Encrypt at rest",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "encryption_in_transit",
+     "wording": "Encrypt in transit",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6c",
+     "field": "encryption_mobile",
+     "wording": "Encrypt mobile",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6d",
+     "field": "encryption_employee_devices",
+     "wording": "Encrypt employee devices",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6e",
+     "field": "encryption_third_party",
+     "wording": "Encrypt at third party",
+     "type": "yes_no_na",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "travelers_14306",
+   "carrier": "Travelers",
+   "title": "Multi-Factor Authentication Supplement",
+   "form_number": "CYB-14306",
+   "edition": "Rev. 03-23",
+   "kind": "supplemental_mfa",
+   "access": "public",
+   "url": "https://asset.trvstatic.com/download/assets/cyb-14306.pdf/b75b6ef263c911eebdf746949fd95a9b",
+   "other_urls": [],
+   "local_file": "forms-private/travelers-CYB-14306-mfa-supplement.pdf",
+   "fillable_acroform": true,
+   "pages": 3,
+   "transcribed": "full",
+   "notes": "The standard MFA attestation; other carriers' MFA questions are subsets of this.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Websites",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "mfa_email",
+     "wording": "MFA for all employees accessing email via web/cloud",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "mfa_remote_access",
+     "wording": "MFA for all remote network access (employees, contractors, 3rd parties)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3a",
+     "field": "mfa_directory_admin",
+     "wording": "MFA internal+remote admin to directory services",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "mfa_backup_admin",
+     "wording": "MFA admin access to backup environments",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3c",
+     "field": "mfa_network_infra_admin",
+     "wording": "MFA admin access to firewalls/routers/switches",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3d",
+     "field": "mfa_endpoint_admin",
+     "wording": "MFA admin access to endpoints/servers",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "form_signed_with_it_security",
+     "wording": "Signer completed with assistance of person in charge of IT security",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "beazley_f00863",
+   "carrier": "Beazley",
+   "title": "Cyber Insurance Application (revenue below $250M)",
+   "form_number": "F00863",
+   "edition": "04/2023",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://www.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_below_250m.pdf",
+   "other_urls": [
+    "https://www.beazley.com/globalassets/product-documents/application/beazley-bbr-renewal-application-form.pdf (renewal, not transcribed)",
+    "https://www.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_above_250m.pdf (not transcribed)",
+    "https://beazley.com/globalassets/product-documents/app-form/beazley-cyber-insurance-application-long-sub-20m.pdf (not transcribed)",
+    "https://forms.beazley.com/en-ca/products/small-business-solutions-canada-english/bbr-cyber-small-businesses (online flow, Canada)"
+   ],
+   "local_file": "forms-private/beazley-F00863-0423-cyber-application-below-250m.pdf",
+   "fillable_acroform": true,
+   "pages": 7,
+   "transcribed": "full (pp 4-7 are additional-disclosure/signature pages)",
+   "notes": "Beazley's US small business flow is via the broker portal (myBeazley) per press; this PDF is the public application. Questions 12-13 only for revenue > $35M.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Full name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "HQ address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "business_description",
+     "wording": "Business description",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "naics",
+     "wording": "NAICS",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Website URLs",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "employee_count",
+     "wording": "Employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "revenue_last_fy",
+     "wording": "Total revenue most recent FY",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "revenue_current_fy",
+     "wording": "Total revenue current FY (projected)",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "pct_revenue_foreign",
+     "wording": "Revenue-generating operations outside domiciled country (percentage)",
+     "type": "percent",
+     "choices": null,
+     "original_field": "revenue_outside_us"
+    },
+    {
+     "q": "3",
+     "field": "security_contact",
+     "wording": "Cybersecurity point of contact name/title/email/phone",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "restricted_industry_activities",
+     "wording": "Adult/gambling/cannabis; crypto/payment processing/debt collection; data hosting/MSP/aggregator; managed care",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "mfa_remote_access",
+     "wording": "MFA for remote access (cloud and on-prem, incl VPN)",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "6",
+     "field": "mfa_email",
+     "wording": "MFA for web-based email",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "7",
+     "field": "email_security_controls",
+     "wording": "Incoming email controls: malicious attachments / malicious links / tag external",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "8",
+     "field": "phishing_training_frequency",
+     "wording": "Interactive phishing training frequency",
+     "type": "choice",
+     "choices": [
+      "never",
+      "annually",
+      "2x+/yr"
+     ]
+    },
+    {
+     "q": "9",
+     "field": "antivirus",
+     "wording": "All devices protected by AV/anti-malware/endpoint software",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10",
+     "field": "backup_frequency",
+     "wording": "Regularly back up critical data",
+     "type": "choice",
+     "choices": [
+      "no",
+      "at least monthly",
+      "weekly or daily"
+     ]
+    },
+    {
+     "q": "11",
+     "field": "patch_process",
+     "wording": "Critical patches on internet-facing systems (you or outsourced)",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "patch_internet_facing"
+    },
+    {
+     "q": "12",
+     "field": "m365_defender_equiv",
+     "wording": "Microsoft 365 Defender add-on or equivalent with threat hunting (rev >$35M)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "13",
+     "field": "macros_disabled",
+     "wording": "Disable macros by default (rev >$35M)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14",
+     "field": "edr_product",
+     "wording": "EPP / EDR / MDR solutions and vendors",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "hardened_baseline",
+     "wording": "Hardened baseline config on substantially all devices",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "16",
+     "field": "backup_cloud_sync",
+     "wording": "If cloud backup, is it a syncing service (Dropbox/OneDrive etc.)",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "17",
+     "field": "incident_response_plan",
+     "wording": "IR plan for intrusions/malware",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "18a",
+     "field": "media_legal_review",
+     "wording": "Formal screening of published material for IP/privacy",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "18b",
+     "field": "media_attorney_review",
+     "wording": "Reviews supervised by attorney",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "19",
+     "field": "media_takedown_procedure",
+     "wording": "Notice and take-down procedures",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "20",
+     "field": "fundstransfer_training",
+     "wording": "Staff who disburse funds get anti-fraud/social-engineering training annually",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "21",
+     "field": "vendor_bank_change_verify",
+     "wording": "Out-of-band confirmation of vendor bank detail changes",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "22",
+     "field": "mna_12m",
+     "wording": "Merger/acquisition/consolidation in past 12 months",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "p4-5",
+     "field": "cyber_incident_3y",
+     "wording": "Prior claims & circumstances (Beazley pages 4-5, wording not captured in full)",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "beazley_f00659",
+   "carrier": "Beazley",
+   "title": "Beazley Breach Response Short Form Application",
+   "form_number": "F00659",
+   "edition": "11/2017",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley-bbr-shortform-application.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/beazley-F00659-112017-bbr-short-form.pdf",
+   "fillable_acroform": true,
+   "pages": 5,
+   "transcribed": "partial (pp 1-3)",
+   "notes": "Legacy 2017 form, likely superseded by F00863. Included for the older-style question wording.",
+   "questions": [
+    {
+     "q": "hdr",
+     "field": "applicant_name",
+     "wording": "Full name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "applicant_address",
+     "wording": "Mailing address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "state_of_incorporation",
+     "wording": "State of incorporation",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "employee_count",
+     "wording": "Employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "year_established",
+     "wording": "Date established",
+     "type": "date",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "website_domains",
+     "wording": "Websites",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "security_contact",
+     "wording": "Authorized officer; breach response contact",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "business_description",
+     "wording": "Business description",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "hdr",
+     "field": "restricted_industry_activities",
+     "wording": "Provides data processing/storage/hosting to third parties",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_data_hosting_third_parties"
+    },
+    {
+     "q": "rev",
+     "field": "revenue_last_fy",
+     "wording": "Revenue most recent 12 months / previous / next year; US and non-US",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "rev",
+     "field": "pct_revenue_b2b",
+     "wording": "% B2B",
+     "type": "percent",
+     "choices": null
+    },
+    {
+     "q": "rev",
+     "field": "pct_revenue_b2c",
+     "wording": "% direct to consumer",
+     "type": "percent",
+     "choices": null
+    },
+    {
+     "q": "a",
+     "field": "business_change_12m",
+     "wording": "Significant changes in nature/size of business",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "b",
+     "field": "mna_12m",
+     "wording": "Merger/acquisition within 12 months or contemplated",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "c",
+     "field": "written_security_policies",
+     "wording": "Written computer/info systems policies employees must follow",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "d",
+     "field": "firewall",
+     "wording": "Commercial firewall",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "d",
+     "field": "antivirus",
+     "wording": "Commercial AV",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "e",
+     "field": "offboarding_access_termination",
+     "wording": "Terminate access on exit",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "f",
+     "field": "collects_card_data",
+     "wording": "Accepts credit cards",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "f",
+     "field": "pct_revenue_card",
+     "wording": "% revenue from cards",
+     "type": "percent",
+     "choices": null
+    },
+    {
+     "q": "f",
+     "field": "pci_compliant",
+     "wording": "Compliant with applicable data security standards (PCI)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "g",
+     "field": "encryption_policy",
+     "wording": "Policies on encryption of internal and external communication",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "g",
+     "field": "encryption_endpoints",
+     "wording": "Encrypts data on laptops/portable media",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "encryption_laptops"
+    },
+    {
+     "q": "h",
+     "field": "backup_media_type",
+     "wording": "Backup format: tape/online/other",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "h",
+     "field": "backup_encrypted",
+     "wording": "Backup media encrypted",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "h",
+     "field": "backup_offsite_secured",
+     "wording": "Backup media offsite with secure transport/storage",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "m",
+     "field": "media_activities",
+     "wording": "Media activities (TV, radio, print, website, social etc.)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "m",
+     "field": "media_legal_review",
+     "wording": "Formal review of published material",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "atbay_app_0626",
+   "carrier": "At-Bay",
+   "title": "Cyber Insurance Application",
+   "form_number": "AB-CYB-APP",
+   "edition": "06/2026",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://www.at-bay.com/wp-content/uploads/2023/09/AB-CYB-APP-_-Cyber-Insurance-Application-_-Ed.06.2026-.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/at-bay-AB-CYB-APP-0626-cyber-application.pdf",
+   "fillable_acroform": true,
+   "pages": 15,
+   "transcribed": "full",
+   "notes": "Newest form found (June 2026). Policy form AB-CYB-001.2 Ed.08/2023. At-Bay's main flow is an online/broker quote; scanning (Stance) pre-fills some answers. Restricted: gambling, adult, cannabis.",
+   "questions": [
+    {
+     "q": "01",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "industry",
+     "wording": "Primary industry",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "website_domains",
+     "wording": "Website/domains incl email domains",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "revenue_last_fy",
+     "wording": "Prior FY gross revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "employee_count",
+     "wording": "Employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "02",
+     "field": "pct_revenue_online",
+     "wording": "% revenue ecommerce / online advertising",
+     "type": "percent",
+     "choices": null,
+     "original_field": "pct_revenue_online"
+    },
+    {
+     "q": "03",
+     "field": "pii_record_count",
+     "wording": "Number of individuals whose sensitive info is stored/processed",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "04",
+     "field": "pii_record_types",
+     "wording": "Types: financial account, payment card, PHI, credentials",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "05",
+     "field": "encryption_at_rest",
+     "wording": "Encrypt data on databases/servers",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "06",
+     "field": "written_data_policies",
+     "wording": "Written policies/frameworks for storing/securing/transferring sensitive info",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "07",
+     "field": "hipaa_compliant",
+     "wording": "Confirmed HIPAA compliance",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "08",
+     "field": "pci_compliant",
+     "wording": "Confirmed PCI-DSS compliance",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "09",
+     "field": "pci_level",
+     "wording": "PCI level",
+     "type": "choice",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "N/A"
+     ]
+    },
+    {
+     "q": "10",
+     "field": "outsource_payment_processing",
+     "wording": "Fully outsource card processing",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "dual_approval_wire",
+     "wording": "Wires > $25,000 authorized by 2+ employees",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "security_training_annual",
+     "wording": "Network security training for all employees (phishing)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "13",
+     "field": "backups_exist",
+     "wording": "Procedures/tools to back up and restore",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "14",
+     "field": "backup_offline",
+     "wording": "Offline backups or cloud provider backups",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "backup_storage_method",
+     "wording": "How backups stored (air-gapped, no separation, cloud sync, dedicated cloud) + vendors",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "16",
+     "field": "backup_immutable",
+     "wording": "Critical backups immutable",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "17",
+     "field": "bcp_drp_tested",
+     "wording": "BC/DR plan tested in last year",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "18",
+     "field": "security_controls_list",
+     "wording": "Controls used: AV, DLP, IDS/IPS, MFA, pen tests",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "19",
+     "field": "mfa_email",
+     "wording": "MFA on all email access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "20",
+     "field": "mfa_remote_access",
+     "wording": "MFA on all remote access incl VPN",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "21",
+     "field": "vpn_used",
+     "wording": "Uses VPN",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "22",
+     "field": "vpn_hosting",
+     "wording": "VPN hosting cloud/on-prem/hybrid",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "23",
+     "field": "vpn_vendor",
+     "wording": "VPN products used (list of ~18 vendors)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "24",
+     "field": "msp_used",
+     "wording": "Uses MSP (+names)",
+     "type": "yes_no_unknown",
+     "choices": null
+    },
+    {
+     "q": "25",
+     "field": "email_security_gateway",
+     "wording": "Inbound email security product (SEG vendor list)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "26",
+     "field": "edr_product",
+     "wording": "EDR product (vendor list)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "27",
+     "field": "edr_monitoring",
+     "wording": "How EDR managed (3rd party 24/7, in-house 24/7, in-house business hours, not monitored)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "28",
+     "field": "media_licensed_content",
+     "wording": "Posts content under third-party license",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "29",
+     "field": "media_legal_review",
+     "wording": "Legal review of content before publishing",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "30",
+     "field": "cyber_incident_3y",
+     "wording": "Cyber event/loss/claim > $10,000 in last 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "31",
+     "field": "known_circumstances",
+     "wording": "Aware of circumstances that could give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "sig",
+     "field": "security_contact",
+     "wording": "Security contact(s) name/email/phone (required: 1)",
+     "type": "text",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "atbay_rsa_0626",
+   "carrier": "At-Bay",
+   "title": "Cyber Ransomware Supplemental Application (for >$100M revenue accounts)",
+   "form_number": "AB-CYB-RSA",
+   "edition": "06/2026",
+   "kind": "supplemental_ransomware",
+   "access": "public",
+   "url": "https://www.at-bay.com/applications/cyber-ransomware-supplemental-for-100m-revenue-accounts/ab-cyb-rws-_-ransomware-supplemental-application/",
+   "other_urls": [],
+   "local_file": "forms-private/at-bay-AB-CYB-RSA-0626-ransomware-supplemental.pdf",
+   "fillable_acroform": true,
+   "pages": 9,
+   "transcribed": "full",
+   "notes": "Per its URL, for >$100M accounts; useful as the deepest question set. May not be required for SMB.",
+   "questions": [
+    {
+     "q": "01",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "website_domains",
+     "wording": "Websites/domains",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "01",
+     "field": "revenue_last_fy",
+     "wording": "Prior FY revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "02",
+     "field": "it_management",
+     "wording": "Who manages IT (internal, MSP/MSSP, none, other)",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "03",
+     "field": "security_management",
+     "wording": "Who manages IT security; 24/7 monitoring; MDR vendor",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "04",
+     "field": "outsourced_security_functions",
+     "wording": "Functions outsourced: endpoint, monitoring, IR, vuln mgmt, IAM, email security",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "05",
+     "field": "it_architecture",
+     "wording": "IT architecture on-prem / hybrid / cloud native",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "06",
+     "field": "patch_process",
+     "wording": "Patch management: none / ad hoc / manual scheduled / automated",
+     "type": "choice",
+     "choices": null,
+     "original_field": "patch_management_maturity"
+    },
+    {
+     "q": "07",
+     "field": "patch_critical_timeframe",
+     "wording": "Time to install critical/high patches",
+     "type": "choice",
+     "choices": [
+      "continuous",
+      "1 week",
+      "1 month",
+      ">1 month"
+     ]
+    },
+    {
+     "q": "08",
+     "field": "siem",
+     "wording": "SIEM and % of critical assets ingested",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "09",
+     "field": "sso_idp",
+     "wording": "Identity provider/SSO",
+     "type": "choice",
+     "choices": [
+      "yes",
+      "no",
+      "partially"
+     ]
+    },
+    {
+     "q": "10",
+     "field": "mfa_scope",
+     "wording": "Where MFA deployed: remote, email, critical assets, privileged, contractors, sensitive apps",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "workstation_admin_rights",
+     "wording": "Control of local admin on workstations",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "pam",
+     "wording": "Privileged Access Management usage",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "13",
+     "field": "network_security_tech",
+     "wording": "Firewall, IDS/IPS, web gateway, other + vendors",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "14",
+     "field": "edr_product",
+     "wording": "Endpoint security products (~20 vendors)",
+     "type": "multi_choice",
+     "choices": null,
+     "original_field": "endpoint_vendor"
+    },
+    {
+     "q": "15",
+     "field": "edr_coverage",
+     "wording": "Deployment extent of endpoint security",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "16",
+     "field": "eol_software",
+     "wording": "End-of-life hardware/software status",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "17",
+     "field": "remote_access_methods",
+     "wording": "Remote access: RDP, VPN (+hosting), RMM, SASE/ZTNA, other",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "18",
+     "field": "ot_usage",
+     "wording": "Operational technology usage / segmentation",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "19",
+     "field": "ot_remote_access",
+     "wording": "Internet remote access to OT and MFA",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "sig",
+     "field": "security_contact",
+     "wording": "Security contact",
+     "type": "text",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "corvus_smart_v32",
+   "carrier": "Corvus (Travelers)",
+   "title": "Smart Cyber Insurance Application",
+   "form_number": "Version 3.2",
+   "edition": "09/2024",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://help.corvusinsurance.com/hubfs/Corvus%20Smart%20Cyber%20Application.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/corvus-smart-cyber-application-v3.2-0924.pdf",
+   "fillable_acroform": true,
+   "pages": 6,
+   "transcribed": "full",
+   "notes": "Corvus is a Travelers company; the Travelers 'Corvus' quote flow is online-first.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Company name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "3a",
+     "field": "website_domains",
+     "wording": "Primary website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "website_domains_additional",
+     "wording": "Additional websites",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "industry",
+     "wording": "Nature of business",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "5a",
+     "field": "revenue_last_fy",
+     "wording": "Current gross annual revenue (previous 12 months)",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "5b",
+     "field": "revenue_next_12m",
+     "wording": "Projected revenue next 12 months",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "6",
+     "field": "subsidiaries_list",
+     "wording": "Subsidiaries to cover (+org chart)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7",
+     "field": "pii_record_count",
+     "wording": "Estimated unique PII records incl third-party stored",
+     "type": "choice",
+     "choices": [
+      "0-250k",
+      "250k-500k",
+      "500k-1M",
+      "1-2.5M",
+      "2.5-5M",
+      "5-10M",
+      ">10M"
+     ]
+    },
+    {
+     "q": "8",
+     "field": "biometric_data",
+     "wording": "Collects biometric data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "9",
+     "field": "email_filtering",
+     "wording": "Email filtering",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "9b",
+     "field": "email_security_gateway",
+     "wording": "Advanced email security with URL/attachment sandboxing",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10",
+     "field": "backups_exist",
+     "wording": "Backup solution",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10",
+     "field": "backup_frequency",
+     "wording": "Frequency",
+     "type": "choice",
+     "choices": [
+      "continuous",
+      "daily",
+      "weekly",
+      "monthly"
+     ]
+    },
+    {
+     "q": "10b",
+     "field": "backup_controls",
+     "wording": "Segmented, offline/air-gapped, cloud, not domain-joined, immutable, unique credentials, MFA, multi-location",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "11a",
+     "field": "mfa_remote_access",
+     "wording": "MFA all remote access",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "11b",
+     "field": "mfa_privileged",
+     "wording": "MFA privileged accounts",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "11c",
+     "field": "mfa_email",
+     "wording": "MFA email (webmail, apps, non-corp devices)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "11d",
+     "field": "mfa_critical_apps",
+     "wording": "MFA all critical applications",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "privileged_access_control",
+     "wording": "Separate admin accounts, password vault, no local admin rights, unique local admin",
+     "type": "multi_choice",
+     "choices": null,
+     "original_field": "privileged_account_controls"
+    },
+    {
+     "q": "13",
+     "field": "edr_product",
+     "wording": "NGAV / EDR / MDR / XDR + product",
+     "type": "multi_choice",
+     "choices": null,
+     "original_field": "endpoint_security_types"
+    },
+    {
+     "q": "14",
+     "field": "data_access_controls",
+     "wording": "Least privilege, segmentation, logging, MFA to sensitive data, encryption at rest/in transit",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "bcp_drp_plan",
+     "wording": "BCP/DRP in place",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "bcp_drp_tested",
+     "wording": "Tested last 12 months",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "16",
+     "field": "ids_ips",
+     "wording": "IDS/IPS",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "17",
+     "field": "pen_test_annual",
+     "wording": "Annual penetration test",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "18",
+     "field": "security_training_annual",
+     "wording": "Annual security/phishing training for all",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "19",
+     "field": "fundstransfer_oob_verify",
+     "wording": "Verify funds-transfer/payment change requests via separate channel",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "20",
+     "field": "media_rights_obtained",
+     "wording": "Obtains rights/licenses for third-party multimedia",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "21",
+     "field": "pci_compliant",
+     "wording": "PCI compliant (or outsourced processor)",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "22",
+     "field": "cyber_incident_3y",
+     "wording": "Cyber/privacy incident or multimedia claim in 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "23",
+     "field": "known_circumstances",
+     "wording": "Knowledge of breach/incident that may give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "24",
+     "field": "network_outage_6h",
+     "wording": "Unscheduled network outage > 6 hours in 3 years",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "corvus_rsa_0722",
+   "carrier": "Corvus (Travelers)",
+   "title": "Ransomware Supplemental Application",
+   "form_number": "(none shown)",
+   "edition": "07/31/22 per filename (PDF copy via Alliant)",
+   "kind": "supplemental_ransomware",
+   "access": "public (broker-hosted copy)",
+   "url": "https://alliant.com/media/3anac2cr/corvus-ransomware-supplemental-application_-073122.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/corvus-ransomware-supplemental-073122.pdf",
+   "fillable_acroform": true,
+   "pages": 7,
+   "transcribed": "sections 1-5c (remaining endpoint list/network pages not read)",
+   "notes": "Corvus's own current copy not located; 2022 broker copy used.",
+   "questions": [
+    {
+     "q": "1a",
+     "field": "applicant_name",
+     "wording": "Company name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1b",
+     "field": "employee_count",
+     "wording": "Employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1c",
+     "field": "cloud_infra_platforms",
+     "wording": "Cloud platforms: Azure/AWS/GCP/none/other",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "1d",
+     "field": "it_management",
+     "wording": "IT/security managed by internal / MSP / MSSP / MDR / none",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "2a",
+     "field": "mfa_email",
+     "wording": "MFA for email all employees",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2b",
+     "field": "email_security_vendor",
+     "wording": "Email security solution",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2c",
+     "field": "email_security_features",
+     "wording": "Spam/phishing, impersonation, attachment sandbox, URL sandbox, block executables, block macros",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "2d",
+     "field": "phishing_training_frequency",
+     "wording": "Phishing training frequency",
+     "type": "choice",
+     "choices": [
+      "ad hoc",
+      "quarterly",
+      "semi-annually",
+      "annually",
+      "never"
+     ]
+    },
+    {
+     "q": "3a",
+     "field": "backup_scope",
+     "wording": "Systems in backup strategy",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "backup_frequency",
+     "wording": "Backup frequency",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "3c",
+     "field": "backup_solution_types",
+     "wording": "Onsite software, offsite, BaaS, none",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "3d",
+     "field": "backup_controls",
+     "wording": "MFA to backup console/files, not domain joined, unique creds, segmented, immutable, offline",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "3e",
+     "field": "bcp_drp_plan",
+     "wording": "BCP/DRP",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3f",
+     "field": "backup_test_frequency",
+     "wording": "How often backups/DR tested",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "privileged_access_control",
+     "wording": "Privileged account controls incl MFA internal",
+     "type": "multi_choice",
+     "choices": null,
+     "original_field": "privileged_account_controls"
+    },
+    {
+     "q": "5a",
+     "field": "remote_access_methods",
+     "wording": "RDP, Citrix, VPN, remote software, none",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "5b",
+     "field": "mfa_remote_access",
+     "wording": "MFA all remote access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5c",
+     "field": "edr_product",
+     "wording": "Standard AV / NGAV / EDR products",
+     "type": "multi_choice",
+     "choices": null,
+     "original_field": "endpoint_security_types"
+    }
+   ]
+  },
+  {
+   "id": "hartford_cc_premier_ll",
+   "carrier": "The Hartford",
+   "title": "CyberChoice Premier Application (Lower Revenue)",
+   "form_number": "CB 00 H027 01 0618",
+   "edition": "06/2018",
+   "kind": "new_business",
+   "access": "public (Hartford-hosted cloudinary CDN, no AcroForm)",
+   "url": "https://hig-res.cloudinary.com/image/upload/cyber_choice_application_short.pdf",
+   "other_urls": [
+    "https://hig-res.cloudinary.com/image/upload/cyberchoice_secure_new_business_application.pdf (CyberChoice Secure, 2020, not transcribed)",
+    "https://hig-res.cloudinary.com/image/upload/cyber_choice_application.pdf (not transcribed)",
+    "https://www.thehartford.com/commercial-insurance-agents/quote-cyber (Pronto portal; <$50M revenue via portal)"
+   ],
+   "local_file": "forms-private/hartford-CB-00-H027-01-0618-cyberchoice-premier-lower-revenue.pdf",
+   "fillable_acroform": false,
+   "pages": 5,
+   "transcribed": "full",
+   "notes": "2018 edition; newer CyberChoice application exists (Hartford says the app is linked from its product page, URL not confirmed). Small-business (BOP) cyber is via ICON/Pronto online flow.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Applicant company",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "industry",
+     "wording": "Nature of business and SIC/NAICS",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "cyber_current_coverage",
+     "wording": "Cyber currently purchased? date first purchased, limits, retention, carrier, premium",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3a",
+     "field": "subsidiaries_list",
+     "wording": "Subsidiaries (name, nature, date, ownership %)",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "total_assets",
+     "wording": "Total assets (last two FYs)",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "3b",
+     "field": "revenue_last_fy",
+     "wording": "US and foreign revenues (last two FYs)",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "3c",
+     "field": "employee_count",
+     "wording": "Current employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "3d",
+     "field": "mna_12m",
+     "wording": "Merger/acquisition/asset sale past 24 months or next 12",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "known_circumstances",
+     "wording": "Knowledge of any matter that may give rise to cyber claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4b",
+     "field": "known_circumstances",
+     "wording": "If currently insured, facts/claims that could have been reported",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "prior_incidents_reportable"
+    },
+    {
+     "q": "4c",
+     "field": "cyber_incident_3y",
+     "wording": "If not insured, facts/claims that would have been reportable",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4d",
+     "field": "restricted_industry_activities",
+     "wording": "Crypto offerings/mining/trading/exchange/storage",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "biz_crypto"
+    },
+    {
+     "q": "4e",
+     "field": "pii_record_count",
+     "wording": "People whose NPI is handled",
+     "type": "choice",
+     "choices": [
+      "<50k",
+      "51k-100k",
+      "100k-1M",
+      "1M-5M",
+      ">5M"
+     ]
+    },
+    {
+     "q": "4f",
+     "field": "backups_offline_weekly",
+     "wording": "Regular backups of critical data, recent backups offline and isolated",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "backups_offline_isolated"
+    },
+    {
+     "q": "4g",
+     "field": "patch_frequency",
+     "wording": "Frequency of security patches",
+     "type": "choice",
+     "choices": [
+      "immediately",
+      "weekly",
+      "monthly",
+      "yearly",
+      "never"
+     ]
+    },
+    {
+     "q": "4h",
+     "field": "security_tools_basic",
+     "wording": "Firewalls, AV, passwords/authentication",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4i",
+     "field": "encryption_endpoints",
+     "wording": "Encrypts all info leaving physical control (strong encryption)",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "encryption_portable"
+    },
+    {
+     "q": "4j",
+     "field": "media_editorial_policy",
+     "wording": "Written editorial policies & IP review (media only)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4k",
+     "field": "media_trademark_screening",
+     "wording": "Trademarks acquired in 3 years; screened",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4l",
+     "field": "media_allegation_response",
+     "wording": "Formal policy for allegations of libel/infringement",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "hartford_cc_ransomware",
+   "carrier": "The Hartford",
+   "title": "CyberChoice Supplemental Ransomware Application",
+   "form_number": "(not shown)",
+   "edition": "unknown",
+   "kind": "supplemental_ransomware",
+   "access": "public (Hartford-hosted)",
+   "url": "https://hig-res.cloudinary.com/image/upload/ransomware_supplemental_application.pdf",
+   "other_urls": [
+    "https://hig-res.cloudinary.com/image/upload/cyberchoice_supplemental_ransomware_application.pdf"
+   ],
+   "local_file": "forms-private/hartford-cyberchoice-ransomware-supplemental.pdf",
+   "fillable_acroform": true,
+   "pages": 2,
+   "transcribed": "questions only; dropdown choice lists garbled by text extraction",
+   "notes": "Required for $50-250M revenue accounts per Hartford. All answers are dropdowns ('Choose an item'); exact choice sets need AcroForm field extraction (no tool installed).",
+   "questions": [
+    {
+     "q": "1",
+     "field": "email_filtering",
+     "wording": "Type of email filtering (spam, malicious content, both, none)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "email_malicious_handling",
+     "wording": "How suspected malicious email is handled (quarantine, sandbox, end-user alert)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "email_authentication_protocols",
+     "wording": "SPF / DKIM / DMARC",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "web_filtering",
+     "wording": "Web filtering type (DNS, network, host)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "remote_access_methods",
+     "wording": "How users access network remotely",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "6",
+     "field": "remote_access_control",
+     "wording": "How remote access controlled",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "7",
+     "field": "rdp_protection",
+     "wording": "How RDP protected (VPN, NLA, MFA, IP allowlist, exposed)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "8",
+     "field": "o365_security_addons",
+     "wording": "Office 365 security add-ons / MFA",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "9",
+     "field": "phishing_training_frequency",
+     "wording": "Anti-phishing training frequency",
+     "type": "choice",
+     "choices": [
+      "none",
+      "annually",
+      "quarterly",
+      "monthly"
+     ]
+    },
+    {
+     "q": "10",
+     "field": "access_control_model",
+     "wording": "How access controlled across network (least privilege, segregation)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "privileged_access_control",
+     "wording": "How privileged access controlled (PAM, MFA)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "edr_product",
+     "wording": "EDR solution used (22 vendors / none)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "13",
+     "field": "eol_software",
+     "wording": "Extent of unsupported systems/applications",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "14",
+     "field": "open_port_hygiene",
+     "wording": "Open port hygiene / scans",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "15",
+     "field": "msp_access_control",
+     "wording": "How MSP access controlled",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "16",
+     "field": "patch_process",
+     "wording": "Patch management procedure",
+     "type": "choice",
+     "choices": null,
+     "original_field": "patch_management_maturity"
+    },
+    {
+     "q": "17",
+     "field": "logging_monitoring",
+     "wording": "Security monitoring and logging extent (SIEM, SOC)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R2a",
+     "field": "bi_impact_hours",
+     "wording": "How quickly operations impacted if core network infected",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R2b",
+     "field": "recoverable_pct_from_backup",
+     "wording": "% of network recoverable from backup",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R2c",
+     "field": "network_redundancy_pct",
+     "wording": "Network redundancy %",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R2d",
+     "field": "rto_hours",
+     "wording": "Estimated hours to restore operations",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R3",
+     "field": "backup_controls",
+     "wording": "Backup procedure (encrypted, immutable, offline, air-gapped, cloud w/ MFA)",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "R4",
+     "field": "backup_frequency",
+     "wording": "Frequency of critical backups",
+     "type": "choice",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "tmhcc_teorna_2020",
+   "carrier": "Tokio Marine HCC",
+   "title": "TechGuard Cyber Liability Insurance Renewal Application",
+   "form_number": "TEO-RNA",
+   "edition": "5.2020",
+   "kind": "renewal",
+   "access": "public",
+   "url": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/TechGuard_Renewal-Application_712020.pdf",
+   "other_urls": [
+    "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cplg_teorna-082025.pdf (Aug 2025 TEO-RNA renewal; fetch blocked, not read)",
+    "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/ngprna-92024.pdf (NetGuard Plus renewal 9/2024)",
+    "Appetite sheets list cybersubmissions@tmhcc.com"
+   ],
+   "local_file": "forms-private/tmhcc-TEO-RNA-052020-techguard-renewal.pdf",
+   "fillable_acroform": true,
+   "pages": 12,
+   "transcribed": "pp 1-3 (sections 1-7a); remaining sections not read",
+   "notes": "Only renewal located publicly; new-business TechGuard app not found (TMHCC says 'available on our website'). Newer 8/2025 renewal URL exists but was not read.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "entity_type",
+     "wording": "Corporation/partnership/individual/other",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "2a",
+     "field": "mna_12m",
+     "wording": "Name change or merger past 12 months",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "name_or_merger_change_12m"
+    },
+    {
+     "q": "2b",
+     "field": "security_controls_changed_12m",
+     "wording": "Material changes in security controls",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2c",
+     "field": "mna_12m",
+     "wording": "Acquired subsidiaries in 12 months",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "subsidiaries_acquired_12m"
+    },
+    {
+     "q": "2d",
+     "field": "services_changed_12m",
+     "wording": "Changed nature of professional services",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "revenue_last_fy",
+     "wording": "Total gross revenues current/last FY",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "4a",
+     "field": "pii_record_count",
+     "wording": "Holds private/sensitive info; paper and electronic record counts",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "4b",
+     "field": "biometric_data",
+     "wording": "Collects biometric data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "4b",
+     "field": "biometric_legal_review",
+     "wording": "Reviewed biometric policies with attorney",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5a",
+     "field": "antivirus",
+     "wording": "Anti-virus and firewall",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "antivirus_firewall"
+    },
+    {
+     "q": "5b",
+     "field": "cloud_provider",
+     "wording": "Cloud provider for data (name)",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "5c",
+     "field": "encryption_at_rest",
+     "wording": "Encrypt all sensitive info on systems",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5c",
+     "field": "compensating_controls",
+     "wording": "If no: server segregation / role-based access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "mfa_remote_access",
+     "wording": "2FA remote access",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "mfa_email",
+     "wording": "2FA remote email",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6c",
+     "field": "edr_coverage",
+     "wording": "EDR or NGAV on all endpoints (+provider)",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "edr_deployed"
+    },
+    {
+     "q": "6d",
+     "field": "email_filtering_advanced",
+     "wording": "Email filtering beyond provider (+vendor)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6e",
+     "field": "backups_exist",
+     "wording": "Backup solution for critical data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6e1",
+     "field": "backup_frequency",
+     "wording": "Frequency",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "6e2",
+     "field": "backup_media_type",
+     "wording": "Backup type",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "6e3",
+     "field": "backup_vendor",
+     "wording": "Provider",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "6e4",
+     "field": "backup_segmented",
+     "wording": "Backup segregated/disconnected from network",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7a",
+     "field": "fundstransfer_training",
+     "wording": "Finance staff social-engineering training (+phishing simulation)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7b",
+     "field": "wire_transfer_controls",
+     "wording": "Wire transfers; request form, written authorization, separation of authority, callback to vendor, account change verification",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "rt_connector_v112",
+   "carrier": "RT Specialty (multi-carrier Connector portal)",
+   "title": "Connector Cyber Liability Application (small business up to $100M revenue)",
+   "form_number": "Version 1.12",
+   "edition": "08/2025",
+   "kind": "new_business",
+   "access": "public PDF; quoting portal is agent-only",
+   "url": "https://rtspecialty.com/wp-content/uploads/2025/09/RT-Connector-Cyber-Application-v1.12.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/rt-specialty-connector-cyber-application-v1.12.pdf",
+   "fillable_acroform": true,
+   "pages": 6,
+   "transcribed": "full",
+   "notes": "A wholesaler's single short app used across several carriers - the closest thing to a standard SMB form. Extra questions only if revenue >= $50M.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Named insured / DBA",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "website_domains",
+     "wording": "Primary website, email domain, additional sites",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "applicant_address",
+     "wording": "Street, city, state, zip, phone",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "cyber_current_coverage",
+     "wording": "Existing coverage: carrier, dates, limit, premium",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "industry",
+     "wording": "Industry",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "revenue_current_fy",
+     "wording": "Current FY projected revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "pii_record_count",
+     "wording": "Estimated unique PII/PHI/card records",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "restricted_industry_activities",
+     "wording": "Adult, cannabis, crypto, debt collection, gambling, MSP, remote network admin, payment processing",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "backups_offline_weekly",
+     "wording": "Backups of critical data at least weekly, protected/separate from production",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "mfa_email",
+     "wording": "MFA email",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "mfa_remote_access",
+     "wording": "MFA remote access employees and third parties",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "mfa_privileged",
+     "wording": "MFA internal privileged accounts",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "cyber_incident_3y",
+     "wording": "Cyber event/loss/claim in past 3 years (amount, details)",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "5",
+     "field": "known_circumstances",
+     "wording": "Aware of circumstances that could give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "6a",
+     "field": "revenue_last_fy",
+     "wording": "(>= $50M) Most recent FY revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "6b",
+     "field": "employee_count",
+     "wording": "(>= $50M) Employee count",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "6c",
+     "field": "msp_used",
+     "wording": "(>= $50M) Uses MSP",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7a",
+     "field": "fundstransfer_policies",
+     "wording": "(>= $50M) Formal secure fund-transfer policies, senior approval, verbal confirmation",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "7b",
+     "field": "fundstransfer_oob_verify",
+     "wording": "(>= $50M) Verify payment change requests via separate channel",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "8",
+     "field": "encryption_scope",
+     "wording": "(>= $50M) Encrypts devices/data/emails",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "9a",
+     "field": "media_rights_obtained",
+     "wording": "(>= $50M) Obtains rights for multimedia",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "9b",
+     "field": "media_complaints_3y",
+     "wording": "Complaints about content in 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "9c",
+     "field": "media_takedown_procedure",
+     "wording": "Procedures to remove infringing content",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "10",
+     "field": "pci_compliant",
+     "wording": "Accepts cards: PCI compliant or outsourced",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "biometric_data",
+     "wording": "Collects biometric data",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "11",
+     "field": "biometric_legal_review",
+     "wording": "Reviewed laws with attorney",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "12",
+     "field": "email_security_controls",
+     "wording": "Scans email for malicious attachments/links",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "email_malware_scanning"
+    },
+    {
+     "q": "13",
+     "field": "network_outage_6h",
+     "wording": "Unscheduled outage > 6 hours in 3 years",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "sig",
+     "field": "security_contact",
+     "wording": "IT security contact name/email/phone",
+     "type": "text",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "arch_netsafe2_2016",
+   "carrier": "Arch",
+   "title": "Application for Arch NetSafe 2.0 (Network Security & Privacy, Tech E&O, Media)",
+   "form_number": "00 NPL0151 00 07 16",
+   "edition": "07/16",
+   "kind": "new_business",
+   "access": "public",
+   "url": "https://insurance.archgroup.com/wp-content/uploads/sites/2/00NPL0151000716_Branded-CN-002.pdf",
+   "other_urls": [],
+   "local_file": "forms-private/arch-00NPL0151000716-netsafe-2.0-application.pdf",
+   "fillable_acroform": true,
+   "pages": 11,
+   "transcribed": "pp 1-3 only (11-page form)",
+   "notes": "2016 edition; likely outdated. Tech E&O/media heavy.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Name",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "applicant_address",
+     "wording": "Address",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "year_established",
+     "wording": "Date of formation",
+     "type": "date",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "website_domains",
+     "wording": "Website",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "business_description",
+     "wording": "Description of operations",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "subsidiaries_list",
+     "wording": "Subsidiaries/affiliates",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "employee_count",
+     "wording": "Employees",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "location_count",
+     "wording": "Branch offices and server locations",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "fin",
+     "field": "revenue_last_fy",
+     "wording": "Gross revenue past 12 months",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "fin",
+     "field": "revenue_next_12m",
+     "wording": "Projected revenue",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "fin",
+     "field": "pct_revenue_foreign",
+     "wording": "% outside US",
+     "type": "percent",
+     "choices": null
+    },
+    {
+     "q": "fin",
+     "field": "mna_12m",
+     "wording": "Merger/acquisition/change of control",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "c1",
+     "field": "pii_record_types",
+     "wording": "Private info types stored/processed with record counts: SSN, state ID, medical, financial, proprietary, 3rd-party confidential",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "c1",
+     "field": "pii_record_count",
+     "wording": "Records processed per year / stored at once",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "c2",
+     "field": "data_deletion_process",
+     "wording": "Process for deleting private info when not needed",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "c3a",
+     "field": "hipaa_compliant",
+     "wording": "HIPAA compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "c3b",
+     "field": "glba_compliant",
+     "wording": "GLBA compliant",
+     "type": "yes_no_na",
+     "choices": null
+    },
+    {
+     "q": "c4",
+     "field": "compliance_audit_owner",
+     "wording": "Who is responsible and what auditing for compliance",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "c5",
+     "field": "collects_card_data",
+     "wording": "Accept/store/process cards next 12 months",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "c5a",
+     "field": "pci_level",
+     "wording": "PCI level",
+     "type": "choice",
+     "choices": null
+    },
+    {
+     "q": "c5b",
+     "field": "pci_assessment_12m",
+     "wording": "QSA audit in last 12 months",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "c6",
+     "field": "card_txn_volume",
+     "wording": "Expected card transactions",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "c7",
+     "field": "card_numbers_stored",
+     "wording": "Card account numbers stored",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "n1",
+     "field": "outsourced_services",
+     "wording": "Providers: hosting, colo, MSSP, ASP, data storage, payroll, benefits, HR",
+     "type": "multi_choice",
+     "choices": null
+    },
+    {
+     "q": "n2",
+     "field": "data_sharing_agreements",
+     "wording": "Data sharing agreements with third parties",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "n2a",
+     "field": "vendor_security_requirements",
+     "wording": "Contracts require vendor controls as protective as yours",
+     "type": "yes_no",
+     "choices": null
+    },
+    {
+     "q": "n2b",
+     "field": "vendor_indemnity",
+     "wording": "Vendors must defend/indemnify",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  },
+  {
+   "id": "cna_databreach_smallbiz",
+   "carrier": "CNA",
+   "title": "Confidential Application for CNA Data Breach and Privacy Event Expense Insurance",
+   "form_number": "(not shown)",
+   "edition": "unknown (legacy)",
+   "kind": "new_business",
+   "access": "public (cna.com)",
+   "url": "https://www.cna.com/web/wcm/connect/46a07069-7aee-4721-a8bf-ebf3759e89ac/SmallBizAppDataBreach_CNA.pdf?fid",
+   "other_urls": [
+    "https://www.cna.com/sites/default/files/assets/46a07069-7aee-4721-a8bf-ebf3759e89ac/SmallBizAppDataBreach_CNA.pdf (301 redirects to above)",
+    "cyberintake@cna.com (claims intake, not underwriting)"
+   ],
+   "local_file": "forms-private/cna-SmallBizAppDataBreach.pdf",
+   "fillable_acroform": null,
+   "pages": 4,
+   "transcribed": "page 1-2 only",
+   "notes": "Legacy small-biz data-breach-expense product, not NetProtect 360. Applicant warrants it already implements risk-control questions. NetProtect 360 application not found.",
+   "questions": [
+    {
+     "q": "1",
+     "field": "applicant_name",
+     "wording": "Company, address, website, contact, agency",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "years_in_business",
+     "wording": "Number of years in business",
+     "type": "number",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "state_of_operation",
+     "wording": "State located",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "revenue_last_fy",
+     "wording": "Annual gross revenue current/next year",
+     "type": "currency",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "industry",
+     "wording": "Industry",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "desired_effective_date",
+     "wording": "Desired effective date",
+     "type": "date",
+     "choices": null
+    },
+    {
+     "q": "1",
+     "field": "cyber_current_coverage",
+     "wording": "Inception of first cyber policy; desired retro date",
+     "type": "date",
+     "choices": null
+    },
+    {
+     "q": "2",
+     "field": "coverage_limits_requested",
+     "wording": "Limit/retention selection",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "3",
+     "field": "payment_platform_vendor",
+     "wording": "Platform / outsourced services vendor (First Data, PayPal, other)",
+     "type": "text",
+     "choices": null
+    },
+    {
+     "q": "4",
+     "field": "claims_3y",
+     "wording": "Complaints/claims/litigation (privacy, identity theft, DoS etc.); how many in 5 years",
+     "type": "yes_no",
+     "choices": null,
+     "original_field": "claims_5y"
+    },
+    {
+     "q": "5",
+     "field": "known_circumstances",
+     "wording": "Aware of prior incident/circumstance that could give rise to claim",
+     "type": "yes_no",
+     "choices": null
+    }
+   ]
+  }
+ ]
+}
