@@ -26,7 +26,7 @@ import type { FormMap, Question } from '../types'
 import { check, fullAddress, s, state, text, yn } from './helpers'
 import {
   corvus_backup_controls, corvus_data_access_controls, corvus_email_security_vendor, corvus_file_level_encryption,
-  corvus_mdr_name, corvus_priv_controls,
+  corvus_mdr_name, corvus_media_rights, corvus_priv_controls,
 } from './corvus_shared'
 
 const YN = { yes: '0', no: '1' }
@@ -74,12 +74,6 @@ const corvus_pen_test_annual: Question = {
   id: 'corvus_pen_test_annual', section: 'devices', type: 'yesno',
   label: 'Is your network penetration-tested at least once a year?',
   help: 'A penetration test is a hired, authorised attempt to break in, done to find weaknesses before real attackers do. It is usually done by an outside firm.',
-}
-
-const corvus_media_rights: Question = {
-  id: 'corvus_media_rights', section: 'people', type: 'yesno_na',
-  label: 'When you publish images, music, video or text made by others, do you always get the rights or permission first?',
-  help: 'For example licences for stock photos or music, or written consent from people shown. "Not applicable" if you never publish material made by others.',
 }
 
 export const corvus_smart_v32: FormMap = {

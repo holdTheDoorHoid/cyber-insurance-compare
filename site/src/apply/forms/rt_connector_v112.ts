@@ -39,18 +39,13 @@
 import type { AnswerValue, FormMap, Question } from '../types'
 import { check, s, text, yn } from './helpers'
 import { bzl_known_circumstances_detail } from './beazley_shared'
+import { corvus_media_rights } from './corvus_shared'
 
 const rt_current_effective: Question = {
   id: 'rt_current_effective', section: 'history', type: 'date',
   label: 'Date the current cyber policy started',
   help: 'The effective date printed on the current policy’s declarations page.',
   showIf: { q: 'cyber_current_coverage', eq: 'yes' },
-}
-
-const rt_media_rights: Question = {
-  id: 'rt_media_rights', section: 'people', type: 'yesno_na',
-  label: 'When you publish images, music, video or text made by others, do you always get the rights, licences or consents first?',
-  help: 'For example licences for stock photos or music, or written consent from people shown. "Not applicable" if you never publish material made by others.',
 }
 
 const str = (v: AnswerValue | undefined): string => (Array.isArray(v) ? '' : String(v ?? ''))
@@ -150,7 +145,7 @@ export const rt_connector_v112: FormMap = {
       },
     },
     yn('If the Applicant uses multimedia material provided by others, do they always obtain the necessaryrights, licenses, releases, and consents prior to publishing?',
-      'rt_media_rights', { yes: 'No', no: 'Yes', na: 'NA' }),
+      'corvus_media_rights', { yes: 'No', no: 'Yes', na: 'NA' }),
     yn('Within the last 3 years has the applicant been subject to any complaints concerning the content ofits website, advertising materials, social media, or other publications?',
       'media_complaints_3y', { yes: 'No', no: 'Yes' }),
     yn('Does the applicant enforce procedures to remove content that may infringe or violate anyintellectual property or privacy right?',
@@ -200,7 +195,7 @@ export const rt_connector_v112: FormMap = {
     s('Cyber crime 7a', 'dual_approval_wire'),
     s('Cyber crime 7b', 'fundstransfer_oob_verify'),
     s('Encryption', 'encryption_endpoints', 'devices'), s('Encryption', 'encryption_at_rest', 'data'), s('Encryption', 'encryption_in_transit', 'emails'),
-    s('Media', 'rt_media_rights'), s('Media', 'media_complaints_3y'), s('Media', 'media_takedown_procedure'),
+    s('Media', 'corvus_media_rights'), s('Media', 'media_complaints_3y'), s('Media', 'media_takedown_procedure'),
     s('Payment cards', 'collects_card_data'), s('Payment cards', 'pci_compliant'), s('Payment cards', 'outsource_payment_processing'),
     s('Biometrics', 'biometric_data'), s('Biometrics', 'biometric_legal_review'),
     s('Email filtering', 'email_filtering'),
@@ -208,5 +203,5 @@ export const rt_connector_v112: FormMap = {
     s('Signature', 'signer_name'), s('Signature', 'signer_title'),
     s('IT security contact', 'security_contact_name'), s('IT security contact', 'security_contact_email'), s('IT security contact', 'security_contact_phone'),
   ],
-  extraQuestions: [rt_current_effective, rt_media_rights, bzl_known_circumstances_detail],
+  extraQuestions: [rt_current_effective, corvus_media_rights, bzl_known_circumstances_detail],
 }

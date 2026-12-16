@@ -1,0 +1,7651 @@
+[
+ {
+  "id": "travelers_14202",
+  "carrier": "Travelers",
+  "title": "CyberRisk Renewal Application",
+  "formNumber": "CYB-14202",
+  "edition": "Ed. 01-19",
+  "kind": "renewal",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14202.pdf/ae2148d463c911ee959276f195a9a139",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "expiring_policy_number"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "naics"
+   },
+   {
+    "n": "hdr",
+    "q": "total_assets"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "hdr",
+    "q": "entity_type"
+   },
+   {
+    "n": "2",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "4a",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "4a-i",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "4a-ii",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "4a-iii",
+    "q": "pci_level"
+   },
+   {
+    "n": "4b",
+    "q": "collects_phi"
+   },
+   {
+    "n": "4c",
+    "q": "collects_ssn"
+   },
+   {
+    "n": "5",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "6b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "6c",
+    "q": "encryption_mobile"
+   },
+   {
+    "n": "6d",
+    "q": "encryption_employee_devices"
+   },
+   {
+    "n": "6e",
+    "q": "encryption_third_party"
+   },
+   {
+    "n": "7",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "9e",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "10b",
+    "q": "firewall"
+   },
+   {
+    "n": "10c",
+    "q": "antivirus"
+   },
+   {
+    "n": "10d",
+    "q": "patch_process"
+   },
+   {
+    "n": "10d",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "10e",
+    "q": "ids_ips"
+   },
+   {
+    "n": "10f",
+    "q": "ids_ips"
+   },
+   {
+    "n": "10h",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "10i",
+    "q": "mfa_email_and_sensitive_remote"
+   },
+   {
+    "n": "10j",
+    "q": "mfa_email"
+   },
+   {
+    "n": "10l",
+    "q": "backups_exist"
+   },
+   {
+    "n": "10l",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "10o",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "10q",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "13b",
+    "q": "media_takedown_procedure"
+   },
+   {
+    "n": "14a",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "14b",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "16",
+    "q": "rto_hours"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "Desire changes to expiring limits or retentions?"
+   },
+   {
+    "n": "1",
+    "text": "Limit and retention requested per insuring agreement (16 agreements)"
+   },
+   {
+    "n": "3",
+    "text": "Aggregate limit requested"
+   },
+   {
+    "n": "4a-iv",
+    "text": "Last PCI assessment within past 12 months"
+   },
+   {
+    "n": "4d",
+    "text": "Employee/HR information"
+   },
+   {
+    "n": "7",
+    "text": "Healthcare provider, business associate or covered entity under HIPAA"
+   },
+   {
+    "n": "8",
+    "text": "Subject to GDPR"
+   },
+   {
+    "n": "8",
+    "text": "If so, currently GDPR compliant"
+   },
+   {
+    "n": "9a",
+    "text": "CPO or person tracking privacy statutes and regulations"
+   },
+   {
+    "n": "9b",
+    "text": "Public privacy policy reviewed by attorney"
+   },
+   {
+    "n": "9c",
+    "text": "Sensitive data classification and inventory procedures"
+   },
+   {
+    "n": "9d",
+    "text": "Data retention, destruction and record keeping procedures"
+   },
+   {
+    "n": "9f",
+    "text": "Access to sensitive data restricted by job function"
+   },
+   {
+    "n": "10a",
+    "text": "CISO or person responsible for privacy and security"
+   },
+   {
+    "n": "10d",
+    "text": "Patch process automated"
+   },
+   {
+    "n": "10g",
+    "text": "Data Loss Prevention system"
+   },
+   {
+    "n": "10k",
+    "text": "Remote access limited to VPN"
+   },
+   {
+    "n": "10l",
+    "text": "Backup procedures automated"
+   },
+   {
+    "n": "10m",
+    "text": "Annual penetration testing"
+   },
+   {
+    "n": "10m",
+    "text": "Pen testing by third party"
+   },
+   {
+    "n": "10n",
+    "text": "Annual network security assessments"
+   },
+   {
+    "n": "10n",
+    "text": "Assessments by third party"
+   },
+   {
+    "n": "10p",
+    "text": "Enforced password complexity"
+   },
+   {
+    "n": "11a",
+    "text": "All cards processed with end-to-end/point-to-point encryption"
+   },
+   {
+    "n": "11b",
+    "text": "Encrypts or tokenizes stored card data"
+   },
+   {
+    "n": "11c",
+    "text": "Card-present transactions use EMV devices"
+   },
+   {
+    "n": "12",
+    "text": "Written program for managing IP rights"
+   },
+   {
+    "n": "13a",
+    "text": "Policy to avoid infringing content"
+   },
+   {
+    "n": "13c",
+    "text": "Procedure for responding to libel/infringement/privacy allegations"
+   },
+   {
+    "n": "15",
+    "text": "Plans tested regularly, deficiencies remediated"
+   },
+   {
+    "n": "17a",
+    "text": "Written vendor security control policies"
+   },
+   {
+    "n": "17b",
+    "text": "Periodic review of vendor access rights"
+   },
+   {
+    "n": "17c",
+    "text": "Prompt revocation of vendor access"
+   },
+   {
+    "n": "17d",
+    "text": "Logging and monitoring of vendor access"
+   },
+   {
+    "n": "17e",
+    "text": "Vendors must carry professional or cyber liability insurance"
+   },
+   {
+    "n": "17f",
+    "text": "Hold harmless/indemnity clauses in vendor contracts"
+   },
+   {
+    "n": "18",
+    "text": "Outsourced: data backup, payment processing, data center, physical security, IT infrastructure, software development, IT security, marketing, web hosting, data processing (each Yes/No/N/A)"
+   },
+   {
+    "n": "18",
+    "text": "Provider name for each outsourced service"
+   },
+   {
+    "n": "18a",
+    "text": "Impact if data center/IT infrastructure services become unavailable"
+   },
+   {
+    "n": "18b",
+    "text": "Alternative solution if such provider fails"
+   },
+   {
+    "n": "18",
+    "text": "Alternative means to process cards if outsourced provider fails"
+   },
+   {
+    "n": "18",
+    "text": "Details of alternative card processing"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14104",
+  "carrier": "Travelers",
+  "title": "CyberRisk Community Association Coverage Application",
+  "formNumber": "CYB-14104",
+  "edition": "Ed. 01-19",
+  "kind": "new_business",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14104.pdf/bfa68ff663c911eeb7b206b700163137",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "desired_effective_date"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "1",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "7",
+    "q": "firewall"
+   },
+   {
+    "n": "8",
+    "q": "antivirus"
+   },
+   {
+    "n": "11",
+    "q": "claims_3y"
+   },
+   {
+    "n": "12",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "12",
+    "q": "cyber_incident_description"
+   },
+   {
+    "n": "13",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Physical address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Telephone number for billing inquiries"
+   },
+   {
+    "n": "hdr",
+    "text": "Mailing address if different"
+   },
+   {
+    "n": "2",
+    "text": "Units or lots upon completion"
+   },
+   {
+    "n": "3",
+    "text": "CyberRisk limit"
+   },
+   {
+    "n": "4",
+    "text": "Expiring insurance carrier"
+   },
+   {
+    "n": "4",
+    "text": "Expiring limit"
+   },
+   {
+    "n": "5",
+    "text": "Documented procedure for password creation and updating"
+   },
+   {
+    "n": "6",
+    "text": "Holds private/sensitive information from third parties"
+   },
+   {
+    "n": "6",
+    "text": "Types: card data, medical, bank, SSN, HR, customer, third-party IP, other"
+   },
+   {
+    "n": "9",
+    "text": "Policy to upgrade security software as releases become available"
+   },
+   {
+    "n": "10",
+    "text": "Uses contracted independent property manager"
+   },
+   {
+    "n": "10",
+    "text": "Property manager name"
+   },
+   {
+    "n": "10",
+    "text": "Property manager requests additional insured status"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14204",
+  "carrier": "Travelers",
+  "title": "CyberRisk Community Association Coverage Renewal Application",
+  "formNumber": "CYB-14204",
+  "edition": "Ed. 01-19",
+  "kind": "renewal",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14204.pdf/afc8bfd263c911ee99b9b26fa5d7ee20",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "1",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "7",
+    "q": "firewall"
+   },
+   {
+    "n": "8",
+    "q": "antivirus"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Physical address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Telephone number for billing inquiries"
+   },
+   {
+    "n": "hdr",
+    "text": "Mailing address if different"
+   },
+   {
+    "n": "2",
+    "text": "Units or lots upon completion"
+   },
+   {
+    "n": "3",
+    "text": "Desire changes to expiring limit"
+   },
+   {
+    "n": "3",
+    "text": "Expiring limit (A)"
+   },
+   {
+    "n": "3",
+    "text": "Requested limit (B)"
+   },
+   {
+    "n": "5",
+    "text": "Documented procedure for password creation and updating"
+   },
+   {
+    "n": "6",
+    "text": "Holds private/sensitive information from third parties"
+   },
+   {
+    "n": "6",
+    "text": "Types: card data, medical, bank, SSN, HR, customer, third-party IP, other"
+   },
+   {
+    "n": "9",
+    "text": "Policy to upgrade security software as releases become available"
+   },
+   {
+    "n": "10",
+    "text": "Uses contracted independent property manager"
+   },
+   {
+    "n": "10",
+    "text": "Property manager name"
+   },
+   {
+    "n": "10",
+    "text": "Property manager requests additional insured status"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14301",
+  "carrier": "Travelers",
+  "title": "CyberRisk Social Engineering Fraud Short Form Supplement",
+  "formNumber": "CYB-14301",
+  "edition": "Ed. 01-19",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14301.pdf/afb901c863c911eeb9029e98f6b6ed6a",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "2",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "3",
+    "q": "dual_approval_wire"
+   },
+   {
+    "n": "5",
+    "q": "vendor_bank_change_verify"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "Makes payments to third parties by wire transfer"
+   },
+   {
+    "n": "1",
+    "text": "How frequently such payments are made"
+   },
+   {
+    "n": "4",
+    "text": "Verify receipt of goods/services against invoice before paying vendor"
+   },
+   {
+    "n": "6",
+    "text": "Accepts client payment/refund instructions"
+   },
+   {
+    "n": "6",
+    "text": "Communication methods accepted"
+   },
+   {
+    "n": "7",
+    "text": "Confirm client payment instructions by call to known number"
+   },
+   {
+    "n": "8",
+    "text": "Procedures to verify internal payment requests"
+   },
+   {
+    "n": "8",
+    "text": "Describe internal verification procedures"
+   },
+   {
+    "n": "9",
+    "text": "Computer or social engineering fraud losses in past 3 years"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14302",
+  "carrier": "Travelers",
+  "title": "CyberRisk Social Engineering Fraud Supplement",
+  "formNumber": "CYB-14302",
+  "edition": "Ed. 01-19",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14302.pdf/b3e018fe63c911eebbb306e978c86228",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "2",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "6",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "15",
+    "q": "dual_approval_wire"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "Makes payments to third parties by wire transfer"
+   },
+   {
+    "n": "1",
+    "text": "How frequently such payments are made"
+   },
+   {
+    "n": "3",
+    "text": "Verify vendor bank account by call to receiving bank before first setup"
+   },
+   {
+    "n": "4",
+    "text": "Procedures to verify authenticity of vendor invoices/payment requests"
+   },
+   {
+    "n": "5",
+    "text": "Verify receipt of goods/services against invoice before paying"
+   },
+   {
+    "n": "6a",
+    "text": "Callback made by someone other than request recipient"
+   },
+   {
+    "n": "6b",
+    "text": "No change implemented until vendor responds"
+   },
+   {
+    "n": "6c",
+    "text": "Confirm with different individual at vendor"
+   },
+   {
+    "n": "6d",
+    "text": "Supervisor approves vendor change before action"
+   },
+   {
+    "n": "7",
+    "text": "Verify receiving account age with bank after recent change request"
+   },
+   {
+    "n": "8",
+    "text": "Procedures to verify authenticity of all clients"
+   },
+   {
+    "n": "8a",
+    "text": "Describe client verification procedures"
+   },
+   {
+    "n": "8b",
+    "text": "Client verification applied to every transaction"
+   },
+   {
+    "n": "9",
+    "text": "Accepts client prepayments before delivery"
+   },
+   {
+    "n": "10",
+    "text": "Custody or control of client funds (escrow/trust)"
+   },
+   {
+    "n": "10",
+    "text": "Nature of custody and oversight"
+   },
+   {
+    "n": "11",
+    "text": "Access to clients' financial systems"
+   },
+   {
+    "n": "11",
+    "text": "Nature of access and oversight"
+   },
+   {
+    "n": "12",
+    "text": "Accepts client payment/refund instructions"
+   },
+   {
+    "n": "12",
+    "text": "Communication methods accepted"
+   },
+   {
+    "n": "13",
+    "text": "Confirm client instructions by call to known number"
+   },
+   {
+    "n": "13a",
+    "text": "Callback made by someone other than instruction recipient"
+   },
+   {
+    "n": "13b",
+    "text": "Confirm with different individual at client"
+   },
+   {
+    "n": "13c",
+    "text": "No payment until client responds to inquiry"
+   },
+   {
+    "n": "13d",
+    "text": "Supervisor approves client instruction before action"
+   },
+   {
+    "n": "14",
+    "text": "Pre-established list of staff authorized to initiate non-invoice payments"
+   },
+   {
+    "n": "14a",
+    "text": "Procedures to verify internal payment requests"
+   },
+   {
+    "n": "14a",
+    "text": "Describe internal verification procedures"
+   },
+   {
+    "n": "14b",
+    "text": "Procedures consistent across subsidiaries/units/locations"
+   },
+   {
+    "n": "15",
+    "text": "Dual authorization amount"
+   },
+   {
+    "n": "16",
+    "text": "Supervisor approves internal payment requests before action"
+   },
+   {
+    "n": "17",
+    "text": "Transfer authority limited by amount (tiered approvers)"
+   },
+   {
+    "n": "17",
+    "text": "Dollar triggers and approvers"
+   },
+   {
+    "n": "18",
+    "text": "Approvers must be reachable by phone at all times"
+   },
+   {
+    "n": "19",
+    "text": "Limit on number of transfers one employee can approve per period"
+   },
+   {
+    "n": "19",
+    "text": "Number and period"
+   },
+   {
+    "n": "20",
+    "text": "Limit on total dollars one employee can approve per period"
+   },
+   {
+    "n": "20",
+    "text": "Dollar limit and period"
+   },
+   {
+    "n": "21",
+    "text": "Computer or social engineering fraud losses in past 3 years"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14303",
+  "carrier": "Travelers",
+  "title": "CyberRisk Healthcare & Managed Care Supplement",
+  "formNumber": "CYB-14303",
+  "edition": "Ed. 01-19",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14303.pdf/b19ef48463c911eebd670eda10c0a4d0",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "3a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "3b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "3c",
+    "q": "encryption_mobile"
+   },
+   {
+    "n": "3d",
+    "q": "encryption_employee_devices"
+   },
+   {
+    "n": "3e",
+    "q": "encryption_third_party"
+   },
+   {
+    "n": "7b",
+    "q": "vendor_security_requirements"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "If partial, expected date of full compliance"
+   },
+   {
+    "n": "2",
+    "text": "Employees trained specifically on HIPAA/HITECH privacy"
+   },
+   {
+    "n": "4",
+    "text": "Audited by HHS or other regulator on compliance?"
+   },
+   {
+    "n": "4",
+    "text": "Details of audit and corrective actions"
+   },
+   {
+    "n": "5",
+    "text": "Audits/assessments of HIPAA policies at least annually?"
+   },
+   {
+    "n": "5a",
+    "text": "Audits done internally or externally by third party"
+   },
+   {
+    "n": "5b",
+    "text": "Past audit recommendations implemented?"
+   },
+   {
+    "n": "6",
+    "text": "Has an Electronic Health Record system"
+   },
+   {
+    "n": "6a",
+    "text": "EHR system HITECH compliant"
+   },
+   {
+    "n": "6b",
+    "text": "EHR system updated when updates available"
+   },
+   {
+    "n": "6c",
+    "text": "EHR access restricted to what a user needs for the job"
+   },
+   {
+    "n": "6d",
+    "text": "Network access to EHR secured via VPN or equivalent"
+   },
+   {
+    "n": "6e",
+    "text": "All EHR transmissions tracked in audit trail"
+   },
+   {
+    "n": "6f",
+    "text": "EHR accessible remotely via mobile device"
+   },
+   {
+    "n": "6g",
+    "text": "Accessing mobile devices tracked and protected (passwords, lockout, remote wipe)"
+   },
+   {
+    "n": "7",
+    "text": "Shares PHI with business associates or third parties"
+   },
+   {
+    "n": "7a",
+    "text": "Compliant BAA/contract with indemnity language in place"
+   },
+   {
+    "n": "7c",
+    "text": "Requires vendors and business associates to carry cyber insurance"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14304",
+  "carrier": "Travelers",
+  "title": "CyberRisk Payment Card Supplement",
+  "formNumber": "CYB-14304",
+  "edition": "Ed. 01-19",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14304.pdf/b3ee449263c911eeb61bc28f151b2ac2",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1a",
+    "q": "pci_level"
+   },
+   {
+    "n": "1c",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "1d",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "5",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "8",
+    "q": "eol_software"
+   },
+   {
+    "n": "16a",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "16c",
+    "q": "mfa_remote_access"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "Subject to PCI-DSS?"
+   },
+   {
+    "n": "1b",
+    "text": "Which PCI-DSS version"
+   },
+   {
+    "n": "1d-i",
+    "text": "If not, percentage of compliance achieved"
+   },
+   {
+    "n": "1d-ii",
+    "text": "If not, expected date of full compliance"
+   },
+   {
+    "n": "1d-iii",
+    "text": "If not, date of last PCI audit"
+   },
+   {
+    "n": "2",
+    "text": "Member of the retail ISAC"
+   },
+   {
+    "n": "3",
+    "text": "Employees trained to spot tampering of transaction terminals"
+   },
+   {
+    "n": "4",
+    "text": "Application white listing on Point of Sale system"
+   },
+   {
+    "n": "6",
+    "text": "POS network segmented from other company networks"
+   },
+   {
+    "n": "6",
+    "text": "If segmented, controls tested regularly"
+   },
+   {
+    "n": "7",
+    "text": "Email or web browsing allowed on POS networks"
+   },
+   {
+    "n": "8",
+    "text": "If yes, compensating controls and update plans"
+   },
+   {
+    "n": "9",
+    "text": "Shared credentials used for POS or other systems"
+   },
+   {
+    "n": "10",
+    "text": "All system credentials changed from defaults"
+   },
+   {
+    "n": "11",
+    "text": "POS devices accept chip/PIN or chip/signature"
+   },
+   {
+    "n": "11",
+    "text": "If no, plan and timing to implement chip"
+   },
+   {
+    "n": "12",
+    "text": "Stores consumer card data for future transactions"
+   },
+   {
+    "n": "12",
+    "text": "If stored, is the data encrypted"
+   },
+   {
+    "n": "13",
+    "text": "End-to-end encryption implemented in POS system"
+   },
+   {
+    "n": "14",
+    "text": "Tokenization implemented in POS system"
+   },
+   {
+    "n": "15",
+    "text": "Has an ecommerce site or mobile app"
+   },
+   {
+    "n": "15a",
+    "text": "Card or identity data stored in Applicant environment"
+   },
+   {
+    "n": "15b",
+    "text": "Ecommerce payment info encrypted or tokenized at all times"
+   },
+   {
+    "n": "15c",
+    "text": "Hosted payment page used for online transactions"
+   },
+   {
+    "n": "16",
+    "text": "Remote access allowed to POS network"
+   },
+   {
+    "n": "16b",
+    "text": "Vendors must use unique passwords not used at other clients"
+   },
+   {
+    "n": "16d",
+    "text": "Remote access limited to necessary systems on business need"
+   },
+   {
+    "n": "16e",
+    "text": "Remote access logged and monitored for unusual activity"
+   },
+   {
+    "n": "17",
+    "text": "Additional remote access controls (IP allowlist, geo/time limits)"
+   },
+   {
+    "n": "18",
+    "text": "Information security certifications held (PCI, ISO, SSAE16)"
+   }
+  ]
+ },
+ {
+  "id": "travelers_14305",
+  "carrier": "Travelers",
+  "title": "CyberRisk Employed Lawyers Supplement",
+  "formNumber": "CYB-14305",
+  "edition": "Ed. 01-19",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://asset.trvstatic.com/download/assets/cyb-14305.pdf/b6228ec663c911ee8c434641efede6a9",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1a",
+    "text": "Employees licensed to practice law"
+   },
+   {
+    "n": "1b",
+    "text": "Legal assistants"
+   },
+   {
+    "n": "2",
+    "text": "Temporary or contractor attorneys"
+   },
+   {
+    "n": "3",
+    "text": "Employed lawyers residing or practicing abroad"
+   },
+   {
+    "n": "3",
+    "text": "Number and locations of foreign lawyers"
+   },
+   {
+    "n": "4a",
+    "text": "Provides contract drafting/review/approval"
+   },
+   {
+    "n": "4b",
+    "text": "Provides IP work (copyright/patent/trademark)"
+   },
+   {
+    "n": "4c",
+    "text": "Provides collection or repossession work"
+   },
+   {
+    "n": "4d",
+    "text": "Provides corporate transactional (M&A) work"
+   },
+   {
+    "n": "4e",
+    "text": "Provides environmental law or compliance work"
+   },
+   {
+    "n": "4f",
+    "text": "Provides ERISA/benefits/labor relations work"
+   },
+   {
+    "n": "4g",
+    "text": "Provides information security/privacy legal work"
+   },
+   {
+    "n": "4h",
+    "text": "Provides international law work"
+   },
+   {
+    "n": "4i",
+    "text": "Provides litigation"
+   },
+   {
+    "n": "4j",
+    "text": "Provides securities work"
+   },
+   {
+    "n": "5",
+    "text": "Pro bono services provided with Applicant's consent"
+   },
+   {
+    "n": "5",
+    "text": "Type of pro bono work and annual hours"
+   },
+   {
+    "n": "6",
+    "text": "Wants coverage extended to outside moonlighting legal work"
+   },
+   {
+    "n": "6",
+    "text": "Type of moonlighting work"
+   },
+   {
+    "n": "7",
+    "text": "Lawyers act as attorney of record for Applicant or others"
+   },
+   {
+    "n": "7",
+    "text": "Circumstances of such representation"
+   },
+   {
+    "n": "8",
+    "text": "Lawyers represent employees/directors/officers as attorney of record"
+   },
+   {
+    "n": "8",
+    "text": "Circumstances of such representation"
+   },
+   {
+    "n": "9",
+    "text": "Lawyers give personal legal services to partners/directors/officers/employees"
+   },
+   {
+    "n": "9",
+    "text": "Types of services and share of time"
+   },
+   {
+    "n": "10",
+    "text": "Lawyers ever sign registration statements"
+   },
+   {
+    "n": "11a",
+    "text": "Written legal opinions to the board"
+   },
+   {
+    "n": "11b",
+    "text": "Written legal opinions to outside entities"
+   },
+   {
+    "n": "11c",
+    "text": "Opinions on tax treatment of securities or registration statements"
+   },
+   {
+    "n": "11d",
+    "text": "Written legal opinions to any other entity"
+   },
+   {
+    "n": "11",
+    "text": "Types of opinions and recipients"
+   },
+   {
+    "n": "12a",
+    "text": "Written policy on training newly hired lawyers"
+   },
+   {
+    "n": "12b",
+    "text": "Written policy on continuing legal education"
+   },
+   {
+    "n": "12c",
+    "text": "Written policy on circulating/updating form documents"
+   },
+   {
+    "n": "12d",
+    "text": "Written policies on HR actions and discrimination complaints"
+   },
+   {
+    "n": "13",
+    "text": "Lawyers issue opinions on registration statements (public companies)"
+   },
+   {
+    "n": "13",
+    "text": "If yes, normally approved by outside counsel"
+   },
+   {
+    "n": "14",
+    "text": "Any employed legal professional ever practiced before the SEC"
+   },
+   {
+    "n": "14",
+    "text": "Name and details of SEC practice"
+   },
+   {
+    "n": "15",
+    "text": "Any employed lawyer aware of circumstance or error that could cause a claim"
+   },
+   {
+    "n": "15",
+    "text": "Details of circumstance"
+   },
+   {
+    "n": "16",
+    "text": "Complaint, claim or suit against employed lawyer in past five years"
+   },
+   {
+    "n": "16",
+    "text": "Date, description, amount, status of claims"
+   },
+   {
+    "n": "17",
+    "text": "Lawyer reprimanded, disciplined or refused admission by bar/court/agency"
+   },
+   {
+    "n": "17",
+    "text": "Lawyer name and explanation"
+   },
+   {
+    "n": "18",
+    "text": "Lawyer charged with securities law violation"
+   },
+   {
+    "n": "18",
+    "text": "Lawyer name and explanation"
+   },
+   {
+    "n": "19",
+    "text": "Indemnification policy or practice for employed lawyers"
+   },
+   {
+    "n": "19",
+    "text": "Indemnification applies whether or not lawyer is director/officer"
+   },
+   {
+    "n": "20",
+    "text": "Employed Lawyers limit requested (each claim/aggregate)"
+   },
+   {
+    "n": "21",
+    "text": "Currently buys Employed Lawyers coverage"
+   },
+   {
+    "n": "21",
+    "text": "Expiring carrier, limit, expiration, deductible, retro date"
+   },
+   {
+    "n": "22",
+    "text": "Currently buys Directors and Officers coverage"
+   },
+   {
+    "n": "22",
+    "text": "Expiring carrier, limit, expiration date"
+   }
+  ]
+ },
+ {
+  "id": "beazley_renewal_f00472",
+  "carrier": "Beazley",
+  "title": "Breach Response Renewal Application",
+  "formNumber": "F00472",
+  "edition": "12/2014 ed.",
+  "kind": "renewal",
+  "sourceUrl": "https://www.beazley.com/globalassets/product-documents/application/beazley-bbr-renewal-application-form.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "state_of_incorporation"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_next_12m"
+   },
+   {
+    "n": "I-2",
+    "q": "mna_12m"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Mailing address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Authorized officer and breach response contact (phone/email)"
+   },
+   {
+    "n": "hdr",
+    "text": "US/non-US/total revenue, previous year"
+   },
+   {
+    "n": "I-1",
+    "text": "Significant changes in business nature/size anticipated or occurred in 12 months"
+   },
+   {
+    "n": "II",
+    "text": "Insurance requested: aggregate/sublimits, notified individuals, retentions (or no changes)"
+   },
+   {
+    "n": "II-1",
+    "text": "Privacy management or computer systems control answers changed since prior application"
+   },
+   {
+    "n": "III-1",
+    "text": "Changes in type of website content produced, now or next 12 months"
+   },
+   {
+    "n": "III-2",
+    "text": "Website content control answers changed since prior application"
+   }
+  ]
+ },
+ {
+  "id": "beazley_above250m",
+  "carrier": "Beazley",
+  "title": "Cyber Insurance Application $250M+ (applicants with revenues greater than $250M)",
+  "formNumber": "F00657 (printed in footer; likely carried over from the BBR form number)",
+  "edition": "042023 ed.",
+  "kind": "new_business",
+  "sourceUrl": "https://prod.dxp.beazley.com/globalassets/product-documents/application/beazley_cyber_insurance_application_above_250m.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "naics"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "1",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "1",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "2",
+    "q": "pct_revenue_foreign"
+   },
+   {
+    "n": "5",
+    "q": "restricted_industry_activities"
+   },
+   {
+    "n": "6a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6b",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6c",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6d",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "7",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "8",
+    "q": "mfa_email"
+   },
+   {
+    "n": "9a",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "11",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "12",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "18a",
+    "q": "eol_software"
+   },
+   {
+    "n": "22",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "23",
+    "q": "patch_process"
+   },
+   {
+    "n": "27a",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "28a",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "29",
+    "q": "media_takedown_procedure"
+   },
+   {
+    "n": "30",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "31",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "36",
+    "q": "mna_12m"
+   },
+   {
+    "n": "37",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "38a",
+    "q": "claims_3y"
+   },
+   {
+    "n": "38x",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Headquarters address"
+   },
+   {
+    "n": "3",
+    "text": "Cybersecurity point of contact (name, title, email, phone)"
+   },
+   {
+    "n": "4",
+    "text": "Significant changes in nature or size of business anticipated in next 12 months"
+   },
+   {
+    "n": "9b",
+    "text": "Domain admins connect only to domain controllers (no email/internet)"
+   },
+   {
+    "n": "9c",
+    "text": "Domain admins have unique, random, long (>25 char) passwords"
+   },
+   {
+    "n": "10",
+    "text": "Incoming email controls: malicious attachments / malicious links / tag external"
+   },
+   {
+    "n": "13",
+    "text": "Where critical data is backed up: corporate network / cloud / offline"
+   },
+   {
+    "n": "14",
+    "text": "If cloud backup, is it a syncing service (Dropbox/OneDrive/Google Drive)"
+   },
+   {
+    "n": "15",
+    "text": "How often test restoration from backups"
+   },
+   {
+    "n": "16a",
+    "text": "Endpoint Protection Platform (EPP) and vendor"
+   },
+   {
+    "n": "16b",
+    "text": "Endpoint Detection and Response (EDR) and vendor"
+   },
+   {
+    "n": "16c",
+    "text": "Managed Detection and Response (MDR) and vendor"
+   },
+   {
+    "n": "17",
+    "text": "Security Operations Center"
+   },
+   {
+    "n": "18b",
+    "text": "If EOL software, is it segregated on network"
+   },
+   {
+    "n": "19",
+    "text": "Network firewalls configured to disallow inbound connections by default"
+   },
+   {
+    "n": "20",
+    "text": "Hardened baseline configuration across all/substantially all devices"
+   },
+   {
+    "n": "21",
+    "text": "Ordinary users permitted local admin rights on their devices"
+   },
+   {
+    "n": "24",
+    "text": "Microsoft 365 Defender add-on or equivalent with advanced threat hunting"
+   },
+   {
+    "n": "25",
+    "text": "Disable macros in office software by default"
+   },
+   {
+    "n": "26",
+    "text": "Remote desktop clients (RDP, TeamViewer, VNC, AnyDesk) exposed directly to internet"
+   },
+   {
+    "n": "27b",
+    "text": "If accept cards, point-to-point encryption of card data"
+   },
+   {
+    "n": "27c",
+    "text": "If accept cards, card data on network: no / unencrypted / tokenized or encrypted"
+   },
+   {
+    "n": "28b",
+    "text": "Reviews done by or under supervision of an attorney"
+   },
+   {
+    "n": "32",
+    "text": "OT environment segmented from IT environment"
+   },
+   {
+    "n": "33",
+    "text": "OT environment segmented from internet"
+   },
+   {
+    "n": "34",
+    "text": "MFA for employee remote access to OT"
+   },
+   {
+    "n": "35",
+    "text": "MFA for third-party remote access to OT"
+   },
+   {
+    "n": "38b",
+    "text": "Past 5 years: government action, investigation or subpoena re privacy law"
+   },
+   {
+    "n": "38c",
+    "text": "Past 5 years: notified customers/third parties of a data breach"
+   },
+   {
+    "n": "38d",
+    "text": "Past 5 years: actual or attempted extortion demand (incl ransomware)"
+   }
+  ]
+ },
+ {
+  "id": "beazley_bbr_full_f00657",
+  "carrier": "Beazley",
+  "title": "Beazley Breach Response Application (full, 2022 fillable copy)",
+  "formNumber": "F00657",
+  "edition": "112017 ed. (Alliant copy dated 01/10/22 in filename)",
+  "kind": "new_business",
+  "sourceUrl": "https://alliant.com/media/bxdnaf4t/beazley-new-business-bbr-cyber-app_fillable_-011022.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "state_of_incorporation"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "restricted_industry_activities"
+   },
+   {
+    "n": "rev",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "rev",
+    "q": "revenue_next_12m"
+   },
+   {
+    "n": "mna",
+    "q": "mna_12m"
+   },
+   {
+    "n": "priv1",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "card1",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "card1",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "card2",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "sec2",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "sec3",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "sec4",
+    "q": "patch_process"
+   },
+   {
+    "n": "sec4b",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "sec6",
+    "q": "firewall"
+   },
+   {
+    "n": "sec8",
+    "q": "ids_ips"
+   },
+   {
+    "n": "sec9a",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "sec9b",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "sec9c",
+    "q": "backup_encrypted"
+   },
+   {
+    "n": "sec9d",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "bc1",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "bc1",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "bc1",
+    "q": "bcp_drp_tested"
+   },
+   {
+    "n": "bc2",
+    "q": "rto_hours"
+   },
+   {
+    "n": "bc3",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "bc5",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "bc7",
+    "q": "rto_hours"
+   },
+   {
+    "n": "med2",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "ec1",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "ec2",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "ec3",
+    "q": "dual_approval_wire"
+   },
+   {
+    "n": "ec4a",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "ec4b",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "pc1",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "pc2a",
+    "q": "claims_3y"
+   },
+   {
+    "n": "pc2c",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "pc2f",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "pc3",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Mailing address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Authorized officer (name, phone, email)"
+   },
+   {
+    "n": "hdr",
+    "text": "Breach response contact (name, phone, email)"
+   },
+   {
+    "n": "b2b",
+    "text": "Percent of revenue business to business"
+   },
+   {
+    "n": "b2c",
+    "text": "Percent of revenue direct to consumer"
+   },
+   {
+    "n": "chg",
+    "text": "Significant changes in business anticipated next 12 months or occurred in past 12"
+   },
+   {
+    "n": "priv1",
+    "text": "Types of personal info held: SSN, consumer financial, payment card, PHI, biometric, other"
+   },
+   {
+    "n": "priv2",
+    "text": "Designated Chief Privacy Officer (else which positions are responsible)"
+   },
+   {
+    "n": "priv3",
+    "text": "Third parties given PII/confidential data must indemnify the applicant"
+   },
+   {
+    "n": "card3",
+    "text": "Card data encrypted from point of sale through transmission to processor"
+   },
+   {
+    "n": "card4",
+    "text": "If not compliant, status of compliance work and estimated completion date"
+   },
+   {
+    "n": "sec1",
+    "text": "Designated CISO for computer systems/data security (else position responsible)"
+   },
+   {
+    "n": "sec5",
+    "text": "User rights (incl third-party providers) restricted to what duties need"
+   },
+   {
+    "n": "sec7a",
+    "text": "Internal vulnerability scanning frequency"
+   },
+   {
+    "n": "sec7b",
+    "text": "External vulnerability scanning frequency (internet-facing IPs)"
+   },
+   {
+    "n": "sec7c",
+    "text": "Penetration testing frequency"
+   },
+   {
+    "n": "sec10",
+    "text": "Outsourced: data center hosting, managed security, alert log monitoring (vendors)"
+   },
+   {
+    "n": "bc2",
+    "text": "BC plan contains recovery time objectives"
+   },
+   {
+    "n": "bc3",
+    "text": "How long logs are maintained"
+   },
+   {
+    "n": "bc4",
+    "text": "Backup process: full / incremental / differential / mirror / other"
+   },
+   {
+    "n": "bc6",
+    "text": "Where backups stored: secure offsite / secondary data center / other"
+   },
+   {
+    "n": "med1",
+    "text": "Media activities: TV, radio, print, website, internet advertising, social, marketing, streaming"
+   },
+   {
+    "n": "med3",
+    "text": "Reviews conducted by or under supervision of qualified attorney"
+   },
+   {
+    "n": "med4",
+    "text": "User-generated content displayed on website(s)"
+   },
+   {
+    "n": "ec4c",
+    "text": "Supervisor/next-level review of vendor account-change requests"
+   },
+   {
+    "n": "tel1",
+    "text": "Telecommunications carrier"
+   },
+   {
+    "n": "tel2",
+    "text": "Strong alphanumeric passwords on telecom system admin controls"
+   },
+   {
+    "n": "tel3",
+    "text": "Telecom system configured to disable remote administration/IP access and DISA"
+   },
+   {
+    "n": "pc2b",
+    "text": "Past 5 years: government action, investigation or subpoena re privacy law"
+   },
+   {
+    "n": "pc2d",
+    "text": "Past 5 years: notified consumers/third parties of a data breach"
+   },
+   {
+    "n": "pc2e",
+    "text": "Past 5 years: actual or attempted extortion demand"
+   }
+  ]
+ },
+ {
+  "id": "beazley_bbr_below35m",
+  "carrier": "Beazley",
+  "title": "Beazley Breach Response Insurance Application (BBR), new business, revenues below $35M",
+  "formNumber": "(not shown; footer 'CAN_DMS: 134141399')",
+  "edition": "unknown",
+  "kind": "new_business",
+  "sourceUrl": "https://www.beazley.com/globalassets/product-documents/application/beazley_breach_response_new_business_application_revenues_below_35ml_0.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "7",
+    "q": "business_description"
+   },
+   {
+    "n": "8",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "8",
+    "q": "revenue_next_12m"
+   },
+   {
+    "n": "11",
+    "q": "mna_12m"
+   },
+   {
+    "n": "12b",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "15",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "15",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "19",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "20",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "21",
+    "q": "patch_process"
+   },
+   {
+    "n": "21",
+    "q": "eol_software"
+   },
+   {
+    "n": "22",
+    "q": "mfa_email"
+   },
+   {
+    "n": "22",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "24",
+    "q": "email_filtering"
+   },
+   {
+    "n": "25",
+    "q": "antivirus"
+   },
+   {
+    "n": "27",
+    "q": "firewall"
+   },
+   {
+    "n": "29",
+    "q": "ids_ips"
+   },
+   {
+    "n": "30a",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "30b",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "30c",
+    "q": "backup_encrypted"
+   },
+   {
+    "n": "30d",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "30e",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "32a",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "32b",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "32c",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "34a",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "34c",
+    "q": "backup_encrypted"
+   },
+   {
+    "n": "34d",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "36",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "37",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "39",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "40",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "41",
+    "q": "dual_approval_wire"
+   },
+   {
+    "n": "42a",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "42b",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "44",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "45.1",
+    "q": "claims_3y"
+   },
+   {
+    "n": "45x",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address (not P.O. Box)"
+   },
+   {
+    "n": "hdr",
+    "text": "Company is Canadian registered"
+   },
+   {
+    "n": "hdr",
+    "text": "Authorized officer (name, email, phone)"
+   },
+   {
+    "n": "hdr",
+    "text": "Breach response contact (name, email, phone)"
+   },
+   {
+    "n": "9",
+    "text": "Percent of revenue business to business"
+   },
+   {
+    "n": "9",
+    "text": "Percent of revenue direct to consumer"
+   },
+   {
+    "n": "10",
+    "text": "Significant changes in business anticipated next 12 months or occurred in past 12"
+   },
+   {
+    "n": "12",
+    "text": "Collects, processes or maintains private/personal information"
+   },
+   {
+    "n": "12a",
+    "text": "PII held: SSN, bank account, credit card, names/addresses, employee info, email, health, third-party corporate, other"
+   },
+   {
+    "n": "13",
+    "text": "Designated Chief Privacy Officer (else positions responsible)"
+   },
+   {
+    "n": "14",
+    "text": "Third parties given PII/confidential data must indemnify the applicant"
+   },
+   {
+    "n": "15a",
+    "text": "Percent of revenue from credit card transactions, last 12 months"
+   },
+   {
+    "n": "16",
+    "text": "If not compliant, status of compliance work and estimated completion"
+   },
+   {
+    "n": "17",
+    "text": "Card data encrypted at point of sale through transmission to processor"
+   },
+   {
+    "n": "18",
+    "text": "Designated Chief Security Officer for computer systems (else position responsible)"
+   },
+   {
+    "n": "23",
+    "text": "No remote access to environment without a VPN"
+   },
+   {
+    "n": "26",
+    "text": "User rights (incl third-party providers) restricted to what duties need"
+   },
+   {
+    "n": "28a",
+    "text": "Internal vulnerability scanning frequency"
+   },
+   {
+    "n": "28b",
+    "text": "External vulnerability scanning frequency"
+   },
+   {
+    "n": "28c",
+    "text": "Penetration testing frequency"
+   },
+   {
+    "n": "31",
+    "text": "Outsourced: data center hosting, managed security, alert log monitoring (vendors)"
+   },
+   {
+    "n": "33",
+    "text": "BC plan contains recovery time objectives"
+   },
+   {
+    "n": "34b",
+    "text": "Backups stored in segregated or non-networked environment"
+   },
+   {
+    "n": "35",
+    "text": "Media activities: TV, radio, print, website, internet advertising, social, marketing, streaming"
+   },
+   {
+    "n": "37",
+    "text": "If reviewed, review done by qualified attorney"
+   },
+   {
+    "n": "38",
+    "text": "User-generated content displayed on website(s)"
+   },
+   {
+    "n": "43",
+    "text": "Supervisor/next-level review of vendor account-change requests"
+   },
+   {
+    "n": "45.2",
+    "text": "Past 5 years: government action, investigation or subpoena re privacy law"
+   },
+   {
+    "n": "45.3",
+    "text": "Past 5 years: notified consumers/third parties of a data breach"
+   },
+   {
+    "n": "45.4",
+    "text": "Past 5 years: actual or attempted extortion demand"
+   }
+  ]
+ },
+ {
+  "id": "beazley_long_sub20m",
+  "carrier": "Beazley",
+  "title": "Cyber Insurance Questionnaire for Applicants with revenues lower than GBP 20M",
+  "formNumber": "(not shown)",
+  "edition": "unknown",
+  "kind": "new_business",
+  "sourceUrl": "https://beazley.com/globalassets/product-documents/app-form/beazley-cyber-insurance-application-long-sub-20m.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4",
+    "q": "restricted_industry_activities"
+   },
+   {
+    "n": "5",
+    "q": "mfa_email"
+   },
+   {
+    "n": "6",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "8",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "9",
+    "q": "antivirus"
+   },
+   {
+    "n": "10",
+    "q": "email_filtering"
+   },
+   {
+    "n": "11",
+    "q": "eol_software"
+   },
+   {
+    "n": "12",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "21",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "22",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "23",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Headquarters address"
+   },
+   {
+    "n": "1",
+    "text": "Company in operation for more than 24 months"
+   },
+   {
+    "n": "2",
+    "text": "Revenues from the USA make up less than 25% of overall revenue"
+   },
+   {
+    "n": "3",
+    "text": "Cybersecurity point of contact (name, title, email, phone)"
+   },
+   {
+    "n": "7",
+    "text": "Regular backups of critical data/systems kept offline or secure, and regularly tested for recoverability"
+   },
+   {
+    "n": "13",
+    "text": "RDP or other remote desktop software not exposed directly to internet"
+   },
+   {
+    "n": "14",
+    "text": "Regular simulated phishing tests to all users with extra training for failures (optional)"
+   },
+   {
+    "n": "15",
+    "text": "Regularly scan internet-exposed services for vulnerabilities (optional)"
+   },
+   {
+    "n": "16a",
+    "text": "Uses Endpoint Protection Platform (EPP) (optional)"
+   },
+   {
+    "n": "16b",
+    "text": "Uses Endpoint Detection and Response (EDR) (optional)"
+   },
+   {
+    "n": "16c",
+    "text": "Uses Managed Detection and Response (MDR) (optional)"
+   },
+   {
+    "n": "17",
+    "text": "Microsoft 365 Defender add-on or equivalent with advanced threat hunting (optional)"
+   },
+   {
+    "n": "18",
+    "text": "IP allowlist for connections to exposed services (email, VPN), block all others (optional)"
+   },
+   {
+    "n": "19",
+    "text": "Hardened baseline configuration across all/substantially all devices (optional)"
+   },
+   {
+    "n": "20",
+    "text": "Disable macros by default (optional)"
+   },
+   {
+    "n": "sig",
+    "text": "Confirms fair presentation of risk under the Insurance Act 2015"
+   },
+   {
+    "n": "lim",
+    "text": "Limits of indemnity GBP 250k to 5M or other: quote required Y/N"
+   }
+  ]
+ },
+ {
+  "id": "beazley_f00765_ransomware",
+  "carrier": "Beazley",
+  "title": "Ransomware Supplemental Application",
+  "formNumber": "F00765",
+  "edition": "082020 ed.",
+  "kind": "supplemental_ransomware",
+  "sourceUrl": "https://procurement.sc.gov/files/attach/Ransomware%20Application%20-%20F00765%20082020ed%20-%20v6%20%28encrypted%29.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "email_filtering"
+   },
+   {
+    "n": "5",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "6",
+    "q": "mfa_email"
+   },
+   {
+    "n": "10",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "13",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "23",
+    "q": "backup_encrypted"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "2",
+    "text": "Provide a quarantine service to users"
+   },
+   {
+    "n": "3",
+    "text": "Automatically detonate attachments in a sandbox before delivery"
+   },
+   {
+    "n": "4",
+    "text": "Strictly enforce SPF on incoming e-mail"
+   },
+   {
+    "n": "6",
+    "text": "Users can access e-mail via web app on non-corporate device"
+   },
+   {
+    "n": "7",
+    "text": "Use Office 365"
+   },
+   {
+    "n": "7",
+    "text": "If O365, use the Advanced Threat Protection add-on"
+   },
+   {
+    "n": "8",
+    "text": "Endpoint protection (EPP) product used across enterprise"
+   },
+   {
+    "n": "9",
+    "text": "EDR product used across enterprise"
+   },
+   {
+    "n": "11",
+    "text": "Hardened baseline rolled out across servers, laptops, desktops, managed mobile"
+   },
+   {
+    "n": "12",
+    "text": "Percent of enterprise covered by scheduled vulnerability scans"
+   },
+   {
+    "n": "14",
+    "text": "Any end-of-life/support software is segregated from rest of network"
+   },
+   {
+    "n": "15",
+    "text": "Host-based and network firewalls disallow inbound connections by default"
+   },
+   {
+    "n": "16",
+    "text": "Use a protective DNS service (Quad9, OpenDNS, PDNS)"
+   },
+   {
+    "n": "17",
+    "text": "Use endpoint application isolation and containment technology"
+   },
+   {
+    "n": "18",
+    "text": "Users have local admin rights on laptop/desktop"
+   },
+   {
+    "n": "19",
+    "text": "Users can run macro-enabled Office documents by default (inverse of macros disabled)"
+   },
+   {
+    "n": "20",
+    "text": "Provide users with password manager software"
+   },
+   {
+    "n": "21",
+    "text": "Manage privileged accounts using tooling (e.g. CyberArk)"
+   },
+   {
+    "n": "22",
+    "text": "Security operations center established in-house or outsourced"
+   },
+   {
+    "n": "24",
+    "text": "Backups kept separate from network (offline) or in a purpose-designed cloud service"
+   },
+   {
+    "n": "25",
+    "text": "Use a cloud syncing service (Dropbox, OneDrive, SharePoint, Google Drive) for backups"
+   },
+   {
+    "n": "26",
+    "text": "Tested restoration of key server configs and data from backups in last 6 months"
+   },
+   {
+    "n": "27",
+    "text": "Able to test backup integrity prior to restoration to confirm free of malware"
+   },
+   {
+    "n": "28",
+    "text": "Additional steps taken to detect/prevent ransomware (segmentation, tools, external services)"
+   }
+  ]
+ },
+ {
+  "id": "tmhcc_ngp_snba_2021",
+  "carrier": "Tokio Marine HCC",
+  "title": "NetGuard Plus Cyber Liability Insurance Short Form Application",
+  "formNumber": "NGP-SNBA",
+  "edition": "1.2021",
+  "kind": "new_business",
+  "sourceUrl": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_0-10M_March-2021_NGPSNBA-12021.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "website_domains"
+   },
+   {
+    "n": "2a",
+    "q": "entity_type"
+   },
+   {
+    "n": "2b",
+    "q": "year_established"
+   },
+   {
+    "n": "2c",
+    "q": "business_description"
+   },
+   {
+    "n": "2d",
+    "q": "employee_count"
+   },
+   {
+    "n": "2e",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "3",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "3",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_data"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_legal_review"
+   },
+   {
+    "n": "4c",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "4c",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "6c",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "7b",
+    "q": "mfa_email"
+   },
+   {
+    "n": "7c(1)",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "7f",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "7g",
+    "q": "backups_exist"
+   },
+   {
+    "n": "7g(a)",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "7g(b)",
+    "q": "rto_hours"
+   },
+   {
+    "n": "8a(1)",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "8b(4)",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "8b(5)",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "9a(1)",
+    "q": "claims_3y"
+   },
+   {
+    "n": "9a(5)",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "9b",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "3",
+    "text": "Total gross revenues, two fiscal years ago"
+   },
+   {
+    "n": "5a",
+    "text": "Person responsible for network security: name, title, phone, email"
+   },
+   {
+    "n": "5a",
+    "text": "IT security designation(s) held (e.g. certifications)"
+   },
+   {
+    "n": "5b",
+    "text": "Network security outsourced or managed in-house"
+   },
+   {
+    "n": "5c",
+    "text": "Number of IT personnel"
+   },
+   {
+    "n": "5d",
+    "text": "Number of dedicated IT security personnel"
+   },
+   {
+    "n": "6a",
+    "text": "Uses a cloud provider to store data or host applications"
+   },
+   {
+    "n": "6a",
+    "text": "Name of cloud provider (largest holder of sensitive records)"
+   },
+   {
+    "n": "6b",
+    "text": "MFA secures all cloud provider services (AWS, Azure, GCP)"
+   },
+   {
+    "n": "6c(1)",
+    "text": "If no encryption: segregation of servers holding sensitive data"
+   },
+   {
+    "n": "6c(2)",
+    "text": "If no encryption: role-based access control"
+   },
+   {
+    "n": "7a",
+    "text": "Pre-screens emails for malicious attachments and links"
+   },
+   {
+    "n": "7a",
+    "text": "If yes, automatically detonates attachments in sandbox before delivery"
+   },
+   {
+    "n": "7b",
+    "text": "Users can access email via web application or non-corporate device"
+   },
+   {
+    "n": "7c",
+    "text": "Allows remote access to network"
+   },
+   {
+    "n": "7c(1)",
+    "text": "MFA provider (list/other)"
+   },
+   {
+    "n": "7d",
+    "text": "Next-gen antivirus on all endpoints"
+   },
+   {
+    "n": "7d",
+    "text": "NGAV provider"
+   },
+   {
+    "n": "7e",
+    "text": "EDR tool with centralized monitoring/logging of all endpoint activity"
+   },
+   {
+    "n": "7e",
+    "text": "EDR provider"
+   },
+   {
+    "n": "7g(c)c",
+    "text": "Check all: backups encrypted; separate from network (offline/air-gapped or purpose-built cloud); different admin credentials; MFA on backups"
+   },
+   {
+    "n": "7g(c)c",
+    "text": "Uses cloud-syncing service (Dropbox, OneDrive, SharePoint, Google Drive) for backups"
+   },
+   {
+    "n": "7g(c)c",
+    "text": "Cloud-syncing service protected by MFA"
+   },
+   {
+    "n": "7g(c)c",
+    "text": "Successfully tested restoration/recovery of key server configs and data from backups in last 6 months"
+   },
+   {
+    "n": "7g(c)c",
+    "text": "Able to test integrity of backups for malware before restoration"
+   },
+   {
+    "n": "8a(2)",
+    "text": "Employees without finance duties complete social engineering training"
+   },
+   {
+    "n": "8a",
+    "text": "If trained, training includes phishing simulation"
+   },
+   {
+    "n": "8b",
+    "text": "Sends and/or receives wire transfers"
+   },
+   {
+    "n": "8b(1)",
+    "text": "Wire request documentation form"
+   },
+   {
+    "n": "8b(2)",
+    "text": "Protocol for written authorization of wires"
+   },
+   {
+    "n": "8b(3)",
+    "text": "Separation of authority protocol"
+   },
+   {
+    "n": "9a(2)",
+    "text": "Past 3 yrs: government action/investigation re privacy law"
+   },
+   {
+    "n": "9a(3)",
+    "text": "Past 3 yrs: notified customers/third parties of breach"
+   },
+   {
+    "n": "9a(4)",
+    "text": "Past 3 yrs: cyber extortion demand or threat"
+   },
+   {
+    "n": "9a(6)",
+    "text": "Past 3 yrs: property damage or BI losses from cyber-attack"
+   },
+   {
+    "n": "9a(7)",
+    "text": "Past 3 yrs: losses from wire, telecom or phishing fraud"
+   },
+   {
+    "n": "9c",
+    "text": "Past 3 yrs: service provider with network access had unscheduled outage > 4 hours"
+   },
+   {
+    "n": "9c",
+    "text": "If yes, Applicant had business interruption as a result"
+   }
+  ]
+ },
+ {
+  "id": "tmhcc_cbonba_2026",
+  "carrier": "Tokio Marine HCC",
+  "title": "NetGuard Plus & MEDEFENSE Plus Insurance Application",
+  "formNumber": "CBO-NBA",
+  "edition": "4.2026",
+  "kind": "new_business",
+  "sourceUrl": "https://www.tmhcc.com/en-us/-/media/project/tokio-marine/tmhcc-us/documents/cbonba-42026.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "business_description"
+   },
+   {
+    "n": "1",
+    "q": "employee_count"
+   },
+   {
+    "n": "2",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "3",
+    "q": "website_domains"
+   },
+   {
+    "n": "5a",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "5b",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "6a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6b",
+    "q": "biometric_data"
+   },
+   {
+    "n": "6b",
+    "q": "biometric_legal_review"
+   },
+   {
+    "n": "9a(2)",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "9c(1)",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "9c(2)",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "9d",
+    "q": "mfa_email"
+   },
+   {
+    "n": "10",
+    "q": "backups_exist"
+   },
+   {
+    "n": "10b",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "10c",
+    "q": "rto_hours"
+   },
+   {
+    "n": "11b(2)",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "11b(3)",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "14a(1)",
+    "q": "claims_3y"
+   },
+   {
+    "n": "14a(7)",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "14c",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Business address (and phone)"
+   },
+   {
+    "n": "4",
+    "text": "Application reflects total exposure of all entities (revenues, records, controls, vendors, loss history)"
+   },
+   {
+    "n": "7a",
+    "text": "(MEDEFENSE Plus only) Annual projected billings"
+   },
+   {
+    "n": "7b",
+    "text": "Billing compliance program in place"
+   },
+   {
+    "n": "7b",
+    "text": "If yes, when implemented"
+   },
+   {
+    "n": "7b",
+    "text": "If no program, billing outsourced to third-party company"
+   },
+   {
+    "n": "7c",
+    "text": "Credentialed staff perform billing procedures"
+   },
+   {
+    "n": "7d",
+    "text": "All services billed under NPI of individual who performed them"
+   },
+   {
+    "n": "7d",
+    "text": "If no: physician present when mid-level provider services billed under physician NPI"
+   },
+   {
+    "n": "7e",
+    "text": "Practice uses current edition of CPT manual"
+   },
+   {
+    "n": "7f",
+    "text": "Software used to ensure billing compliance"
+   },
+   {
+    "n": "7g",
+    "text": "Who is responsible for billing compliance (name, title, qualifications, hire date, review frequency)"
+   },
+   {
+    "n": "8a",
+    "text": "Uses/has used tracking tools recording website visitor activity (cookies, pixels, analytics)"
+   },
+   {
+    "n": "8a",
+    "text": "Which: Flash Cookies, TikTok Web Beacon, Google Analytics, Meta Pixel, Microsoft Clarity, other"
+   },
+   {
+    "n": "8b",
+    "text": "Uses third-party content (video, music, graphics) on website or marketing"
+   },
+   {
+    "n": "8b",
+    "text": "If yes, always obtains rights, licenses, releases and consents"
+   },
+   {
+    "n": "9a",
+    "text": "Allows remote access to network"
+   },
+   {
+    "n": "9a(1)",
+    "text": "Uses SSL VPN (Web VPN) for remote access"
+   },
+   {
+    "n": "9a(1)",
+    "text": "If yes, all SSL VPN login pages tied to domains listed in Q3"
+   },
+   {
+    "n": "9a(3)",
+    "text": "MFA provider (list/other)"
+   },
+   {
+    "n": "9b",
+    "text": "EDR with centralized monitoring/logging, configured to auto-contain threats"
+   },
+   {
+    "n": "9b(1)",
+    "text": "EDR provider"
+   },
+   {
+    "n": "9b(2)",
+    "text": "EDR deployed and monitored on 100% of workstations and servers"
+   },
+   {
+    "n": "9d",
+    "text": "Users can access email via web application or non-corporate device"
+   },
+   {
+    "n": "9e",
+    "text": "Enforces account lockout policies for all users incl. admins on email, firewall, VPN, remote-access apps"
+   },
+   {
+    "n": "9e",
+    "text": "If yes, lockout threshold setting"
+   },
+   {
+    "n": "10a",
+    "text": "Check all: backups immutable; separate from network (offline/air-gapped or cloud); MFA on all backup data"
+   },
+   {
+    "n": "11a",
+    "text": "All employees complete social engineering training including phishing simulations"
+   },
+   {
+    "n": "11b",
+    "text": "Sends and/or receives wire transfers"
+   },
+   {
+    "n": "11b(1)",
+    "text": "Wire request form, written authorization protocol and separation of authority (combined)"
+   },
+   {
+    "n": "12",
+    "text": "Top three most critical vendors (IT/SaaS/cloud/web): name, services, domain"
+   },
+   {
+    "n": "13a(1)",
+    "text": "(MEDEFENSE Plus) Past 3 yrs: refunded amounts to government or commercial payers"
+   },
+   {
+    "n": "13a(1)i",
+    "text": "If yes, refunds >= 2% of gross annual billings"
+   },
+   {
+    "n": "13a(1)ii",
+    "text": "If yes, refunds due to audit, improper billing allegation or voluntary self-disclosure"
+   },
+   {
+    "n": "13a(1)iii",
+    "text": "If not due to audit, were refunds routine in nature"
+   },
+   {
+    "n": "13a(2)",
+    "text": "Past 3 yrs: placed on prepayment review by agency or payer"
+   },
+   {
+    "n": "13a(3)",
+    "text": "Past 3 yrs: audited/investigated/sanctioned/sued/deselected re Medicare/Medicaid billing or healthcare services"
+   },
+   {
+    "n": "13a(4)",
+    "text": "Past 3 yrs: investigated for HIPAA, EMTALA or Stark/anti-kickback violations"
+   },
+   {
+    "n": "13b",
+    "text": "Knowledge of facts/events that could result in medical regulatory action, investigation or restitution demand"
+   },
+   {
+    "n": "14a(2)",
+    "text": "Past 3 yrs: third-party requests for defense or indemnification"
+   },
+   {
+    "n": "14a(3)",
+    "text": "Past 3 yrs: request for restitution, fee disgorgement or contract termination"
+   },
+   {
+    "n": "14a(4)",
+    "text": "Past 3 yrs: government action/investigation re privacy law"
+   },
+   {
+    "n": "14a(5)",
+    "text": "Past 3 yrs: notified customers/third parties of breach"
+   },
+   {
+    "n": "14a(6)",
+    "text": "Past 3 yrs: cyber extortion demand or threat"
+   },
+   {
+    "n": "14a(8)",
+    "text": "Past 3 yrs: property damage or BI losses from cyber-attack or system failure"
+   },
+   {
+    "n": "14a(9)",
+    "text": "Past 3 yrs: losses from wire, telecom or phishing fraud"
+   },
+   {
+    "n": "14b",
+    "text": "Past 3 yrs: service provider with network access had unscheduled outage > 4 hours"
+   },
+   {
+    "n": "14b",
+    "text": "If yes, business interruption resulted"
+   },
+   {
+    "n": "15a",
+    "text": "Person responsible for network security: name, title, phone, email"
+   },
+   {
+    "n": "15b",
+    "text": "Network security outsourced or in-house"
+   },
+   {
+    "n": "15b",
+    "text": "If outsourced, name of network security provider"
+   },
+   {
+    "n": "15c",
+    "text": "If outsourced, are you main contact for the provider (else name/email of main contact)"
+   },
+   {
+    "n": "sig",
+    "text": "Signature consents to Insurer's non-intrusive scans of internet-facing systems"
+   }
+  ]
+ },
+ {
+  "id": "tmhcc_ngp_rna_2021",
+  "carrier": "Tokio Marine HCC",
+  "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+  "formNumber": "NGP-RNA",
+  "edition": "1.2021",
+  "kind": "renewal",
+  "sourceUrl": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Application_10M-Renewal_March-2021_NGPRNA-12021.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "website_domains"
+   },
+   {
+    "n": "1",
+    "q": "entity_type"
+   },
+   {
+    "n": "2a",
+    "q": "employee_count"
+   },
+   {
+    "n": "2b",
+    "q": "mna_12m"
+   },
+   {
+    "n": "2d",
+    "q": "mna_12m"
+   },
+   {
+    "n": "3",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "3",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_data"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_legal_review"
+   },
+   {
+    "n": "4c",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "4c",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "6d",
+    "q": "mfa_email"
+   },
+   {
+    "n": "7c",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "7d(1)",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "7g",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "7n",
+    "q": "eol_software"
+   },
+   {
+    "n": "8",
+    "q": "backups_exist"
+   },
+   {
+    "n": "8a",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "8b",
+    "q": "rto_hours"
+   },
+   {
+    "n": "9a",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "9b(4)",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "9b(5)",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "10a(1)",
+    "q": "claims_3y"
+   },
+   {
+    "n": "10a(5)",
+    "q": "network_outage_6h"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "2c",
+    "text": "Material changes in security controls in past 12 months"
+   },
+   {
+    "n": "5a",
+    "text": "Person responsible for network security: name, title, phone, email"
+   },
+   {
+    "n": "5a",
+    "text": "IT security designation(s)"
+   },
+   {
+    "n": "5b",
+    "text": "Network security outsourced or in-house"
+   },
+   {
+    "n": "5c",
+    "text": "Number of IT personnel"
+   },
+   {
+    "n": "5d",
+    "text": "Number of dedicated IT security personnel"
+   },
+   {
+    "n": "6a",
+    "text": "Tags external emails to alert employees"
+   },
+   {
+    "n": "6b",
+    "text": "Pre-screens emails for malicious attachments and links"
+   },
+   {
+    "n": "6b",
+    "text": "If yes, sandbox detonation of attachments before delivery"
+   },
+   {
+    "n": "6c",
+    "text": "Anti-phishing: SPF, DKIM, DMARC or none (check all)"
+   },
+   {
+    "n": "6d",
+    "text": "Users can access email via web application or non-corporate device"
+   },
+   {
+    "n": "6e",
+    "text": "Uses Office 365"
+   },
+   {
+    "n": "6e",
+    "text": "If yes, uses Office 365 Advanced Threat Protection add-on"
+   },
+   {
+    "n": "7a",
+    "text": "Uses cloud provider to store data or host applications"
+   },
+   {
+    "n": "7a",
+    "text": "Name of cloud provider (largest holder of sensitive records)"
+   },
+   {
+    "n": "7b",
+    "text": "MFA secures all cloud provider services"
+   },
+   {
+    "n": "7c(1)",
+    "text": "If no: segregation of servers holding sensitive data"
+   },
+   {
+    "n": "7c(2)",
+    "text": "If no: role-based access control"
+   },
+   {
+    "n": "7d",
+    "text": "Allows remote access to network"
+   },
+   {
+    "n": "7d(1)",
+    "text": "MFA provider"
+   },
+   {
+    "n": "7e",
+    "text": "NGAV on all endpoints"
+   },
+   {
+    "n": "7e",
+    "text": "NGAV provider"
+   },
+   {
+    "n": "7f",
+    "text": "EDR with centralized monitoring/logging of all endpoint activity"
+   },
+   {
+    "n": "7f",
+    "text": "EDR provider"
+   },
+   {
+    "n": "7h",
+    "text": "Manages privileged accounts with PAM software (CyberArk, BeyondTrust)"
+   },
+   {
+    "n": "7h",
+    "text": "PAM provider name"
+   },
+   {
+    "n": "7i",
+    "text": "Actively monitors all administrator access for unusual behavior (+tool name)"
+   },
+   {
+    "n": "7j",
+    "text": "Rolls out hardened baseline config across servers, laptops, desktops, mobile"
+   },
+   {
+    "n": "7k",
+    "text": "Records and tracks all software and hardware assets (+tool name)"
+   },
+   {
+    "n": "7l",
+    "text": "Non-IT users have local admin rights on laptop/desktop"
+   },
+   {
+    "n": "7m",
+    "text": "How often critical/high severity patches installed"
+   },
+   {
+    "n": "7o",
+    "text": "Protective DNS service to block malicious sites (+provider)"
+   },
+   {
+    "n": "7p",
+    "text": "Endpoint application isolation/containment on all endpoints (+provider)"
+   },
+   {
+    "n": "7q",
+    "text": "Users can run macro-enabled Office documents by default (inverse of disabling macros)"
+   },
+   {
+    "n": "7r",
+    "text": "Implements Microsoft PowerShell best practices"
+   },
+   {
+    "n": "7s",
+    "text": "Uses a SIEM system"
+   },
+   {
+    "n": "7t",
+    "text": "Uses a Security Operations Center"
+   },
+   {
+    "n": "7t",
+    "text": "If yes, SOC monitored 24x7"
+   },
+   {
+    "n": "7u",
+    "text": "Uses vulnerability management tool (+provider)"
+   },
+   {
+    "n": "8c",
+    "text": "Check all: backups encrypted; separate from network (offline/air-gapped or purpose-built cloud); different admin credentials; MFA on backups"
+   },
+   {
+    "n": "8c",
+    "text": "Uses cloud-syncing service (Dropbox, OneDrive, SharePoint, Google Drive) for backups"
+   },
+   {
+    "n": "8c",
+    "text": "Cloud-syncing service protected by MFA"
+   },
+   {
+    "n": "8c",
+    "text": "Successfully tested restoration/recovery of key server configs and data from backups in last 6 months"
+   },
+   {
+    "n": "8c",
+    "text": "Able to test integrity of backups for malware before restoration"
+   },
+   {
+    "n": "9a",
+    "text": "If yes, training includes phishing simulation"
+   },
+   {
+    "n": "9b",
+    "text": "Sends and/or receives wire transfers"
+   },
+   {
+    "n": "9b(1)",
+    "text": "Wire request documentation form"
+   },
+   {
+    "n": "9b(2)",
+    "text": "Protocol for written authorization of wires"
+   },
+   {
+    "n": "9b(3)",
+    "text": "Separation of authority protocol"
+   },
+   {
+    "n": "10a(2)",
+    "text": "Past 12 months: government action/investigation re privacy law"
+   },
+   {
+    "n": "10a(3)",
+    "text": "Past 12 months: notified customers/third parties of breach"
+   },
+   {
+    "n": "10a(4)",
+    "text": "Past 12 months: cyber extortion demand or threat"
+   },
+   {
+    "n": "10a(6)",
+    "text": "Past 12 months: property damage or BI losses from cyber-attack"
+   },
+   {
+    "n": "10a(7)",
+    "text": "Past 12 months: losses from wire, telecom or phishing fraud"
+   },
+   {
+    "n": "10b",
+    "text": "Past 12 months: IT service provider relied on had unscheduled outage > 4 hours"
+   },
+   {
+    "n": "10b",
+    "text": "If yes, Applicant had business interruption"
+   },
+   {
+    "n": "10c",
+    "text": "Has notified TMHCC of all incidents, losses, claims, suits or demands in past 12 months"
+   }
+  ]
+ },
+ {
+  "id": "tmhcc_ngp_rna_2020",
+  "carrier": "Tokio Marine HCC",
+  "title": "NetGuard Plus Cyber Liability Insurance Renewal Application",
+  "formNumber": "NGP-RNA",
+  "edition": "10.2020",
+  "kind": "renewal",
+  "sourceUrl": "https://www.tmhcc.com/en-us/-/media/TMHCC/Cyber-and-Professional-Lines-Group/Tech-and-Cyber/NetGuard-Plus-Renewal-Application_NGPRNA-102020.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "website_domains"
+   },
+   {
+    "n": "1",
+    "q": "entity_type"
+   },
+   {
+    "n": "2a",
+    "q": "employee_count"
+   },
+   {
+    "n": "2b",
+    "q": "mna_12m"
+   },
+   {
+    "n": "2d",
+    "q": "mna_12m"
+   },
+   {
+    "n": "3",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "3",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_data"
+   },
+   {
+    "n": "4b",
+    "q": "biometric_legal_review"
+   },
+   {
+    "n": "5a",
+    "q": "antivirus"
+   },
+   {
+    "n": "5d",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "5e",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "5e",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "6a(1)",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "6d",
+    "q": "mfa_email"
+   },
+   {
+    "n": "6g",
+    "q": "backups_exist"
+   },
+   {
+    "n": "6g(1)",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "6g(5)",
+    "q": "rto_hours"
+   },
+   {
+    "n": "7a",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "7b(4)",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "7b(5)",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "8a(1)",
+    "q": "claims_3y"
+   },
+   {
+    "n": "8a(5)",
+    "q": "network_outage_6h"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Street address, city, state, zip"
+   },
+   {
+    "n": "1",
+    "text": "Primary contact name and email"
+   },
+   {
+    "n": "2c",
+    "text": "Material changes in security controls in past 12 months"
+   },
+   {
+    "n": "5b",
+    "text": "Uses cloud provider to store data or host applications"
+   },
+   {
+    "n": "5b",
+    "text": "Name of cloud provider (largest holder of sensitive records)"
+   },
+   {
+    "n": "5c",
+    "text": "2-factor authentication secures all cloud provider services"
+   },
+   {
+    "n": "5d(1)",
+    "text": "If no: segregation of servers holding sensitive data"
+   },
+   {
+    "n": "5d(2)",
+    "text": "If no: role-based access control"
+   },
+   {
+    "n": "6a",
+    "text": "Allows remote access to network"
+   },
+   {
+    "n": "6a(2)",
+    "text": "IP whitelisting further protects remote access connections"
+   },
+   {
+    "n": "6b",
+    "text": "RDP and/or Remote Desktop Gateway disabled on all endpoints and servers"
+   },
+   {
+    "n": "6b",
+    "text": "If not disabled, RDP/RDG protected by 2FA"
+   },
+   {
+    "n": "6c",
+    "text": "2FA secures all domain or network administrator accounts"
+   },
+   {
+    "n": "6e",
+    "text": "EDR or NGAV on all endpoints"
+   },
+   {
+    "n": "6e",
+    "text": "Provider of EDR/NGAV"
+   },
+   {
+    "n": "6f",
+    "text": "Email filtering vs phishing/ransomware beyond email provider's own"
+   },
+   {
+    "n": "6f",
+    "text": "Email filtering solution provider"
+   },
+   {
+    "n": "6g(2)",
+    "text": "Backup solution type (local, network drive, tape, off-site, cloud, other)"
+   },
+   {
+    "n": "6g(3)",
+    "text": "Data backup provider"
+   },
+   {
+    "n": "6g(4)(a)",
+    "text": "Backup physically disconnected from network"
+   },
+   {
+    "n": "6g(4)(b)",
+    "text": "Backup segregated with 2FA access control"
+   },
+   {
+    "n": "7a",
+    "text": "If yes, training includes phishing simulation"
+   },
+   {
+    "n": "7b",
+    "text": "Sends and/or receives wire transfers"
+   },
+   {
+    "n": "7b(1)",
+    "text": "Wire request documentation form"
+   },
+   {
+    "n": "7b(2)",
+    "text": "Protocol for written authorization of wires"
+   },
+   {
+    "n": "7b(3)",
+    "text": "Separation of authority protocol"
+   },
+   {
+    "n": "8a(2)",
+    "text": "Past 12 months: government action/investigation re privacy law"
+   },
+   {
+    "n": "8a(3)",
+    "text": "Past 12 months: notified customers/third parties of breach"
+   },
+   {
+    "n": "8a(4)",
+    "text": "Past 12 months: cyber extortion demand or threat"
+   },
+   {
+    "n": "8a(6)",
+    "text": "Past 12 months: property damage or BI losses from cyber-attack"
+   },
+   {
+    "n": "8a(7)",
+    "text": "Past 12 months: losses from wire, telecom or phishing fraud"
+   },
+   {
+    "n": "8b",
+    "text": "Past 12 months: IT service provider relied on had unscheduled outage > 4 hours"
+   },
+   {
+    "n": "8b",
+    "text": "If yes, Applicant had business interruption"
+   },
+   {
+    "n": "8c",
+    "text": "Has notified TMHCC of all incidents, losses, claims, suits or demands in past 12 months"
+   }
+  ]
+ },
+ {
+  "id": "axis_sb_1012985",
+  "carrier": "AXIS",
+  "title": "AXIS Cyber Technology & MPL Application for Small Business",
+  "formNumber": "AXIS 1012985",
+  "edition": "0623 (printed 06/23)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.axiscapital.com/docs/default-source/resources/axis-1012985-0623-axis-cyber-technology-mpl-application-for-small-business-7-20-23102cf8d16c28485aab411be518212fa0.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "A",
+    "q": "business_description"
+   },
+   {
+    "n": "A",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "A",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "A",
+    "q": "employee_count"
+   },
+   {
+    "n": "A",
+    "q": "pct_revenue_foreign"
+   },
+   {
+    "n": "2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "6",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "6",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "6a",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "7",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "7",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "11",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "13",
+    "q": "eol_software"
+   },
+   {
+    "n": "14",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "17",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "20",
+    "q": "rto_hours"
+   },
+   {
+    "n": "21",
+    "q": "bcp_drp_tested"
+   },
+   {
+    "n": "22",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "22a",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "23a",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "32",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "32",
+    "q": "claims_3y"
+   },
+   {
+    "n": "33",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Mailing address"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk manager contact"
+   },
+   {
+    "n": "A",
+    "text": "Annual operating cost current FY"
+   },
+   {
+    "n": "A",
+    "text": "Current FY budget allocated to IT"
+   },
+   {
+    "n": "A",
+    "text": "Current FY budget allocated to cybersecurity"
+   },
+   {
+    "n": "1",
+    "text": "Environment: on-premises, cloud services, data center"
+   },
+   {
+    "n": "1a",
+    "text": "Cloud elements: email, storage, calendar, banking, CRM, accounting, collaboration, HR, other"
+   },
+   {
+    "n": "1b",
+    "text": "Network access allowed to MSP, MSSP, consultants, other"
+   },
+   {
+    "n": "3",
+    "text": "Sells or shares personal information?"
+   },
+   {
+    "n": "4",
+    "text": "Stores/processes personal info on behalf of a third party?"
+   },
+   {
+    "n": "5",
+    "text": "Stores/processes corporate info (IP, trade secrets, confidential)?"
+   },
+   {
+    "n": "6",
+    "text": "Required to comply with PCI / HIPAA"
+   },
+   {
+    "n": "6b",
+    "text": "If PCI, is a payment processor used?"
+   },
+   {
+    "n": "7",
+    "text": "When IR plan last tested"
+   },
+   {
+    "n": "8",
+    "text": "Endpoint security type: NGAV, EDR, MDR/XDR, other"
+   },
+   {
+    "n": "8a",
+    "text": "Product name"
+   },
+   {
+    "n": "8a",
+    "text": "Percent of endpoints covered"
+   },
+   {
+    "n": "9",
+    "text": "Is RDP or similar remote-control solution enabled?"
+   },
+   {
+    "n": "9a",
+    "text": "RDP available internally, externally, or only after VPN"
+   },
+   {
+    "n": "10",
+    "text": "Administrator controls: separate accounts, vault, PAM, other"
+   },
+   {
+    "n": "12",
+    "text": "Email controls: SPF, DKIM, DMARC"
+   },
+   {
+    "n": "12",
+    "text": "Third-party email service (if any)"
+   },
+   {
+    "n": "13a",
+    "text": "If yes: decommission plans, segmented, other"
+   },
+   {
+    "n": "15",
+    "text": "SOC used?"
+   },
+   {
+    "n": "15",
+    "text": "SIEM used?"
+   },
+   {
+    "n": "16",
+    "text": "MFA required for: admin/privileged, cloud solutions, remote access, vendor access, backups, RDP, cloud email"
+   },
+   {
+    "n": "18",
+    "text": "Backup security measures: encryption, malware scanning, separate accounts, other"
+   },
+   {
+    "n": "19",
+    "text": "Where backups stored: on premises, offline, offsite/cloud"
+   },
+   {
+    "n": "23",
+    "text": "Website content type: own, licensed, streaming, unlicensed third-party, no website"
+   },
+   {
+    "n": "24",
+    "text": "Gross revenue from technology services/products, previous and current FY (Tech E&O)"
+   },
+   {
+    "n": "24a",
+    "text": "Gross revenue from professional services to insure under MPL, previous/current FY"
+   },
+   {
+    "n": "25",
+    "text": "Three largest client engagements in 5 years: client, services, revenue"
+   },
+   {
+    "n": "26",
+    "text": "Describe tech services/products to insure (Tech E&O)"
+   },
+   {
+    "n": "26a",
+    "text": "Describe professional services to insure (MPL)"
+   },
+   {
+    "n": "27",
+    "text": "Uses subcontractors/third-party vendors to provide services or products?"
+   },
+   {
+    "n": "27a",
+    "text": "Percent of services/products provided by outsourcing"
+   },
+   {
+    "n": "28",
+    "text": "Standard written agreements with all vendors?"
+   },
+   {
+    "n": "28a",
+    "text": "Vendor agreements require defense and indemnity of Applicant?"
+   },
+   {
+    "n": "28b",
+    "text": "Vendor agreements require liability insurance naming Applicant additional insured?"
+   },
+   {
+    "n": "29",
+    "text": "Percent of services provided under written client agreement"
+   },
+   {
+    "n": "29a",
+    "text": "Client agreements disclaim consequential damages / warranties (two yes/no items)"
+   },
+   {
+    "n": "30",
+    "text": "Non-standard agreements reviewed by attorney?"
+   },
+   {
+    "n": "31",
+    "text": "Uses third-party or open source code in services/products?"
+   },
+   {
+    "n": "31a",
+    "text": "Legal review and clearance of all third-party/open source code?"
+   },
+   {
+    "n": "31b",
+    "text": "Describe legal review and clearance process"
+   },
+   {
+    "n": "32",
+    "text": "Fraudulent transfer, social engineering, BEC or phishing attack in last 3 years?"
+   },
+   {
+    "n": "34",
+    "text": "Any of these matters reported to another insurer?"
+   }
+  ]
+ },
+ {
+  "id": "axis_rsw_1012729",
+  "carrier": "AXIS",
+  "title": "AXIS Cyber Ransomware Supplemental Application",
+  "formNumber": "AXIS 1012729",
+  "edition": "0122 (printed 01/22)",
+  "kind": "supplemental_ransomware",
+  "sourceUrl": "https://www.axiscapital.com/docs/default-source/default-document-library/axis-1012729-0122.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "gov",
+    "q": "ids_ips"
+   },
+   {
+    "n": "gov",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "gov",
+    "q": "patch_process"
+   },
+   {
+    "n": "gov",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "gov",
+    "q": "eol_software"
+   },
+   {
+    "n": "train",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "train",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "bk",
+    "q": "backups_exist"
+   },
+   {
+    "n": "bk",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "bk",
+    "q": "backup_encrypted"
+   },
+   {
+    "n": "bk",
+    "q": "backup_immutable"
+   },
+   {
+    "n": "rt",
+    "q": "rto_hours"
+   },
+   {
+    "n": "rt",
+    "q": "bcp_drp_tested"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Applicant mailing address"
+   },
+   {
+    "n": "gov",
+    "text": "Employs EDR?"
+   },
+   {
+    "n": "gov",
+    "text": "Percent of endpoints with EDR"
+   },
+   {
+    "n": "gov",
+    "text": "Percent of servers with EDR"
+   },
+   {
+    "n": "gov",
+    "text": "EDR solution(s), company and product names"
+   },
+   {
+    "n": "gov",
+    "text": "Employs Microsoft (Office) 365?"
+   },
+   {
+    "n": "gov",
+    "text": "Microsoft 365 ATP/Defender implemented?"
+   },
+   {
+    "n": "gov",
+    "text": "MFA for all Microsoft 365 users?"
+   },
+   {
+    "n": "gov",
+    "text": "MFA required for critical information"
+   },
+   {
+    "n": "gov",
+    "text": "MFA required for personal devices"
+   },
+   {
+    "n": "gov",
+    "text": "MFA required for third-party/vendor access"
+   },
+   {
+    "n": "gov",
+    "text": "MFA required for noncritical information and applications"
+   },
+   {
+    "n": "gov",
+    "text": "Uses a Privileged Access Management tool?"
+   },
+   {
+    "n": "gov",
+    "text": "Is access to PAM tool subject to MFA?"
+   },
+   {
+    "n": "gov",
+    "text": "If no PAM, how privileged/admin accounts are secured"
+   },
+   {
+    "n": "gov",
+    "text": "Secondary factor used: SMS, biometric, authenticator app, secondary email, endpoint certificate, physical key, other"
+   },
+   {
+    "n": "gov",
+    "text": "If SMS: non-corporate device used?"
+   },
+   {
+    "n": "gov",
+    "text": "Number of domain and service accounts in Domain Admin group"
+   },
+   {
+    "n": "gov",
+    "text": "Those accounts stored in local directory / Active Directory / other"
+   },
+   {
+    "n": "gov",
+    "text": "SPF, DKIM, DMARC employed"
+   },
+   {
+    "n": "gov",
+    "text": "Actively monitors all administrator access for unusual behavior?"
+   },
+   {
+    "n": "gov",
+    "text": "Is RDP enabled?"
+   },
+   {
+    "n": "gov",
+    "text": "If RDP enabled: accessible internally / externally"
+   },
+   {
+    "n": "gov",
+    "text": "RDP controls: VPN with MFA only, MFA, via PAM, NLA, other"
+   },
+   {
+    "n": "gov",
+    "text": "Normal vulnerability management patching target"
+   },
+   {
+    "n": "gov",
+    "text": "Has a Security Operations Center?"
+   },
+   {
+    "n": "gov",
+    "text": "SOC monitored 24/7?"
+   },
+   {
+    "n": "gov",
+    "text": "SOC internal, third party or hybrid"
+   },
+   {
+    "n": "gov",
+    "text": "Network segmentation applied?"
+   },
+   {
+    "n": "gov",
+    "text": "Segmentation basis: geography, criticality, subsidiaries, locations, function, data classification"
+   },
+   {
+    "n": "train",
+    "text": "Training content: social engineering, phishing, role-based, threat awareness, privacy, other"
+   },
+   {
+    "n": "train",
+    "text": "Phishing simulations conducted for all employees?"
+   },
+   {
+    "n": "train",
+    "text": "Simulations role based, targeted, staggered"
+   },
+   {
+    "n": "train",
+    "text": "Click rate of most recent simulation"
+   },
+   {
+    "n": "train",
+    "text": "Reporting rate of most recent simulation"
+   },
+   {
+    "n": "train",
+    "text": "Report-phishing add-in enabled for all email users?"
+   },
+   {
+    "n": "train",
+    "text": "Sandboxing for suspicious emails/attachments?"
+   },
+   {
+    "n": "train",
+    "text": "How repeat clickers are handled"
+   },
+   {
+    "n": "bk",
+    "text": "Backup media: tapes, disks, cloud"
+   },
+   {
+    "n": "bk",
+    "text": "Backups stored: MSSP, on premises, offline, offsite, secondary data center"
+   },
+   {
+    "n": "bk",
+    "text": "Overview of backup strategy and who has access to backup environment"
+   },
+   {
+    "n": "bk",
+    "text": "Backups subject to MFA?"
+   },
+   {
+    "n": "bk",
+    "text": "Backups segmented?"
+   },
+   {
+    "n": "bk",
+    "text": "Backups subject to virus/malware scanning?"
+   },
+   {
+    "n": "bk",
+    "text": "Backups access via PAM?"
+   },
+   {
+    "n": "bk",
+    "text": "Unique backup credentials stored separately from other user credentials?"
+   },
+   {
+    "n": "bk",
+    "text": "If encrypted, are encryption keys stored offline?"
+   },
+   {
+    "n": "bk",
+    "text": "Backup frequency to offsite storage (at least)"
+   },
+   {
+    "n": "bk",
+    "text": "Backup frequency to offline storage (at least)"
+   },
+   {
+    "n": "bk",
+    "text": "Frequency of full recovery test from backup"
+   },
+   {
+    "n": "rt",
+    "text": "Time until business is materially interrupted if critical systems unavailable"
+   }
+  ]
+ },
+ {
+  "id": "cfc_large_v21",
+  "carrier": "CFC",
+  "title": "Cyber Large Corporate (US) Insurance Application Form",
+  "formNumber": "(not shown)",
+  "edition": "v21; (c) 1999-2019",
+  "kind": "new_business",
+  "sourceUrl": "https://www.cfc.com/media/4570/cyber-large-application-us-v21.pdf",
+  "sheet": [
+   {
+    "n": "1.1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1.2",
+    "q": "year_established"
+   },
+   {
+    "n": "1.3",
+    "q": "employee_count"
+   },
+   {
+    "n": "1.3",
+    "q": "website_domains"
+   },
+   {
+    "n": "1.5",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "1.5",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "1.5",
+    "q": "revenue_next_12m"
+   },
+   {
+    "n": "2.1",
+    "q": "business_description"
+   },
+   {
+    "n": "2.2",
+    "q": "pct_revenue_online"
+   },
+   {
+    "n": "3.1",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "3.3",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "6.1",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "6.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "6.3",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "6.4",
+    "q": "eol_software"
+   },
+   {
+    "n": "6.5",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "6.6",
+    "q": "mfa_email"
+   },
+   {
+    "n": "6.16",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "7.6",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "8.1a",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "8.1b",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "8.1c",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "8.5",
+    "q": "rto_hours"
+   },
+   {
+    "n": "9.1",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "9.2c",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "9.2",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1.1",
+    "text": "Primary address"
+   },
+   {
+    "n": "1.4",
+    "text": "Financial year end date"
+   },
+   {
+    "n": "1.5",
+    "text": "Domestic revenue by year"
+   },
+   {
+    "n": "1.5",
+    "text": "Other territory revenue by year"
+   },
+   {
+    "n": "1.5",
+    "text": "Profit (loss) by year"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact name for updates"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact position"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact telephone"
+   },
+   {
+    "n": "2.2",
+    "text": "Revenue % sales direct to customer"
+   },
+   {
+    "n": "2.2",
+    "text": "Revenue % on contract or subscription basis"
+   },
+   {
+    "n": "2.3",
+    "text": "Percent of customers domiciled in US"
+   },
+   {
+    "n": "3.2",
+    "text": "Approach to encryption of sensitive/confidential data"
+   },
+   {
+    "n": "3.4",
+    "text": "Outsourcing contracts give full indemnification for breach of confidential data?"
+   },
+   {
+    "n": "4.1",
+    "text": "Top three critical applications: name, process, vendor, host, 24h outage impact"
+   },
+   {
+    "n": "5.1",
+    "text": "Overview of IT infrastructure, on-premise vs cloud"
+   },
+   {
+    "n": "5.2",
+    "text": "Approx number of servers"
+   },
+   {
+    "n": "5.2",
+    "text": "Approx number of desktops and laptops"
+   },
+   {
+    "n": "5.3",
+    "text": "Major IT implementations/migrations last year and planned"
+   },
+   {
+    "n": "5.4",
+    "text": "Who is responsible for IT security (role, name, email)"
+   },
+   {
+    "n": "5.5a",
+    "text": "Does that person have board level responsibility?"
+   },
+   {
+    "n": "5.5b",
+    "text": "Years in the role"
+   },
+   {
+    "n": "5.6a",
+    "text": "Annual IT budget"
+   },
+   {
+    "n": "5.6b",
+    "text": "Percent of IT budget spent on security"
+   },
+   {
+    "n": "5.7",
+    "text": "Full-time employees in IT department"
+   },
+   {
+    "n": "5.8",
+    "text": "Full-time employees dedicated to IT security"
+   },
+   {
+    "n": "5.9",
+    "text": "SOC details: hours, internal or outsourced"
+   },
+   {
+    "n": "6.4",
+    "text": "If yes: number of devices and compensating controls"
+   },
+   {
+    "n": "6.7",
+    "text": "MFA required for all cloud resources holding confidential data?"
+   },
+   {
+    "n": "6.8",
+    "text": "How privileged accounts are protected (internal MFA, PAM)"
+   },
+   {
+    "n": "6.9",
+    "text": "Non-IT users have admin rights on laptops/desktops?"
+   },
+   {
+    "n": "6.10",
+    "text": "Endpoint protection product(s) used"
+   },
+   {
+    "n": "6.11",
+    "text": "EDR product(s) used"
+   },
+   {
+    "n": "6.12",
+    "text": "Percent of workstations and servers with EDR"
+   },
+   {
+    "n": "6.13",
+    "text": "EDR monitored internally or externally managed"
+   },
+   {
+    "n": "6.14",
+    "text": "Controls limiting lateral movement (segmentation, RDP restrictions)"
+   },
+   {
+    "n": "6.15",
+    "text": "Internationally recognised information governance standards complied with"
+   },
+   {
+    "n": "6.17",
+    "text": "Controls implemented (phishing training, whitelisting, asset inventory, SPF, DB encryption, DLP, DDoS, DMARC, DNS filtering, PAM, IR plan, DKIM, IDS, email filtering, NGFW, SIEM, 2FA, threat intel, WAF, web filtering)"
+   },
+   {
+    "n": "6.18",
+    "text": "Software/provider name for each control ticked"
+   },
+   {
+    "n": "7.1",
+    "text": "Frequency of perimeter vulnerability scanning"
+   },
+   {
+    "n": "7.2",
+    "text": "Frequency of internal network vulnerability scanning"
+   },
+   {
+    "n": "7.3",
+    "text": "Percent of enterprise covered by scheduled scans"
+   },
+   {
+    "n": "7.4",
+    "text": "Frequency of penetration testing of network architecture"
+   },
+   {
+    "n": "7.5",
+    "text": "Implemented all high/critical recommendations from latest security tests?"
+   },
+   {
+    "n": "7.7",
+    "text": "PCI version currently compliant with"
+   },
+   {
+    "n": "7.8",
+    "text": "PCI certification date and QSA name"
+   },
+   {
+    "n": "7.9",
+    "text": "Internal/third-party security assessments in last 12 months"
+   },
+   {
+    "n": "8.2",
+    "text": "Ransomware tabletop exercise in last 12 months?"
+   },
+   {
+    "n": "8.3",
+    "text": "Disaster recovery facility for all critical systems and data?"
+   },
+   {
+    "n": "8.4",
+    "text": "High-level configuration of DR systems"
+   },
+   {
+    "n": "8.6",
+    "text": "Backup process: frequency, copies, media"
+   },
+   {
+    "n": "8.7",
+    "text": "Backups disconnected from and inaccessible through network?"
+   },
+   {
+    "n": "8.8",
+    "text": "How often restoration capabilities are tested"
+   },
+   {
+    "n": "8.9",
+    "text": "MFA restricts access to backups?"
+   },
+   {
+    "n": "9.2a",
+    "text": "Data breach over 500 records in last 5 years?"
+   },
+   {
+    "n": "9.2b",
+    "text": "Ever investigated by data protection or industry regulator over data security?"
+   }
+  ]
+ },
+ {
+  "id": "cfc_one_page_v10",
+  "carrier": "CFC",
+  "title": "Cyber Private Enterprise (US) Insurance Application Form (one page)",
+  "formNumber": "(not shown)",
+  "edition": "v10; (c) 1999-2024",
+  "kind": "new_business",
+  "sourceUrl": "https://webcdn.cfc.com/media/r5zfzedf/cyber-one-page-application-us-v10.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "industry"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "hdr",
+    "q": "pct_revenue_foreign"
+   },
+   {
+    "n": "ctl",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "ctl",
+    "q": "mfa_email"
+   },
+   {
+    "n": "inc",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Primary address"
+   },
+   {
+    "n": "hdr",
+    "text": "Last 12 months gross profit"
+   },
+   {
+    "n": "hdr",
+    "text": "IT security contact name"
+   },
+   {
+    "n": "hdr",
+    "text": "IT security contact position"
+   },
+   {
+    "n": "hdr",
+    "text": "IT security contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "IT security contact telephone"
+   },
+   {
+    "n": "ctl",
+    "text": "Offline disconnected backups, or cloud backups secured by MFA"
+   },
+   {
+    "n": "inc",
+    "text": "Cyber incidents in last 3 years by type"
+   },
+   {
+    "n": "inc",
+    "text": "Direct financial impact above $10,000?"
+   }
+  ]
+ },
+ {
+  "id": "cfc_combined_usa",
+  "carrier": "CFC",
+  "title": "Cyber Private Enterprise (US) Insurance Application Form, with Supplementary Application",
+  "formNumber": "(not shown)",
+  "edition": "(c) 1999-2018",
+  "kind": "new_business",
+  "sourceUrl": "https://www.cfc.com/media/1568/cyber-combined-application-usa.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "industry"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "hdr",
+    "q": "pct_revenue_foreign"
+   },
+   {
+    "n": "inc",
+    "q": "cyber_incident_description"
+   },
+   {
+    "n": "S1",
+    "q": "msp_used"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Primary address"
+   },
+   {
+    "n": "hdr",
+    "text": "Primary contact name"
+   },
+   {
+    "n": "hdr",
+    "text": "Primary contact position"
+   },
+   {
+    "n": "hdr",
+    "text": "Primary contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Primary contact telephone"
+   },
+   {
+    "n": "cov",
+    "text": "Cyber incident response limit options ($250k-$5m)"
+   },
+   {
+    "n": "cov",
+    "text": "Cyber & privacy liability limit options"
+   },
+   {
+    "n": "cov",
+    "text": "System damage & business interruption limit options"
+   },
+   {
+    "n": "cov",
+    "text": "Cyber crime limit options"
+   },
+   {
+    "n": "inc",
+    "text": "Cyber incidents in last 3 years by type"
+   },
+   {
+    "n": "inc",
+    "text": "Direct financial impact above $10,000?"
+   },
+   {
+    "n": "S1",
+    "text": "Approx operational expenditure on IT security last FY"
+   },
+   {
+    "n": "S1",
+    "text": "Approx capital expenditure on IT security last FY"
+   },
+   {
+    "n": "S1",
+    "text": "Expect to spend more, same or less this FY"
+   },
+   {
+    "n": "S1",
+    "text": "IT primarily managed in-house or outsourced"
+   },
+   {
+    "n": "S1",
+    "text": "Full-time employees in IT department"
+   },
+   {
+    "n": "S1",
+    "text": "Employees dedicated to IT security"
+   },
+   {
+    "n": "S1",
+    "text": "Job title responsible for IT security"
+   },
+   {
+    "n": "S1",
+    "text": "Years in that position"
+   },
+   {
+    "n": "S1",
+    "text": "Internationally recognized information governance standards complied with"
+   },
+   {
+    "n": "S1",
+    "text": "Cloud/service providers holding sensitive data or relied on (Adobe, AWS, Dropbox, Google, IBM, M365, Azure, Oracle, Rackspace, Salesforce, SAP, Workday)"
+   },
+   {
+    "n": "S2",
+    "text": "Controls implemented (endpoint protection, whitelisting, asset inventory, threat intel, DB encryption, DLP, DDoS, DMARC, DNS filtering, training, IR plan, IDS, SIEM, mobile encryption, pen tests, firewalls, 2FA, vuln scans, WAF, web filtering)"
+   },
+   {
+    "n": "S2",
+    "text": "Software/provider name for each control ticked"
+   }
+  ]
+ },
+ {
+  "id": "phly_nb_countrywide",
+  "carrier": "Philadelphia Insurance (PHLY)",
+  "title": "Cyber Security Liability Application",
+  "formNumber": "PI-CYB-014 (05/17)",
+  "edition": "04/2023 (footer date; form edition 05/17)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.phly.com/cms/assets/4K4QLyNuu9PpZUEduPKjHn/Application_-_Cyber_Security_Liability_-_Countrywide.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "I.2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "II",
+    "q": "cyber_current_coverage"
+   },
+   {
+    "n": "III.1",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "III.2",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "III.4",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "III.5",
+    "q": "claims_3y"
+   },
+   {
+    "n": "III.7",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "IV.1",
+    "q": "firewall"
+   },
+   {
+    "n": "IV.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "IV.5",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "IV.8",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "IV.9",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "IV.11a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "IV.11b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "IV.11c",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "IV.12",
+    "q": "rto_hours"
+   },
+   {
+    "n": "IV.13",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "IV.19",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "V.1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "V.1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "V.3",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "V.4",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "VI.1",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "VI.3c",
+    "q": "media_legal_review"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact (name; telephone in MT variant)"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Applicant telephone"
+   },
+   {
+    "n": "hdr",
+    "text": "Annual revenue from online sales or services: US/Canada, other, total"
+   },
+   {
+    "n": "I.1",
+    "text": "Collects, stores or processes PII?"
+   },
+   {
+    "n": "I.1",
+    "text": "PII types: bank account, card numbers, driver license, PHI, SSN, other"
+   },
+   {
+    "n": "II",
+    "text": "Requested limit/deductible for each of 8 insuring agreements A-H (A digital assets, B BI/EE [time retention], C extortion, D security event costs, E network security & privacy, F employee privacy, G media, H cyber terrorism)"
+   },
+   {
+    "n": "III.3",
+    "text": "In past 3 years, anyone alleged you caused damage to their computer systems?"
+   },
+   {
+    "n": "III.6",
+    "text": "In past 3 years, subject of regulatory/administrative investigation for privacy violations?"
+   },
+   {
+    "n": "IV.1a",
+    "text": "How often are firewall rules reviewed?"
+   },
+   {
+    "n": "IV.1b",
+    "text": "When was a firewall rule last removed/deactivated?"
+   },
+   {
+    "n": "IV.3",
+    "text": "Virus scans of emails, downloads and portable devices?"
+   },
+   {
+    "n": "IV.4",
+    "text": "Restrict access to sensitive client/customer/employee/third-party information?"
+   },
+   {
+    "n": "IV.6",
+    "text": "Physical security controls restricting access to computer systems and sensitive paper records?"
+   },
+   {
+    "n": "IV.7",
+    "text": "Role-based controls/procedures for access to critical systems, applications, records?"
+   },
+   {
+    "n": "IV.10",
+    "text": "Designated individual/group for information security and compliance; check Risk Mgmt Dept, CIO/CISO, other"
+   },
+   {
+    "n": "IV.11c",
+    "text": "Sensitive data accessible via mobile devices, laptops or portable media?"
+   },
+   {
+    "n": "IV.13",
+    "text": "If yes, how frequently?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Undergone an information security/privacy compliance evaluation (who, date, type; attach copy)?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Were all recommendations implemented and deficiencies corrected?"
+   },
+   {
+    "n": "IV.15",
+    "text": "Outsource critical network/computer system or internet presence? If yes, check providers by category: ISP, backup/co-location/data recovery, payment processing, cloud/ASP/SaaS/hosting (named-vendor checklist)"
+   },
+   {
+    "n": "IV.16",
+    "text": "Program to periodically test data security controls?"
+   },
+   {
+    "n": "IV.17",
+    "text": "Written contracts enforcing your security policy with third-party service providers?"
+   },
+   {
+    "n": "IV.18",
+    "text": "Do those contracts have hold-harmless/indemnity clauses in your favor?"
+   },
+   {
+    "n": "IV.20",
+    "text": "Document destruction and retention policy?"
+   },
+   {
+    "n": "IV.21",
+    "text": "Monitor network in real time for intrusions or performance abnormalities?"
+   },
+   {
+    "n": "V.1",
+    "text": "Achieved compliance with GLBA"
+   },
+   {
+    "n": "V.2",
+    "text": "Hiring screening for employees/contractors: drug test, criminal, education, work history, credit, other"
+   },
+   {
+    "n": "V.3",
+    "text": "If yes, published within company (intranet, handbook)?"
+   },
+   {
+    "n": "V.5",
+    "text": "Formal written privacy policy?"
+   },
+   {
+    "n": "V.5",
+    "text": "If yes, reviewed/approved by legal counsel?"
+   },
+   {
+    "n": "V.6",
+    "text": "Systems/procedures ready to honor opt-out of sharing non-public personal info with non-affiliates?"
+   },
+   {
+    "n": "V.7",
+    "text": "Require transmission of personal customer info (card numbers, contact info) via internet-based services?"
+   },
+   {
+    "n": "VI.2",
+    "text": "Products/services subject of copyright, patent or trademark infringement allegations?"
+   },
+   {
+    "n": "VI.3",
+    "text": "Organization uses social media?"
+   },
+   {
+    "n": "VI.3a",
+    "text": "Postings monitored?"
+   },
+   {
+    "n": "VI.3b",
+    "text": "Formal procedures for complaints?"
+   }
+  ]
+ },
+ {
+  "id": "phly_nb_mt",
+  "carrier": "Philadelphia Insurance (PHLY)",
+  "title": "Cyber Security Liability Application - Montana",
+  "formNumber": "PI-CYB-014 MT (08/23)",
+  "edition": "12/2023 (footer date; form edition 08/23)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.phly.com/cms/assets/57BMktxov80wu1g3jOvPkr/New_Business_-_Cyber_-_MT.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "I.2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "II",
+    "q": "cyber_current_coverage"
+   },
+   {
+    "n": "III.1",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "III.2",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "III.4",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "III.5",
+    "q": "claims_3y"
+   },
+   {
+    "n": "III.7",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "IV.1",
+    "q": "firewall"
+   },
+   {
+    "n": "IV.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "IV.5",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "IV.8",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "IV.9",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "IV.11a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "IV.11b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "IV.11c",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "IV.12",
+    "q": "rto_hours"
+   },
+   {
+    "n": "IV.13",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "IV.19",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "V.1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "V.1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "V.3",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "V.4",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "VI.1",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "VI.3c",
+    "q": "media_legal_review"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact (name and phone)"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Applicant telephone"
+   },
+   {
+    "n": "hdr",
+    "text": "Annual revenue from online sales or services: US/Canada, other, total"
+   },
+   {
+    "n": "I.1",
+    "text": "Collects, stores or processes PII?"
+   },
+   {
+    "n": "I.1",
+    "text": "PII types: bank account, card numbers, driver license, PHI, SSN, other"
+   },
+   {
+    "n": "II",
+    "text": "Requested limit/deductible for each of 8 insuring agreements A-H (A digital assets, B BI/EE [time retention], C extortion, D security event costs, E network security & privacy, F employee privacy, G media, H cyber terrorism)"
+   },
+   {
+    "n": "III.3",
+    "text": "In past 3 years, anyone alleged you caused damage to their computer systems?"
+   },
+   {
+    "n": "III.6",
+    "text": "In past 3 years, subject of regulatory/administrative investigation for privacy violations?"
+   },
+   {
+    "n": "IV.1a",
+    "text": "How often are firewall rules reviewed?"
+   },
+   {
+    "n": "IV.1b",
+    "text": "When was a firewall rule last removed/deactivated?"
+   },
+   {
+    "n": "IV.3",
+    "text": "Virus scans of emails, downloads and portable devices?"
+   },
+   {
+    "n": "IV.4",
+    "text": "Restrict access to sensitive client/customer/employee/third-party information?"
+   },
+   {
+    "n": "IV.6",
+    "text": "Physical security controls restricting access to computer systems and sensitive paper records?"
+   },
+   {
+    "n": "IV.7",
+    "text": "Role-based controls/procedures for access to critical systems, applications, records?"
+   },
+   {
+    "n": "IV.10",
+    "text": "Designated individual/group for information security and compliance; check Risk Mgmt Dept, CIO/CISO, other"
+   },
+   {
+    "n": "IV.11c",
+    "text": "Sensitive data accessible via mobile devices, laptops or portable media?"
+   },
+   {
+    "n": "IV.13",
+    "text": "If yes, how frequently?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Undergone an information security/privacy compliance evaluation (who, date, type; attach copy)?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Were all recommendations implemented and deficiencies corrected?"
+   },
+   {
+    "n": "IV.15",
+    "text": "Outsource critical network/computer system or internet presence? If yes, check providers by category: ISP, backup/co-location/data recovery, payment processing, cloud/ASP/SaaS/hosting (named-vendor checklist)"
+   },
+   {
+    "n": "IV.16",
+    "text": "Program to periodically test data security controls?"
+   },
+   {
+    "n": "IV.17",
+    "text": "Written contracts enforcing your security policy with third-party service providers?"
+   },
+   {
+    "n": "IV.18",
+    "text": "Do those contracts have hold-harmless/indemnity clauses in your favor?"
+   },
+   {
+    "n": "IV.20",
+    "text": "Document destruction and retention policy?"
+   },
+   {
+    "n": "IV.21",
+    "text": "Monitor network in real time for intrusions or performance abnormalities?"
+   },
+   {
+    "n": "V.1",
+    "text": "Achieved compliance with GLBA"
+   },
+   {
+    "n": "V.2",
+    "text": "Hiring screening for employees/contractors: drug test, criminal, education, work history, credit, other"
+   },
+   {
+    "n": "V.3",
+    "text": "If yes, published within company (intranet, handbook)?"
+   },
+   {
+    "n": "V.5",
+    "text": "Formal written privacy policy?"
+   },
+   {
+    "n": "V.5",
+    "text": "If yes, reviewed/approved by legal counsel?"
+   },
+   {
+    "n": "V.6",
+    "text": "Systems/procedures ready to honor opt-out of sharing non-public personal info with non-affiliates?"
+   },
+   {
+    "n": "V.7",
+    "text": "Require transmission of personal customer info (card numbers, contact info) via internet-based services?"
+   },
+   {
+    "n": "VI.2",
+    "text": "Products/services subject of copyright, patent or trademark infringement allegations?"
+   },
+   {
+    "n": "VI.3",
+    "text": "Organization uses social media?"
+   },
+   {
+    "n": "VI.3a",
+    "text": "Postings monitored?"
+   },
+   {
+    "n": "VI.3b",
+    "text": "Formal procedures for complaints?"
+   }
+  ]
+ },
+ {
+  "id": "phly_nb_fl",
+  "carrier": "Philadelphia Insurance (PHLY)",
+  "title": "Cyber Security Liability Application - Florida",
+  "formNumber": "PI-CYB-014 FL (05/17)",
+  "edition": "04/2023 (footer date; form edition 05/17)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.phly.com/cms/assets/4MQQ1iu4U2F5rUHcRTxBkX/Application_-_Cyber_Security_Liability_-_FL.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "I.2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "II",
+    "q": "cyber_current_coverage"
+   },
+   {
+    "n": "III.1",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "III.2",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "III.4",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "III.5",
+    "q": "claims_3y"
+   },
+   {
+    "n": "III.7",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "IV.1",
+    "q": "firewall"
+   },
+   {
+    "n": "IV.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "IV.5",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "IV.8",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "IV.9",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "IV.11a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "IV.11b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "IV.11c",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "IV.12",
+    "q": "rto_hours"
+   },
+   {
+    "n": "IV.13",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "IV.19",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "V.1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "V.1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "V.3",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "V.4",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "VI.1",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "VI.3c",
+    "q": "media_legal_review"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact (name; telephone in MT variant)"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Applicant telephone"
+   },
+   {
+    "n": "hdr",
+    "text": "Annual revenue from online sales or services: US/Canada, other, total"
+   },
+   {
+    "n": "I.1",
+    "text": "Collects, stores or processes PII?"
+   },
+   {
+    "n": "I.1",
+    "text": "PII types: bank account, card numbers, driver license, PHI, SSN, other"
+   },
+   {
+    "n": "II",
+    "text": "Requested limit/deductible for each of 8 insuring agreements A-H (A digital assets, B BI/EE [time retention], C extortion, D security event costs, E network security & privacy, F employee privacy, G media, H cyber terrorism)"
+   },
+   {
+    "n": "III.3",
+    "text": "In past 3 years, anyone alleged you caused damage to their computer systems?"
+   },
+   {
+    "n": "III.6",
+    "text": "In past 3 years, subject of regulatory/administrative investigation for privacy violations?"
+   },
+   {
+    "n": "IV.1a",
+    "text": "How often are firewall rules reviewed?"
+   },
+   {
+    "n": "IV.1b",
+    "text": "When was a firewall rule last removed/deactivated?"
+   },
+   {
+    "n": "IV.3",
+    "text": "Virus scans of emails, downloads and portable devices?"
+   },
+   {
+    "n": "IV.4",
+    "text": "Restrict access to sensitive client/customer/employee/third-party information?"
+   },
+   {
+    "n": "IV.6",
+    "text": "Physical security controls restricting access to computer systems and sensitive paper records?"
+   },
+   {
+    "n": "IV.7",
+    "text": "Role-based controls/procedures for access to critical systems, applications, records?"
+   },
+   {
+    "n": "IV.10",
+    "text": "Designated individual/group for information security and compliance; check Risk Mgmt Dept, CIO/CISO, other"
+   },
+   {
+    "n": "IV.11c",
+    "text": "Sensitive data accessible via mobile devices, laptops or portable media?"
+   },
+   {
+    "n": "IV.13",
+    "text": "If yes, how frequently?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Undergone an information security/privacy compliance evaluation (who, date, type; attach copy)?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Were all recommendations implemented and deficiencies corrected?"
+   },
+   {
+    "n": "IV.15",
+    "text": "Outsource critical network/computer system or internet presence? If yes, check providers by category: ISP, backup/co-location/data recovery, payment processing, cloud/ASP/SaaS/hosting (named-vendor checklist)"
+   },
+   {
+    "n": "IV.16",
+    "text": "Program to periodically test data security controls?"
+   },
+   {
+    "n": "IV.17",
+    "text": "Written contracts enforcing your security policy with third-party service providers?"
+   },
+   {
+    "n": "IV.18",
+    "text": "Do those contracts have hold-harmless/indemnity clauses in your favor?"
+   },
+   {
+    "n": "IV.20",
+    "text": "Document destruction and retention policy?"
+   },
+   {
+    "n": "IV.21",
+    "text": "Monitor network in real time for intrusions or performance abnormalities?"
+   },
+   {
+    "n": "V.1",
+    "text": "Achieved compliance with GLBA"
+   },
+   {
+    "n": "V.2",
+    "text": "Hiring screening for employees/contractors: drug test, criminal, education, work history, credit, other"
+   },
+   {
+    "n": "V.3",
+    "text": "If yes, published within company (intranet, handbook)?"
+   },
+   {
+    "n": "V.5",
+    "text": "Formal written privacy policy?"
+   },
+   {
+    "n": "V.5",
+    "text": "If yes, reviewed/approved by legal counsel?"
+   },
+   {
+    "n": "V.6",
+    "text": "Systems/procedures ready to honor opt-out of sharing non-public personal info with non-affiliates?"
+   },
+   {
+    "n": "V.7",
+    "text": "Require transmission of personal customer info (card numbers, contact info) via internet-based services?"
+   },
+   {
+    "n": "VI.2",
+    "text": "Products/services subject of copyright, patent or trademark infringement allegations?"
+   },
+   {
+    "n": "VI.3",
+    "text": "Organization uses social media?"
+   },
+   {
+    "n": "VI.3a",
+    "text": "Postings monitored?"
+   },
+   {
+    "n": "VI.3b",
+    "text": "Formal procedures for complaints?"
+   }
+  ]
+ },
+ {
+  "id": "phly_ren_countrywide",
+  "carrier": "Philadelphia Insurance (PHLY)",
+  "title": "Cyber Security Liability Renewal Application",
+  "formNumber": "PI-CYB-021 05/17",
+  "edition": "04/2023 (footer date; form edition 05/17)",
+  "kind": "renewal",
+  "sourceUrl": "https://www.phly.com/cms/assets/5tR9am7ELghvHSuO0KX8go/Renewal_-_Cyber_-_Countrywide.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "I.2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "III.1",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "III.2",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "III.4",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "III.5",
+    "q": "claims_3y"
+   },
+   {
+    "n": "IV.1",
+    "q": "firewall"
+   },
+   {
+    "n": "IV.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "IV.5",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "IV.8",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "IV.9",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "IV.11a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "IV.11b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "IV.11c",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "IV.12",
+    "q": "rto_hours"
+   },
+   {
+    "n": "IV.13",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "IV.19",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "V.1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "V.1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "V.3",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "V.4",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "VI.1",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "VI.3c",
+    "q": "media_legal_review"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact (name; telephone in MT variant)"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Applicant telephone"
+   },
+   {
+    "n": "hdr",
+    "text": "Annual revenue from online sales or services: US/Canada, other, total"
+   },
+   {
+    "n": "I.1",
+    "text": "Collects, stores or processes PII?"
+   },
+   {
+    "n": "I.1",
+    "text": "PII types: bank account, card numbers, driver license, PHI, SSN, other"
+   },
+   {
+    "n": "II",
+    "text": "Requested limit/deductible for each of 8 insuring agreements A-H (A digital assets, B BI/EE [time retention], C extortion, D security event costs, E network security & privacy, F employee privacy, G media, H cyber terrorism) (leave blank if no changes)"
+   },
+   {
+    "n": "III.3",
+    "text": "Since last application, anyone alleged you caused damage to their computer systems?"
+   },
+   {
+    "n": "III.6",
+    "text": "Since last application, subject of regulatory/administrative investigation for privacy violations?"
+   },
+   {
+    "n": "IV.1a",
+    "text": "How often are firewall rules reviewed?"
+   },
+   {
+    "n": "IV.1b",
+    "text": "When was a firewall rule last removed/deactivated?"
+   },
+   {
+    "n": "IV.3",
+    "text": "Virus scans of emails, downloads and portable devices?"
+   },
+   {
+    "n": "IV.4",
+    "text": "Restrict access to sensitive client/customer/employee/third-party information?"
+   },
+   {
+    "n": "IV.6",
+    "text": "Physical security controls restricting access to computer systems and sensitive paper records?"
+   },
+   {
+    "n": "IV.7",
+    "text": "Role-based controls/procedures for access to critical systems, applications, records?"
+   },
+   {
+    "n": "IV.10",
+    "text": "Designated individual/group for information security and compliance; check Risk Mgmt Dept, CIO/CISO, other"
+   },
+   {
+    "n": "IV.11c",
+    "text": "Sensitive data accessible via mobile devices, laptops or portable media?"
+   },
+   {
+    "n": "IV.13",
+    "text": "If yes, how frequently?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Undergone an information security/privacy compliance evaluation (who, date, type; attach copy)?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Were all recommendations implemented and deficiencies corrected?"
+   },
+   {
+    "n": "IV.15",
+    "text": "Outsource critical network/computer system or internet presence? If yes, check providers by category: ISP, backup/co-location/data recovery, payment processing, cloud/ASP/SaaS/hosting (named-vendor checklist)"
+   },
+   {
+    "n": "IV.16",
+    "text": "Program to periodically test data security controls?"
+   },
+   {
+    "n": "IV.17",
+    "text": "Written contracts enforcing your security policy with third-party service providers?"
+   },
+   {
+    "n": "IV.18",
+    "text": "Do those contracts have hold-harmless/indemnity clauses in your favor?"
+   },
+   {
+    "n": "IV.20",
+    "text": "Document destruction and retention policy?"
+   },
+   {
+    "n": "IV.21",
+    "text": "Monitor network in real time for intrusions or performance abnormalities?"
+   },
+   {
+    "n": "V.1",
+    "text": "Achieved compliance with GLBA"
+   },
+   {
+    "n": "V.2",
+    "text": "Hiring screening for employees/contractors: drug test, criminal, education, work history, credit, other"
+   },
+   {
+    "n": "V.3",
+    "text": "If yes, published within company (intranet, handbook)?"
+   },
+   {
+    "n": "V.5",
+    "text": "Formal written privacy policy?"
+   },
+   {
+    "n": "V.5",
+    "text": "If yes, reviewed/approved by legal counsel?"
+   },
+   {
+    "n": "V.6",
+    "text": "Systems/procedures ready to honor opt-out of sharing non-public personal info with non-affiliates?"
+   },
+   {
+    "n": "V.7",
+    "text": "Require transmission of personal customer info (card numbers, contact info) via internet-based services?"
+   },
+   {
+    "n": "VI.2",
+    "text": "Products/services subject of copyright, patent or trademark infringement allegations?"
+   },
+   {
+    "n": "VI.3",
+    "text": "Organization uses social media?"
+   },
+   {
+    "n": "VI.3a",
+    "text": "Postings monitored?"
+   },
+   {
+    "n": "VI.3b",
+    "text": "Formal procedures for complaints?"
+   }
+  ]
+ },
+ {
+  "id": "phly_ren_ny",
+  "carrier": "Philadelphia Insurance (PHLY)",
+  "title": "Cyber Security Liability Renewal Application - New York",
+  "formNumber": "PI-CYB-021 NY 05/17",
+  "edition": "04/2023 (footer date; form edition 05/17)",
+  "kind": "renewal",
+  "sourceUrl": "https://www.phly.com/cms/assets/6KXd6jAzxZclplECpig8RD/Renewal_-_Cyber_-_NY.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "employee_count"
+   },
+   {
+    "n": "hdr",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "I.2",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "III.1",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "III.2",
+    "q": "network_outage_6h"
+   },
+   {
+    "n": "III.4",
+    "q": "media_complaints_3y"
+   },
+   {
+    "n": "III.5",
+    "q": "claims_3y"
+   },
+   {
+    "n": "IV.1",
+    "q": "firewall"
+   },
+   {
+    "n": "IV.2",
+    "q": "patch_process"
+   },
+   {
+    "n": "IV.5",
+    "q": "offboarding_access_termination"
+   },
+   {
+    "n": "IV.8",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "IV.9",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "IV.11a",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "IV.11b",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "IV.11c",
+    "q": "encryption_endpoints"
+   },
+   {
+    "n": "IV.12",
+    "q": "rto_hours"
+   },
+   {
+    "n": "IV.13",
+    "q": "logging_monitoring"
+   },
+   {
+    "n": "IV.19",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "V.1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "V.1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "V.3",
+    "q": "written_security_policies"
+   },
+   {
+    "n": "V.4",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "VI.1",
+    "q": "media_content_controls"
+   },
+   {
+    "n": "VI.3c",
+    "q": "media_legal_review"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact (name; telephone in MT variant)"
+   },
+   {
+    "n": "hdr",
+    "text": "Risk management contact email"
+   },
+   {
+    "n": "hdr",
+    "text": "Applicant telephone"
+   },
+   {
+    "n": "hdr",
+    "text": "Annual revenue from online sales or services: US/Canada, other, total"
+   },
+   {
+    "n": "I.1",
+    "text": "Collects, stores or processes PII?"
+   },
+   {
+    "n": "I.1",
+    "text": "PII types: bank account, card numbers, driver license, PHI, SSN, other"
+   },
+   {
+    "n": "II",
+    "text": "Requested limit/deductible for each of 8 insuring agreements A-H (A digital assets, B BI/EE [time retention], C extortion, D security event costs, E network security & privacy, F employee privacy, G media, H cyber terrorism) (leave blank if no changes)"
+   },
+   {
+    "n": "III.3",
+    "text": "Since last application, anyone alleged you caused damage to their computer systems?"
+   },
+   {
+    "n": "III.6",
+    "text": "Since last application, subject of regulatory/administrative investigation for privacy violations?"
+   },
+   {
+    "n": "IV.1a",
+    "text": "How often are firewall rules reviewed?"
+   },
+   {
+    "n": "IV.1b",
+    "text": "When was a firewall rule last removed/deactivated?"
+   },
+   {
+    "n": "IV.3",
+    "text": "Virus scans of emails, downloads and portable devices?"
+   },
+   {
+    "n": "IV.4",
+    "text": "Restrict access to sensitive client/customer/employee/third-party information?"
+   },
+   {
+    "n": "IV.6",
+    "text": "Physical security controls restricting access to computer systems and sensitive paper records?"
+   },
+   {
+    "n": "IV.7",
+    "text": "Role-based controls/procedures for access to critical systems, applications, records?"
+   },
+   {
+    "n": "IV.10",
+    "text": "Designated individual/group for information security and compliance; check Risk Mgmt Dept, CIO/CISO, other"
+   },
+   {
+    "n": "IV.11c",
+    "text": "Sensitive data accessible via mobile devices, laptops or portable media?"
+   },
+   {
+    "n": "IV.13",
+    "text": "If yes, how frequently?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Undergone an information security/privacy compliance evaluation (who, date, type; attach copy)?"
+   },
+   {
+    "n": "IV.14",
+    "text": "Were all recommendations implemented and deficiencies corrected?"
+   },
+   {
+    "n": "IV.15",
+    "text": "Outsource critical network/computer system or internet presence? If yes, check providers by category: ISP, backup/co-location/data recovery, payment processing, cloud/ASP/SaaS/hosting (named-vendor checklist)"
+   },
+   {
+    "n": "IV.16",
+    "text": "Program to periodically test data security controls?"
+   },
+   {
+    "n": "IV.17",
+    "text": "Written contracts enforcing your security policy with third-party service providers?"
+   },
+   {
+    "n": "IV.18",
+    "text": "Do those contracts have hold-harmless/indemnity clauses in your favor?"
+   },
+   {
+    "n": "IV.20",
+    "text": "Document destruction and retention policy?"
+   },
+   {
+    "n": "IV.21",
+    "text": "Monitor network in real time for intrusions or performance abnormalities?"
+   },
+   {
+    "n": "V.1",
+    "text": "Achieved compliance with GLBA"
+   },
+   {
+    "n": "V.2",
+    "text": "Hiring screening for employees/contractors: drug test, criminal, education, work history, credit, other"
+   },
+   {
+    "n": "V.3",
+    "text": "If yes, published within company (intranet, handbook)?"
+   },
+   {
+    "n": "V.5",
+    "text": "Formal written privacy policy?"
+   },
+   {
+    "n": "V.5",
+    "text": "If yes, reviewed/approved by legal counsel?"
+   },
+   {
+    "n": "V.6",
+    "text": "Systems/procedures ready to honor opt-out of sharing non-public personal info with non-affiliates?"
+   },
+   {
+    "n": "V.7",
+    "text": "Require transmission of personal customer info (card numbers, contact info) via internet-based services?"
+   },
+   {
+    "n": "VI.2",
+    "text": "Products/services subject of copyright, patent or trademark infringement allegations?"
+   },
+   {
+    "n": "VI.3",
+    "text": "Organization uses social media?"
+   },
+   {
+    "n": "VI.3a",
+    "text": "Postings monitored?"
+   },
+   {
+    "n": "VI.3b",
+    "text": "Formal procedures for complaints?"
+   }
+  ]
+ },
+ {
+  "id": "markel_cyber360",
+  "carrier": "Markel",
+  "title": "Markel Cyber 360 Insurance Application",
+  "formNumber": "MACY 5001 03 20",
+  "edition": "03/20 (footer \"MACY 5001 03 20\"); copy on a third-party broker site, publication date not shown",
+  "kind": "new_business",
+  "sourceUrl": "https://medjames.com/assets/insurance-application/cyber-protection-package-general-and-professional-liability",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "naics"
+   },
+   {
+    "n": "hdr",
+    "q": "entity_type"
+   },
+   {
+    "n": "1",
+    "q": "business_description"
+   },
+   {
+    "n": "2a",
+    "q": "employee_count"
+   },
+   {
+    "n": "2a",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "2a",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "2a",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "2a",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "2b",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "2c",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "2d",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "3c",
+    "q": "patch_process"
+   },
+   {
+    "n": "3f",
+    "q": "written_security_policies"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Phone, fax, email"
+   },
+   {
+    "n": "hdr",
+    "text": "Mailing address"
+   },
+   {
+    "n": "hdr",
+    "text": "Primary business address"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact person and phone number"
+   },
+   {
+    "n": "2a",
+    "text": "Revenue from e-commerce (recent FY and projection)"
+   },
+   {
+    "n": "2a",
+    "text": "Number of servers"
+   },
+   {
+    "n": "2a",
+    "text": "Number of desktops or workstations"
+   },
+   {
+    "n": "2a",
+    "text": "Number of portable devices"
+   },
+   {
+    "n": "2a",
+    "text": "Number of office locations"
+   },
+   {
+    "n": "2b",
+    "text": "Handles cards, financial info, PHI, biometric, geolocation, SSN/national ID, other private data (Y/N each)"
+   },
+   {
+    "n": "2c",
+    "text": "How long private data is retained"
+   },
+   {
+    "n": "2c",
+    "text": "Method used to dispose of private data"
+   },
+   {
+    "n": "2c",
+    "text": "Compliant with all federal/state laws on private data transmission, storage, disposal"
+   },
+   {
+    "n": "2d",
+    "text": "Describe encryption method used"
+   },
+   {
+    "n": "3a",
+    "text": "Uses internal staff to manage IT systems"
+   },
+   {
+    "n": "3b",
+    "text": "Dedicated internal senior manager for information security and privacy"
+   },
+   {
+    "n": "3c",
+    "text": "Describe IT infrastructure in place"
+   },
+   {
+    "n": "3c",
+    "text": "Amount invested in IT infrastructure budget"
+   },
+   {
+    "n": "3c",
+    "text": "Expects increase or reduction in IT budget in next 12 months"
+   },
+   {
+    "n": "3d",
+    "text": "Significant system upgrades/overhauls planned in next 12 months"
+   },
+   {
+    "n": "3d",
+    "text": "Roll-back plan exists if migration cannot be completed"
+   },
+   {
+    "n": "3d",
+    "text": "Extensive testing before launch"
+   },
+   {
+    "n": "3e",
+    "text": "Types of software deployed and primary function"
+   }
+  ]
+ },
+ {
+  "id": "markel_cyber360_supp",
+  "carrier": "Markel",
+  "title": "Markel Cyber 360 Insurance Supplemental Application",
+  "formNumber": "MAFA 0009 05 22",
+  "edition": "05/22",
+  "kind": "supplemental_other",
+  "sourceUrl": "https://content.markel.com/api/public/content/cyber-360-supplemental",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "General 1a",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "General 1a",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "General 1a",
+    "q": "revenue_next_12m"
+   },
+   {
+    "n": "General 1a",
+    "q": "employee_count"
+   },
+   {
+    "n": "General 1b",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "General 2",
+    "q": "mna_12m"
+   },
+   {
+    "n": "Access Controls 2",
+    "q": "mfa_privileged"
+   },
+   {
+    "n": "Access Controls 3",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "Internal Security 6",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "Internal Security 7",
+    "q": "eol_software"
+   },
+   {
+    "n": "Internal Security 8",
+    "q": "rto_hours"
+   },
+   {
+    "n": "Internal Security 9",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "Internal Security 9",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "Internal Security 9",
+    "q": "bcp_drp_tested"
+   },
+   {
+    "n": "Internal Security 14",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "Internal Security 15",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "Internal Security 15",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "Internal Security 15",
+    "q": "encryption_mobile"
+   },
+   {
+    "n": "Backup 1",
+    "q": "backup_frequency"
+   },
+   {
+    "n": "Backup 3",
+    "q": "backup_encrypted"
+   },
+   {
+    "n": "Backup 3",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "Backup 3",
+    "q": "backup_immutable"
+   },
+   {
+    "n": "Supply Chain 7",
+    "q": "dual_approval_wire"
+   },
+   {
+    "n": "Supply Chain 8",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "Training 1",
+    "q": "phishing_training_frequency"
+   },
+   {
+    "n": "Training 2",
+    "q": "fundstransfer_training"
+   },
+   {
+    "n": "PCI 1",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "PCI 1",
+    "q": "pci_level"
+   },
+   {
+    "n": "PCI 3",
+    "q": "outsource_payment_processing"
+   },
+   {
+    "n": "PCI 7",
+    "q": "antivirus"
+   },
+   {
+    "n": "Other Insurance 1",
+    "q": "cyber_current_coverage"
+   },
+   {
+    "n": "Other Insurance 3",
+    "q": "claims_3y"
+   },
+   {
+    "n": "Other Insurance 4",
+    "q": "known_circumstances"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Primary business address, city, state, zip"
+   },
+   {
+    "n": "hdr",
+    "text": "Information security contact person, email, phone"
+   },
+   {
+    "n": "hdr",
+    "text": "Contact's role (IT Director, Security Ops, IT Security, Analyst, InfoSec Director, other)"
+   },
+   {
+    "n": "General 1a",
+    "text": "US revenue (recent FY, current projection, next year)"
+   },
+   {
+    "n": "General 1a",
+    "text": "Foreign revenue (recent FY, current projection, next year)"
+   },
+   {
+    "n": "General 1a",
+    "text": "Number of endpoints (three periods)"
+   },
+   {
+    "n": "General 1b",
+    "text": "Handles payment card, financial, PHI, biometric, geolocation, SSN/national ID, other PII (Y/N each)"
+   },
+   {
+    "n": "General 3",
+    "text": "Four largest customer engagements, past 2 years: client, product/service, revenue"
+   },
+   {
+    "n": "General 4",
+    "text": "Written contracts for all service/product engagements with all customers"
+   },
+   {
+    "n": "General 4",
+    "text": "If no, percentage of time written contracts are used"
+   },
+   {
+    "n": "Data Privacy 1",
+    "text": "Has designated a Chief Privacy Officer (else responsible position)"
+   },
+   {
+    "n": "Data Privacy 2",
+    "text": "Documented company-wide Privacy Policy"
+   },
+   {
+    "n": "Data Privacy 2",
+    "text": "How often the Privacy Policy is reviewed"
+   },
+   {
+    "n": "Data Privacy 3",
+    "text": "Compliant with all applicable laws on data transmission, storage, disposal (describe if no)"
+   },
+   {
+    "n": "Data Privacy 4",
+    "text": "Compliance verified by internal counsel, outside counsel, automated privacy tool (Y/N each; product)"
+   },
+   {
+    "n": "Data Privacy 5",
+    "text": "Process for customers to opt in/out of communications"
+   },
+   {
+    "n": "Access Controls 1",
+    "text": "Has designated a CISO (else position responsible for computer and data security)"
+   },
+   {
+    "n": "Access Controls 2",
+    "text": "MFA required for all cloud resources including Office365"
+   },
+   {
+    "n": "Access Controls 2",
+    "text": "MFA required for all third parties/vendors/contractors"
+   },
+   {
+    "n": "Access Controls 4",
+    "text": "Allows local admin rights on workstations"
+   },
+   {
+    "n": "Access Controls 5",
+    "text": "RDP disabled; if not, VPN / MFA / RDP honeypots in place"
+   },
+   {
+    "n": "Access Controls 6",
+    "text": "Admin/privileged accounts use a PAM tool (product)"
+   },
+   {
+    "n": "Access Controls 7",
+    "text": "Deploys Zero Trust framework requiring continuous authentication and validation"
+   },
+   {
+    "n": "Access Controls 8",
+    "text": "Uses geo-fencing, MFA, conditional access, risk-based access, CASB for SaaS (Y/N each)"
+   },
+   {
+    "n": "Internal Security 1",
+    "text": "Uses an EDR tool; products"
+   },
+   {
+    "n": "Internal Security 1",
+    "text": "EDR has AI/automated enforcement enabled"
+   },
+   {
+    "n": "Internal Security 1",
+    "text": "If so, rules based / behavioral / no automated enforcement"
+   },
+   {
+    "n": "Internal Security 1",
+    "text": "Percent of servers and endpoints visible to EDR"
+   },
+   {
+    "n": "Internal Security 2",
+    "text": "Uses an endpoint protection (EPP) tool; products"
+   },
+   {
+    "n": "Internal Security 3",
+    "text": "Uses a DLP tool; products"
+   },
+   {
+    "n": "Internal Security 4",
+    "text": "Uses O365; MFA, ATP, macros disabled by default implemented (else email monitoring products)"
+   },
+   {
+    "n": "Internal Security 4",
+    "text": "If no O365, products used for email monitoring"
+   },
+   {
+    "n": "Internal Security 5",
+    "text": "SIEM operated and monitored by SOC/MSSP 24x7, 9x5, internal staff by email, or none"
+   },
+   {
+    "n": "Internal Security 9",
+    "text": "Briefly describe the plans"
+   },
+   {
+    "n": "Internal Security 10",
+    "text": "Alternative facilities available if network shut down or fails"
+   },
+   {
+    "n": "Internal Security 11",
+    "text": "BCP contemplates disruptions due to outsourced providers"
+   },
+   {
+    "n": "Internal Security 11a",
+    "text": "If so, is it tested"
+   },
+   {
+    "n": "Internal Security 12",
+    "text": "Plan requires redundant providers for same services"
+   },
+   {
+    "n": "Internal Security 13",
+    "text": "IRP specifically addresses ransomware scenarios"
+   },
+   {
+    "n": "Internal Security 13",
+    "text": "Date of last IRP ransomware exercise"
+   },
+   {
+    "n": "Internal Security 13",
+    "text": "Other controls to mitigate ransomware (email tagging, DNS, segmentation, scanning, phishing training)"
+   },
+   {
+    "n": "Internal Security 14",
+    "text": "Deploys segmentation, micro-segmentation or none for sensitive data"
+   },
+   {
+    "n": "Internal Security 16",
+    "text": "Least privilege access model for sensitive data (describe)"
+   },
+   {
+    "n": "Email Security 1",
+    "text": "Authenticates email using SPF, DKIM and/or DMARC"
+   },
+   {
+    "n": "Email Security 2",
+    "text": "Can automatically detonate attachments in a sandbox before delivery"
+   },
+   {
+    "n": "Email Security 3",
+    "text": "External emails are flagged"
+   },
+   {
+    "n": "Backup 2",
+    "text": "Backups stored in cloud, secondary data center, or offline in separate segment"
+   },
+   {
+    "n": "Backup 3",
+    "text": "Backup strategy includes segmentation"
+   },
+   {
+    "n": "Backup 3",
+    "text": "Backup strategy includes MFA"
+   },
+   {
+    "n": "Backup 3",
+    "text": "Backup strategy includes vaulted credentials"
+   },
+   {
+    "n": "Backup 3",
+    "text": "Backups scanned for malware"
+   },
+   {
+    "n": "Supply Chain 1",
+    "text": "Three largest technology vendors for critical business processes"
+   },
+   {
+    "n": "Supply Chain 2",
+    "text": "Formal written vendor management policy covering data security and ransomware"
+   },
+   {
+    "n": "Supply Chain 3",
+    "text": "Contracts required of all third parties/vendors"
+   },
+   {
+    "n": "Supply Chain 3",
+    "text": "Requires indemnity from third parties sharing PII/confidential info"
+   },
+   {
+    "n": "Supply Chain 3",
+    "text": "Percentage of time such contracts are executed"
+   },
+   {
+    "n": "Supply Chain 4",
+    "text": "Requires vendors to carry cyber insurance"
+   },
+   {
+    "n": "Supply Chain 5",
+    "text": "Conducts routine audits of vendors"
+   },
+   {
+    "n": "Supply Chain 5",
+    "text": "Audit frequency (quarterly, annually, bi-annually, other)"
+   },
+   {
+    "n": "Supply Chain 5",
+    "text": "Who performs the audit reviews"
+   },
+   {
+    "n": "Supply Chain 6",
+    "text": "Least privilege applies to vendor access to network"
+   },
+   {
+    "n": "Supply Chain 9a",
+    "text": "Current providers: internet services, AV, EDR, broadband ASP, cloud, MSSP, colocation, outsourcing, card processing, hosting, firewall, other"
+   },
+   {
+    "n": "Supply Chain 9b",
+    "text": "Cloud services for card processing/private data: provider, type, service, record count, encrypted"
+   },
+   {
+    "n": "Training 2",
+    "text": "How often security awareness training is given to all staff"
+   },
+   {
+    "n": "Training 3",
+    "text": "Frequency of phishing-specific training for elevated-access users"
+   },
+   {
+    "n": "PCI 2",
+    "text": "Segmentation isolates PCI information from corporate network"
+   },
+   {
+    "n": "PCI 3",
+    "text": "Vendor for e-commerce payment processing"
+   },
+   {
+    "n": "PCI 4",
+    "text": "Payment card data stored on applicant's network"
+   },
+   {
+    "n": "PCI 4",
+    "text": "If stored, encrypted at rest and in transit"
+   },
+   {
+    "n": "PCI 4",
+    "text": "If stored, PAM tool used for access"
+   },
+   {
+    "n": "PCI 5",
+    "text": "Card data encrypted at point of sale through to processor"
+   },
+   {
+    "n": "PCI 6",
+    "text": "Tokenization removes actual card number from transaction"
+   },
+   {
+    "n": "PCI 6",
+    "text": "Tokenization vendor"
+   },
+   {
+    "n": "Media 1",
+    "text": "Uses a third-party marketing or advertising agency"
+   },
+   {
+    "n": "Media 2",
+    "text": "Provides media-related services to third parties for a fee"
+   },
+   {
+    "n": "Media 3",
+    "text": "Content staff trained on defamation, privacy, IP exposures"
+   },
+   {
+    "n": "Media 4",
+    "text": "User-generated content uploaded to websites"
+   },
+   {
+    "n": "Media 4",
+    "text": "If so, applicant reviews the content"
+   },
+   {
+    "n": "Media 5",
+    "text": "Name, likeness, location, audio or trademark of real person/thing used in content"
+   },
+   {
+    "n": "Media 5",
+    "text": "If so, all IP clearances obtained"
+   },
+   {
+    "n": "Other Insurance 1",
+    "text": "Table of prior cyber policies for last 3 years"
+   },
+   {
+    "n": "Other Insurance 2",
+    "text": "General liability and professional liability insurer, limit, deductible, expiration"
+   },
+   {
+    "n": "sig",
+    "text": "Additional information the applicant believes is important"
+   }
+  ]
+ },
+ {
+  "id": "calsurance_cyber_nb",
+  "carrier": "Calsurance (program agency; carrier per form text)",
+  "title": "Cyber Insurance Application - New Business Application",
+  "formNumber": "XXX A00XXS CW (XX/XX) (placeholder footer)",
+  "edition": "unknown (footer is an unfilled template code; PDF metadata dated Feb 2019)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.calsurance.com/api/ManagedFile/1851/file/CyberApplication.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "hdr",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "hdr",
+    "q": "entity_type"
+   },
+   {
+    "n": "hdr",
+    "q": "year_established"
+   },
+   {
+    "n": "hdr",
+    "q": "website_domains"
+   },
+   {
+    "n": "hdr",
+    "q": "naics"
+   },
+   {
+    "n": "hdr",
+    "q": "business_description"
+   },
+   {
+    "n": "1",
+    "q": "mna_12m"
+   },
+   {
+    "n": "3",
+    "q": "employee_count"
+   },
+   {
+    "n": "3",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "4",
+    "q": "card_txn_volume"
+   },
+   {
+    "n": "5",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "5a-i",
+    "q": "encryption_at_rest"
+   },
+   {
+    "n": "5a-ii",
+    "q": "encryption_in_transit"
+   },
+   {
+    "n": "5a-iii",
+    "q": "encryption_mobile"
+   },
+   {
+    "n": "6a",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "6c",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "7",
+    "q": "security_training_annual"
+   },
+   {
+    "n": "8",
+    "q": "antivirus"
+   },
+   {
+    "n": "8",
+    "q": "patch_process"
+   },
+   {
+    "n": "8",
+    "q": "ids_ips"
+   },
+   {
+    "n": "8",
+    "q": "firewall"
+   },
+   {
+    "n": "8",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "9",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "9a",
+    "q": "bcp_drp_tested"
+   },
+   {
+    "n": "9b",
+    "q": "rto_hours"
+   },
+   {
+    "n": "10",
+    "q": "bcp_drp_plan"
+   },
+   {
+    "n": "10",
+    "q": "bcp_drp_tested"
+   },
+   {
+    "n": "11",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "12",
+    "q": "vendor_security_requirements"
+   },
+   {
+    "n": "15",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "16",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "16",
+    "q": "media_takedown_procedure"
+   },
+   {
+    "n": "17",
+    "q": "cyber_current_coverage"
+   },
+   {
+    "n": "19a",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "19b",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "19c",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "20",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "21",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "23",
+    "q": "claims_3y"
+   },
+   {
+    "n": "19-24",
+    "q": "cyber_incident_description"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "hdr",
+    "text": "Headquarters address"
+   },
+   {
+    "n": "hdr",
+    "text": "Email address and telephone number"
+   },
+   {
+    "n": "2",
+    "text": "Details if owned by / holds controlling interest in another entity"
+   },
+   {
+    "n": "3",
+    "text": "Of total revenue, online sales/services by region"
+   },
+   {
+    "n": "4",
+    "text": "Sensitive info held: SSN, driver licence, financial accounts, card numbers, PHI, biometric, other"
+   },
+   {
+    "n": "5a-i",
+    "text": "If not encrypted at rest: segregated server with role-based access"
+   },
+   {
+    "n": "5a-iii",
+    "text": "Sensitive information stored on mobile devices incl. laptops/smartphones"
+   },
+   {
+    "n": "5b",
+    "text": "Compensating controls if No to any of the above"
+   },
+   {
+    "n": "6b",
+    "text": "In compliance with GDPR"
+   },
+   {
+    "n": "6d",
+    "text": "Compliance with other regulation (e.g. CCPA), specify"
+   },
+   {
+    "n": "7",
+    "text": "Specific individual responsible for privacy and information security"
+   },
+   {
+    "n": "7",
+    "text": "Written privacy policy reviewed by qualified lawyer, followed, updated"
+   },
+   {
+    "n": "7",
+    "text": "Screening of potential employees (background, criminal, credit etc.)"
+   },
+   {
+    "n": "7",
+    "text": "Regular network security assessments/pen tests by third parties"
+   },
+   {
+    "n": "7",
+    "text": "Formal policies on retention, destruction and purging of data"
+   },
+   {
+    "n": "7",
+    "text": "Contracts with all third parties having access to sensitive info incl. BAAs"
+   },
+   {
+    "n": "7",
+    "text": "Those contracts include hold harmless/indemnity benefiting applicant"
+   },
+   {
+    "n": "8",
+    "text": "Strong-password policy with regular updates"
+   },
+   {
+    "n": "8",
+    "text": "Data access controls incl. role-based access and timely account termination"
+   },
+   {
+    "n": "11",
+    "text": "Incident response plan regularly tested"
+   },
+   {
+    "n": "13",
+    "text": "Patches/system changes released first in a test environment"
+   },
+   {
+    "n": "14",
+    "text": "Daily average number of fund transfers (domestic/foreign)"
+   },
+   {
+    "n": "14",
+    "text": "Average amount transferred per day (domestic/foreign)"
+   },
+   {
+    "n": "14",
+    "text": "Maximum amount in any one transfer (domestic/foreign)"
+   },
+   {
+    "n": "14",
+    "text": "Percentage of transfers going to Asia/Russia combined"
+   },
+   {
+    "n": "15a",
+    "text": "Above what amount verification is done"
+   },
+   {
+    "n": "15b",
+    "text": "Describe verification procedure"
+   },
+   {
+    "n": "15c",
+    "text": "Procedures followed for both internal and external transfer requests"
+   },
+   {
+    "n": "16",
+    "text": "Obtains necessary rights for third-party content"
+   },
+   {
+    "n": "16",
+    "text": "Obtains consent from individuals when collecting PII"
+   },
+   {
+    "n": "16",
+    "text": "Procedures for TCPA, anti-spam and consumer protection compliance"
+   },
+   {
+    "n": "18",
+    "text": "Any insurer declined, cancelled or non-renewed similar insurance"
+   },
+   {
+    "n": "22",
+    "text": "Subject of regulatory action over handling sensitive data (CID, consent order, AG)"
+   },
+   {
+    "n": "24",
+    "text": "Matters in Q19-23 reported to current/former carrier"
+   }
+  ]
+ },
+ {
+  "id": "aig_cyberedge_ransomware",
+  "carrier": "AIG",
+  "title": "Supplemental Questionnaire | CyberEdge Ransomware (Proposal Form)",
+  "formNumber": "(not shown)",
+  "edition": "March 2021 (footer)",
+  "kind": "supplemental_ransomware",
+  "sourceUrl": "https://cdn-res.keymedia.com/insurr/ProgramForm/34082.pdf",
+  "sheet": [
+   {
+    "n": "hdr",
+    "q": "applicant_name"
+   },
+   {
+    "n": "4",
+    "q": "mfa_remote_access"
+   },
+   {
+    "n": "15",
+    "q": "patch_critical_timeframe"
+   },
+   {
+    "n": "23",
+    "q": "rto_hours"
+   },
+   {
+    "n": "25",
+    "q": "encryption_endpoints"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Phishing mitigation: annual awareness training, annual simulated phishing, <15% click rate, external-email tagging, suspicious-email reporting, none"
+   },
+   {
+    "n": "2",
+    "text": "Documented process to respond to phishing campaigns"
+   },
+   {
+    "n": "3",
+    "text": "Blocking harmful email/web: attachment filtering, content filtering, web filtering, new-domain blocking, download blocking, sandbox, off-network web filtering"
+   },
+   {
+    "n": "5",
+    "text": "MFA posture for contractor/vendor remote access"
+   },
+   {
+    "n": "6",
+    "text": "MFA design so one compromised device compromises only one authenticator"
+   },
+   {
+    "n": "7",
+    "text": "Workstation endpoint security: heuristic AV, behavioural detection/exploit mitigation, internal monitoring of tool output, none"
+   },
+   {
+    "n": "8",
+    "text": "Monitoring of security tool output: no SOC / SOC not 24-7 / 24-7 third party / 24-7 internal"
+   },
+   {
+    "n": "9",
+    "text": "Average time to triage and contain workstation incidents year to date"
+   },
+   {
+    "n": "10",
+    "text": "Local admin access on workstations"
+   },
+   {
+    "n": "11",
+    "text": "Privileged credential protection: separate admin credential, MFA on privileged accounts, check-out password safe, 30-day log, PAWs, none"
+   },
+   {
+    "n": "12",
+    "text": "Applicant does not use Microsoft Active Directory (yes/no)"
+   },
+   {
+    "n": "12",
+    "text": "Number of user accounts in Domain Administrators group incl. service accounts"
+   },
+   {
+    "n": "12",
+    "text": "Number of service accounts in Domain Administrators group"
+   },
+   {
+    "n": "13",
+    "text": "Users with persistent privileged accounts for servers and workstations"
+   },
+   {
+    "n": "14",
+    "text": "External systems: annual pen test, WAF in blocking mode, external attack-surface monitoring, none"
+   },
+   {
+    "n": "16",
+    "text": "Year-to-date compliance with own critical-patch standard"
+   },
+   {
+    "n": "17",
+    "text": "Network monitoring: SIEM, anomalous-transfer monitoring, performance/capacity monitoring, DLP in blocking mode, none"
+   },
+   {
+    "n": "18",
+    "text": "Limiting lateral movement: geographic segmentation, functional segmentation, RDP blocked by host firewall, service accounts deny interactive logon, none"
+   },
+   {
+    "n": "19",
+    "text": "Date of last ransomware exercise (or none conducted)"
+   },
+   {
+    "n": "20",
+    "text": "Documented plan to respond to ransomware at a third-party vendor or customer"
+   },
+   {
+    "n": "21",
+    "text": "Verifying controls: BAS software, internal red team, external threat simulation in last year, none"
+   },
+   {
+    "n": "22",
+    "text": "Disaster recovery: ad hoc backups, documented DR policy, restore tested at least twice a year, none"
+   },
+   {
+    "n": "24",
+    "text": "Backups: offline (can be on site), offline offsite, access via authentication outside corporate AD"
+   }
+  ]
+ },
+ {
+  "id": "chubb_digitech_pf48204",
+  "carrier": "Chubb (ACE American)",
+  "title": "Chubb Digitech Enterprise Risk Management Policy - Technology E&O, Cyber and Privacy Insurance Short Form Application",
+  "formNumber": "PF-48204",
+  "edition": "10/16 (PDF modified Jun 2021)",
+  "kind": "new_business",
+  "sourceUrl": "https://www.chubb.com/us/asset/smallbusiness/digitech-erm--new-business-application-small-business-pf-48204.pdf",
+  "sheet": [
+   {
+    "n": "1",
+    "q": "desired_effective_date"
+   },
+   {
+    "n": "1",
+    "q": "applicant_name"
+   },
+   {
+    "n": "1",
+    "q": "subsidiaries_list"
+   },
+   {
+    "n": "1",
+    "q": "entity_type"
+   },
+   {
+    "n": "1",
+    "q": "year_established"
+   },
+   {
+    "n": "1",
+    "q": "website_domains"
+   },
+   {
+    "n": "1",
+    "q": "revenue_last_fy"
+   },
+   {
+    "n": "1",
+    "q": "pct_revenue_foreign"
+   },
+   {
+    "n": "1",
+    "q": "revenue_current_fy"
+   },
+   {
+    "n": "1",
+    "q": "pct_revenue_online"
+   },
+   {
+    "n": "1",
+    "q": "employee_count"
+   },
+   {
+    "n": "1",
+    "q": "pii_record_count"
+   },
+   {
+    "n": "2",
+    "q": "business_description"
+   },
+   {
+    "n": "2",
+    "q": "restricted_industry_activities"
+   },
+   {
+    "n": "3",
+    "q": "cyber_incident_3y"
+   },
+   {
+    "n": "3",
+    "q": "known_circumstances"
+   },
+   {
+    "n": "3",
+    "q": "cyber_incident_description"
+   },
+   {
+    "n": "4a",
+    "q": "antivirus"
+   },
+   {
+    "n": "4b",
+    "q": "incident_response_plan"
+   },
+   {
+    "n": "4c",
+    "q": "eol_software"
+   },
+   {
+    "n": "4d",
+    "q": "collects_card_data"
+   },
+   {
+    "n": "4d2",
+    "q": "pci_compliant"
+   },
+   {
+    "n": "4e",
+    "q": "collects_phi"
+   },
+   {
+    "n": "4e1",
+    "q": "hipaa_compliant"
+   },
+   {
+    "n": "5c",
+    "q": "media_legal_review"
+   },
+   {
+    "n": "6a",
+    "q": "backup_tested_annually"
+   },
+   {
+    "n": "8",
+    "q": "fundstransfer_oob_verify"
+   },
+   {
+    "n": "8",
+    "q": "dual_approval_wire"
+   },
+   {
+    "n": "8",
+    "q": "vendor_bank_change_verify"
+   },
+   {
+    "n": "9b",
+    "q": "cyber_current_coverage"
+   }
+  ],
+  "unmatched": [
+   {
+    "n": "1",
+    "text": "Applicant address (city, state, zip)"
+   },
+   {
+    "n": "2",
+    "text": "% of revenue by ~45 product/service types (ASP, hosting, software dev, e-commerce, healthcare etc.)"
+   },
+   {
+    "n": "2",
+    "text": "Products/services entering substantially different new markets within a year (incl. M&A)"
+   },
+   {
+    "n": "4d1",
+    "text": "All point-of-sale terminals accept chip cards"
+   },
+   {
+    "n": "4e2",
+    "text": "Operations/customers in California or CMIA responsibilities"
+   },
+   {
+    "n": "4f",
+    "text": "Provides consumer products or services"
+   },
+   {
+    "n": "4f1",
+    "text": "Compliant with Fair Credit Reporting Act"
+   },
+   {
+    "n": "5a",
+    "text": "Legal counsel screened trademarks, domain names, metatags (media coverage only)"
+   },
+   {
+    "n": "5b",
+    "text": "Written permission/releases from third-party content providers and talent"
+   },
+   {
+    "n": "6b",
+    "text": "Contingency plan if customer is primarily dependent on applicant product/service"
+   },
+   {
+    "n": "7a",
+    "text": "Annual revenue of largest active customer contract"
+   },
+   {
+    "n": "7b",
+    "text": "Average contract value"
+   },
+   {
+    "n": "7c",
+    "text": "Average contract length in months"
+   },
+   {
+    "n": "7d",
+    "text": "% of customers giving written contracts, POs or acceptance agreements"
+   },
+   {
+    "n": "7e",
+    "text": "Qualified counsel reviews all critical contracts"
+   },
+   {
+    "n": "7f1",
+    "text": "% of contracts with consequential-damages disclaimer"
+   },
+   {
+    "n": "7f2",
+    "text": "% of contracts limiting liability to cost of product/service"
+   },
+   {
+    "n": "7f3",
+    "text": "% of contracts with warranty disclaimer"
+   },
+   {
+    "n": "7g",
+    "text": "Formal customer acceptance, milestone and signoff procedures"
+   },
+   {
+    "n": "7h",
+    "text": "Written formal quality control program incl. development methodology"
+   },
+   {
+    "n": "7i",
+    "text": "Uses independent contractors or subcontractors"
+   },
+   {
+    "n": "7i1",
+    "text": "% of revenue from work subcontracted to others"
+   },
+   {
+    "n": "7i2",
+    "text": "Requires subcontractors to carry E&O of at least $1M"
+   },
+   {
+    "n": "7i3",
+    "text": "Written subcontractor contracts with indemnity/hold harmless for applicant"
+   },
+   {
+    "n": "7j1",
+    "text": "% of revenue from municipal or state government work"
+   },
+   {
+    "n": "7j2",
+    "text": "% of revenue from US federal government work"
+   },
+   {
+    "n": "7k1",
+    "text": "If >50% federal: operates as prime or sub-to-prime contractor"
+   },
+   {
+    "n": "7k2",
+    "text": "If >50% federal: primarily FAR contracts or FAR flow-down provisions"
+   },
+   {
+    "n": "8",
+    "text": "Accepts funds transfer info from clients via phone/email/text"
+   },
+   {
+    "n": "9a",
+    "text": "Currently buys E&O for failure of product/service; retro date"
+   },
+   {
+    "n": "9c",
+    "text": "Currently buys media liability; retro date"
+   },
+   {
+    "n": "10",
+    "text": "Desired retention, aggregate and per-claim limits by coverage, waiting periods and options"
+   }
+  ]
+ }
+]

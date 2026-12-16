@@ -66,3 +66,10 @@ export const corvus_mdr_name: Question = {
   label: 'Name of your managed detection and response (MDR) provider, if you use one',
   help: 'MDR is a service where an outside team watches your computers for attacks around the clock and responds.',
 }
+
+/** Also reused by RT Specialty Connector v1.12 (multimedia rights question). */
+export const corvus_media_rights: Question = {
+  id: 'corvus_media_rights', section: 'people', type: 'yesno_na',
+  label: 'When you publish images, music, video or text made by others, do you always get the rights or permission first?',
+  help: 'For example licences for stock photos or music, or written consent from people shown. "Not applicable" if you never publish material made by others.',
+}
