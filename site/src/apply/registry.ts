@@ -44,6 +44,12 @@ import { phly_ren_countrywide } from './forms/phly_ren_countrywide'
 import { phly_ren_ny } from './forms/phly_ren_ny'
 import { markel_cyber360 } from './forms/markel_cyber360'
 import { markel_cyber360_supp } from './forms/markel_cyber360_supp'
+import { beazley_bbr_full_f00657 } from './forms/beazley_bbr_full_f00657'
+import { chubb_digitech_pf48204 } from './forms/chubb_digitech_pf48204'
+import { beazley_above250m } from './forms/beazley_above250m'
+import { cfc_one_page_v10 } from './forms/cfc_one_page_v10'
+import { cfc_large_v21 } from './forms/cfc_large_v21'
+import { calsurance_cyber_nb } from './forms/calsurance_cyber_nb'
 
 /** In the order the page lists them. */
 export const FORMS: FormMap[] = [
@@ -58,6 +64,8 @@ export const FORMS: FormMap[] = [
   cfc_combined_usa, beazley_f00765_ransomware, axis_rsw_1012729,
   phly_nb_countrywide, phly_nb_fl, phly_nb_mt, phly_ren_countrywide, phly_ren_ny,
   markel_cyber360, markel_cyber360_supp,
+  beazley_bbr_full_f00657, chubb_digitech_pf48204, beazley_above250m,
+  cfc_one_page_v10, cfc_large_v21, calsurance_cyber_nb,
 ]
 
 export const formById = (id: string): FormMap | undefined => FORMS.find(f => f.id === id)

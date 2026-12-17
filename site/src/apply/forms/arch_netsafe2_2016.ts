@@ -132,7 +132,7 @@ const arch_leaver_policy = q('arch_leaver_policy', 'people', 'yesno', 'Are there
 const arch_privacy_assessment = q('arch_privacy_assessment', 'data', 'yesno', 'Is a privacy assessment done every year to check compliance with privacy laws?')
 const arch_data_offsite = q('arch_data_offsite', 'data', 'yesno', 'May sensitive data be copied onto devices that can be taken off the premises?',
   { help: 'For example laptops, phones or USB drives.' })
-const arch_user_content = q('arch_user_content', 'people', 'yesno', 'Can visitors post content on your website (for example a forum, chat room, comments or uploads)?')
+// arch_user_content now lives in questions.ts (shared with Beazley and Markel).
 const arch_user_content_moderation = q('arch_user_content_moderation', 'people', 'yesno', 'Is there a process for monitoring, approving and removing what visitors post?',
   { showIf: { q: 'arch_user_content', eq: 'yes' } })
 const arch_ip_legal_review = q('arch_ip_legal_review', 'people', 'yesno_na', 'Is there a legal review of all intellectual property the business uses?',
@@ -393,7 +393,7 @@ export const arch_netsafe2_2016: FormMap = {
     arch_policy_annual_review, arch_hire_criminal, arch_hire_drug, arch_hire_work, arch_hire_education, arch_hire_credit,
     arch_layoffs, arch_layoffs_detail, arch_privacy_policy, arch_privacy_posted, arch_privacy_reviewed, arch_sell_data,
     arch_opt_out, arch_notify_release, arch_privacy_training, arch_secondary_use, arch_secondary_use_detail,
-    arch_retention_policy, arch_leaver_policy, arch_privacy_assessment, arch_data_offsite, arch_user_content,
+    arch_retention_policy, arch_leaver_policy, arch_privacy_assessment, arch_data_offsite,
     arch_user_content_moderation, arch_ip_legal_review, arch_social_media_policy, arch_pct_network_dependent,
     arch_redundant_links, arch_declined,
   ],

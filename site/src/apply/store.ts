@@ -27,10 +27,27 @@ export function cleanAnswers(raw: unknown): Answers {
   return out
 }
 
+/** Question ids that were merged into another id. Old saved answers and exported files still use
+ *  the old id, so it is moved to the new one when they load (an answer already under the new id
+ *  wins). Never remove an entry: an answers file from long ago may still be imported. */
+export const RENAMED_QUESTIONS: Readonly<Record<string, string>> = {
+  bzl659_user_content: 'arch_user_content',
+}
+
+export function migrateAnswers(a: Answers): Answers {
+  const out: Answers = { ...a }
+  for (const [oldId, newId] of Object.entries(RENAMED_QUESTIONS)) {
+    if (!(oldId in out)) continue
+    if (out[newId] === undefined) out[newId] = out[oldId]
+    delete out[oldId]
+  }
+  return out
+}
+
 export function parseSaved(raw: unknown): Saved | null {
   if (!raw || typeof raw !== 'object') return null
   const o = raw as Record<string, unknown>
-  const answers = cleanAnswers(o.answers)
+  const answers = migrateAnswers(cleanAnswers(o.answers))
   const selected = Array.isArray(o.selected) ? o.selected.filter((x): x is string => typeof x === 'string').slice(0, 200) : []
   return { answers, selected, savedAt: typeof o.savedAt === 'string' ? o.savedAt : undefined }
 }

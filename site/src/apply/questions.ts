@@ -199,6 +199,11 @@ export const QUESTIONS: Question[] = [
   { id: 'media_content_controls', section: 'people', ...yn, label: 'Are there checks that what you publish (website, social media, ads) is lawful?',
     help: 'For example that you have the rights to images and music, and that nothing is defamatory or invades privacy.' },
   { id: 'media_takedown_procedure', section: 'people', ...yn, label: 'Is there a procedure for taking down content after a complaint that it infringes or violates privacy?' },
+  // Shared by Arch NetSafe, Beazley F00659/F00657 and Markel. Arch defined it first (as
+  // arch_user_content); Beazley F00659 had its own copy (bzl659_user_content), which is now migrated
+  // to this id when saved answers load (store.ts RENAMED_QUESTIONS).
+  { id: 'arch_user_content', section: 'people', ...ynna, label: 'Can visitors post their own content on the business’s website (for example comments, reviews, photos, a forum or uploads)?',
+    help: '"Not applicable" if the business has no website.' },
   { id: 'media_legal_review', section: 'people', ...yn, label: 'Is published material reviewed (by a lawyer or a formal process) for copyright, trademark and privacy problems before it goes out?' },
 
   // ---------------------------------------------------------------- Vendors & payments

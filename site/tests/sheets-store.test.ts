@@ -5,7 +5,7 @@ import { FORMS, ALL_QUESTIONS, questionById } from '../src/apply/registry'
 import { SECTIONS } from '../src/apply/questions'
 import { LISTED_FORMS, answerSheetBlocks, packetBlocks, type AnyForm } from '../src/apply/sheets'
 import { makeTextPdf } from '../src/apply/textpdf'
-import { cleanAnswers, effectiveAnswers, exportJson, importJson } from '../src/apply/store'
+import { RENAMED_QUESTIONS, cleanAnswers, effectiveAnswers, exportJson, importJson, parseSaved } from '../src/apply/store'
 import { SAMPLE } from './helpers'
 
 const ALL: AnyForm[] = [...FORMS.map(f => ({ ...f, listed: false as const })), ...LISTED_FORMS.map(f => ({ ...f, listed: true as const }))]
@@ -33,6 +33,20 @@ describe('answers store', () => {
   it('export then import round-trips', () => {
     const saved = { answers: { applicant_name: 'Acme', tools: ['a', 'b'] }, selected: ['travelers_14103'] }
     expect(importJson(exportJson(saved))).toMatchObject(saved)
+  })
+  it('moves answers saved under a merged question id to the shared id', () => {
+    const file = JSON.stringify({ kind: 'cyber-cover-compare/answers', version: 1, selected: [], answers: { bzl659_user_content: 'na' } })
+    const s = importJson(file)
+    expect(s.answers.arch_user_content).toBe('na')
+    expect(s.answers.bzl659_user_content).toBeUndefined()
+    // An answer already under the new id is kept.
+    expect(parseSaved({ answers: { bzl659_user_content: 'no', arch_user_content: 'yes' } })!.answers).toEqual({ arch_user_content: 'yes' })
+  })
+  it('renamed question ids point at questions we still ask, and old ids are gone', () => {
+    for (const [oldId, newId] of Object.entries(RENAMED_QUESTIONS)) {
+      expect(questionById(newId), newId).toBeTruthy()
+      expect(questionById(oldId), oldId).toBeUndefined()
+    }
   })
   it('rejects files that are not ours', () => {
     expect(() => importJson('{"answers":{}}')).toThrow()

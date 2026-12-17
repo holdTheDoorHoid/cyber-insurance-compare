@@ -135,11 +135,8 @@ const bzl659_media_activities: Question = {
   ],
 }
 
-const bzl659_user_content: Question = {
-  id: 'bzl659_user_content', section: 'people', type: 'yesno_na',
-  label: 'Can visitors post their own content (comments, reviews, photos) on the business’s website?',
-  help: '"Not applicable" if the business has no website.',
-}
+// The user-content question is the shared arch_user_content (questions.ts); saved answers under the
+// old id bzl659_user_content are migrated on load (store.ts).
 
 // ------------------------------------------------------------------ Local builders
 const str = (v: AnswerValue | undefined): string => (Array.isArray(v) ? '' : String(v ?? ''))
@@ -253,7 +250,7 @@ export const beazley_f00659: FormMap = {
     check('Other please describe', 'bzl659_media_activities', { has: 'other' }, 'On'),
     yn('Does the Applicant have a formal review process in', 'media_legal_review'),
     yn('RadioButton9', 'bzl_media_attorney_review', { yes: 'Yes9', no: 'No9', na: 'NA' }),
-    yn('RadioButton10', 'bzl659_user_content', { yes: 'Yes10', no: 'No10', na: 'NA0' }),
+    yn('RadioButton10', 'arch_user_content', { yes: 'Yes10', no: 'No10', na: 'NA0' }),
     // Prior claims and circumstances
     yn('Does the Applicant or other proposed insured inclu', 'known_circumstances'),
     { kind: 'text', f: 'Text33', q: 'bzl_known_circumstances_detail', when: { q: 'known_circumstances', eq: 'yes' } },
@@ -291,7 +288,7 @@ export const beazley_f00659: FormMap = {
     s('Backups', 'bzl659_backup_offsite_secured'), s('Backups', 'bzl659_backup_transport_logs'),
     s('Backups', 'bzl659_backup_onsite_security'),
     s('Media', 'bzl659_media_activities'), s('Media', 'media_legal_review'), s('Media', 'bzl_media_attorney_review'),
-    s('Media', 'bzl659_user_content'),
+    s('Media', 'arch_user_content'),
     s('Prior claims', 'known_circumstances'), s('Prior claims', 'bzl_known_circumstances_detail'),
     s('Prior claims (5 years)', 'bzl_claims_5y'), s('Prior claims (5 years)', 'bzl_gov_action_5y'),
     s('Prior claims (5 years)', 'bzl_breach_notified_5y'), s('Prior claims (5 years)', 'bzl_extortion_5y'),
@@ -303,6 +300,6 @@ export const beazley_f00659: FormMap = {
     bzl659_revenue_period_end, bzl659_revenue_prior_fy, bzl659_pct_b2b, bzl659_pct_b2c, bzl659_business_change,
     bzl659_business_change_detail, bzl659_alt_controls, bzl659_pct_revenue_cards, bzl659_encryption_policy,
     bzl659_portable_controls, bzl659_backup_format, bzl659_backup_offsite_secured, bzl659_backup_transport_logs,
-    bzl659_backup_onsite_security, bzl659_media_activities, bzl659_user_content,
+    bzl659_backup_onsite_security, bzl659_media_activities,
   ],
 }
