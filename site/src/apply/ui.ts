@@ -6,9 +6,9 @@ import type { Answers, AnswerValue, FormMap, Question, SectionId } from './types
 import { SECTIONS, US_STATES } from './questions'
 import { ALL_QUESTIONS, CORE_IDS, FORMS, questionById } from './registry'
 import { formQuestionIds, isAnswered, planFills, toNumber } from './plan'
-import { fillPdf, listFieldNames } from './fill'
 import { identify, sha256Hex } from './recognize'
-import { makeTextPdf } from './textpdf'
+// pdf-lib is large: load it only when the visitor makes a PDF or drops one in.
+const loadPdf = () => import('./pdf')
 import {
   type AnyForm, LISTED_FORMS, TRUTH_SHORT, answerSheetBlocks, formHeading, formMeta, packetBlocks,
 } from './sheets'
@@ -199,13 +199,14 @@ function groupByCarrier(forms: AnyForm[]): string {
 
 function renderForms(): void {
   const listedSelected = LISTED.some(f => state.selected.includes(f.id))
-  $('#form-list').innerHTML = `<div class="carrier-grid">${groupByCarrier(MAPPED)}</div>
+  // Every listed form is mapped now; the section comes back if research adds unmapped ones.
+  $('#form-list').innerHTML = `<div class="carrier-grid">${groupByCarrier(MAPPED)}</div>` + (LISTED.length === 0 ? '' : `
   <details id="more-forms"${listedSelected ? ' open' : ''}>
     <summary>More forms: ${LISTED.length} applications we list but have not mapped yet (answer sheet only)</summary>
     <p class="small muted">For these, the answer sheet shows your answers next to the form's question numbers where
     our questions match, and lists the form's other questions for you to answer on the form itself.</p>
     <div class="carrier-grid">${groupByCarrier(LISTED)}</div>
-  </details>`
+  </details>`)
 }
 
 function applyHash(first: boolean): void {
@@ -532,6 +533,7 @@ function renderOutputs(): void {
 async function downloadSheet(id: string): Promise<void> {
   const f = formIndex.get(id)
   if (!f) return
+  const { makeTextPdf } = await loadPdf()
   const bytes = await makeTextPdf(`Answer sheet - ${formHeading(f)}`, answerSheetBlocks(f, eff(), questionById, today()),
     `Answer sheet for ${shortName(f)}. Made in your browser; not an application. ${TRUTH_SHORT.split('.')[0]}.`)
   download(`answer-sheet-${slug(shortName(f))}.pdf`, bytes, 'application/pdf')
@@ -540,6 +542,7 @@ async function downloadSheet(id: string): Promise<void> {
 async function downloadPacket(): Promise<void> {
   const a = eff()
   if (!Object.keys(a).length) { alert('There are no answers yet. Answer some questions in step 2 first.'); return }
+  const { makeTextPdf } = await loadPdf()
   const bytes = await makeTextPdf('Cyber insurance answers (broker packet)',
     packetBlocks(a, SECTIONS, ALL_QUESTIONS, selectedForms(), today()),
     'Broker packet. Made in the applicant\'s browser; not an application and not sent to anyone.')
@@ -576,6 +579,7 @@ async function handlePdf(file: File, expected?: string): Promise<void> {
     if (file.size > 60_000_000) throw new Error('This file is too large for an application form.')
     const bytes = new Uint8Array(await file.arrayBuffer())
     if (!new TextDecoder('latin1').decode(bytes.slice(0, 1024)).includes('%PDF-')) throw new Error('This file is not a PDF.')
+    const { fillPdf, listFieldNames } = await loadPdf()
     const hash = await sha256Hex(bytes)
     const names = await listFieldNames(bytes)
     const match = identify(FORMS, hash, names)

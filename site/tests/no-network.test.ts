@@ -31,7 +31,8 @@ function collect(file: string): void {
   if (scripts.has(file) || !existsSync(file)) return
   const src = readFileSync(file, 'utf8')
   scripts.set(file, src)
-  const specs = [...src.matchAll(/(?:import|from)\s*\(?\s*["'](\.{1,2}\/[^"']+\.js)["']/g)].map(m => m[1])
+  // Static imports, and dynamic import() calls (the minifier may quote those with backticks).
+  const specs = [...src.matchAll(/(?:import|from)\s*\(?\s*["'`](\.{1,2}\/[^"'`]+\.js)["'`]/g)].map(m => m[1])
   for (const s of specs) collect(resolve(dirname(file), s))
 }
 
@@ -58,6 +59,10 @@ describe('Answer once page sends nothing', () => {
     expect(scripts.size).toBeGreaterThan(0)
     // Sanity: the scanned scripts really include the PDF filler (pdf-lib), not just a stub.
     expect([...scripts.values()].some(s => s.includes('AcroForm'))).toBe(true)
+    // pdf-lib is loaded on demand: it must not be in the page's first script.
+    const entry = [...scripts.entries()].find(([f]) => /\/apply-[^/]+\.js$/.test(f))
+    expect(entry, 'apply entry script').toBeTruthy()
+    expect(entry![1].includes('AcroForm'), 'pdf-lib bundled into the entry script').toBe(false)
     expect(html).not.toMatch(/<script[^>]+src="(https?:)?\/\//)
     expect(html).not.toMatch(/<link[^>]+href="(https?:)?\/\//)
     expect(html).not.toMatch(/<(form|iframe|img)\b/i)

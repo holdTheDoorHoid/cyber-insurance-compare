@@ -45,3 +45,16 @@ Based on research/carriers.md, research/forms.md, research/legal.md and DECISION
 - Review mapping judgement calls (Corvus Q22, Arch prior-loss, Hartford "Insured" line, Coalition 7a/7b); merge the duplicate arch/beazley "user content" question.
 - Lazy-load pdf-lib (apply page script is 828 kB).
 - Fill per-coverage "Not published" chips as insurers reply; attorney review before any paid link (D-2).
+
+## Status 2026-12-16 (branch more-form-maps)
+
+- Every US form in research/forms.json now has a hand-checked map: 48 forms, 35 fill the PDF, 13 are answer-sheet only (PDF encrypted or has no fields: Beazley F00863, F00765 and $250M+, AXIS 1012729, PHLY x5, Markel Cyber 360 app, Chubb PF-48163 and PF-48204, Hartford Premier). listed-forms.json is empty; the "More forms" section hides itself when empty.
+- Non-US editions (Beazley UK sub-GBP 20M, Beazley Canada BBR, AIG Australia ransomware) are left out of the picker (tools/gen-listed-forms.mjs NON_US).
+- bzl659_user_content merged into the shared arch_user_content (now yes/no/N/A, in questions.ts); old saved answers and files are migrated on load (store.ts RENAMED_QUESTIONS).
+- pdf-lib loads on demand (src/apply/pdf.ts); the apply entry script dropped from 1,065 kB to 643 kB (the form maps are most of what is left).
+
+### Next
+- Review the helper-agent judgement calls listed in each new map's header comment.
+- Markel Cyber 360 app: our copy's pages 3-9 are unreadable; get a clean PDF to finish its sheet.
+- Calsurance: the PDF groups Yes/No boxes across questions into shared radio groups, so those are sheet-only.
+- Consider lazy-loading form maps per selected carrier to shrink the entry script further.
